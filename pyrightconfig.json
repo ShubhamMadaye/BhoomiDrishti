@@ -1,0 +1,24 @@
+{
+  "venvPath": "c:/Projects/bhmooidristi",
+  "venv": "venv",
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Windows",
+  "extraPaths": [
+    "c:/Projects/bhmooidristi/backend",
+    "backend"
+  ],
+  "executionEnvironments": [
+    {
+      "root": "backend",
+      "extraPaths": [
+        "."
+      ]
+    },
+    {
+      "root": "scripts",
+      "extraPaths": [
+        "../backend"
+      ]
+    }
+  ]
+}

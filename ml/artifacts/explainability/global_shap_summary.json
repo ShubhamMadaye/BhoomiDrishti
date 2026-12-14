@@ -1,0 +1,255 @@
+{
+  "engine": "Native Tree Shapley-Consistent Attribution (OS-Safe Fallback)",
+  "ranking": [
+    {
+      "feature": "legal_dispute_status_Active Stay",
+      "display_name": "Legal Dispute Status Active Stay",
+      "mean_abs_shap": 2.0263
+    },
+    {
+      "feature": "legal_dispute_count",
+      "display_name": "Number of Active Court Disputes",
+      "mean_abs_shap": 1.2224
+    },
+    {
+      "feature": "approval_status_Pending Inter-Departmental NOC",
+      "display_name": "Approval Status Pending Inter-Departmental Noc",
+      "mean_abs_shap": 1.1452
+    },
+    {
+      "feature": "legal_dispute_status_No Active Dispute",
+      "display_name": "Legal Dispute Status No Active Dispute",
+      "mean_abs_shap": 1.0136
+    },
+    {
+      "feature": "possession_status_Not Commenced",
+      "display_name": "Possession Status Not Commenced",
+      "mean_abs_shap": 0.9629
+    },
+    {
+      "feature": "approval_delay_days",
+      "display_name": "Approval Stagnation / Processing Delay",
+      "mean_abs_shap": 0.8705
+    },
+    {
+      "feature": "historical_authority_performance_score",
+      "display_name": "Historical Authority Execution Capacity",
+      "mean_abs_shap": 0.8655
+    },
+    {
+      "feature": "compensation_progress_pct",
+      "display_name": "Pace of Land Compensation Disbursement",
+      "mean_abs_shap": 0.8247
+    },
+    {
+      "feature": "stakeholder_responsiveness_score",
+      "display_name": "Stakeholder Responsiveness Score",
+      "mean_abs_shap": 0.7493
+    },
+    {
+      "feature": "possession_status_Joint Inspection Complete",
+      "display_name": "Possession Status Joint Inspection Complete",
+      "mean_abs_shap": 0.7049
+    },
+    {
+      "feature": "approval_status_Approved",
+      "display_name": "Approval Status Approved",
+      "mean_abs_shap": 0.6818
+    },
+    {
+      "feature": "legal_dispute_status_Hearing Scheduled",
+      "display_name": "Legal Dispute Status Hearing Scheduled",
+      "mean_abs_shap": 0.6809
+    },
+    {
+      "feature": "possession_status_Full Possession",
+      "display_name": "Possession Status Full Possession",
+      "mean_abs_shap": 0.6472
+    },
+    {
+      "feature": "approval_status_In Review",
+      "display_name": "Approval Status In Review",
+      "mean_abs_shap": 0.5092
+    },
+    {
+      "feature": "legal_dispute_status_Resolved / Quashed",
+      "display_name": "Legal Dispute Status Resolved / Quashed",
+      "mean_abs_shap": 0.3912
+    },
+    {
+      "feature": "rehabilitation_progress_pct",
+      "display_name": "Rehabilitation & Resettlement (R&R) Execution",
+      "mean_abs_shap": 0.2955
+    },
+    {
+      "feature": "approval_status_Conditionally Approved",
+      "display_name": "Approval Status Conditionally Approved",
+      "mean_abs_shap": 0.2682
+    },
+    {
+      "feature": "documentation_completion_pct",
+      "display_name": "Documentation & Title Verification Completion",
+      "mean_abs_shap": 0.2646
+    },
+    {
+      "feature": "project_type_Renewable Solar Park",
+      "display_name": "Project Type Renewable Solar Park",
+      "mean_abs_shap": 0.2157
+    },
+    {
+      "feature": "land_area_ha",
+      "display_name": "Total Land Area Scale (Hectares)",
+      "mean_abs_shap": 0.21
+    },
+    {
+      "feature": "compensation_status_Disbursement Initiated",
+      "display_name": "Compensation Status Disbursement Initiated",
+      "mean_abs_shap": 0.2042
+    },
+    {
+      "feature": "notification_status_Preliminary Issued",
+      "display_name": "Notification Status Preliminary Issued",
+      "mean_abs_shap": 0.1973
+    },
+    {
+      "feature": "compensation_status_Disbursed",
+      "display_name": "Compensation Status Disbursed",
+      "mean_abs_shap": 0.1768
+    },
+    {
+      "feature": "planned_duration_months",
+      "display_name": "Contractual Project Timeline Horizon",
+      "mean_abs_shap": 0.1718
+    },
+    {
+      "feature": "project_type_Metro / Urban Transit",
+      "display_name": "Project Type Metro / Urban Transit",
+      "mean_abs_shap": 0.171
+    },
+    {
+      "feature": "project_type_Freight Rail Corridor",
+      "display_name": "Project Type Freight Rail Corridor",
+      "mean_abs_shap": 0.1656
+    },
+    {
+      "feature": "possession_status_Partial Handover",
+      "display_name": "Possession Status Partial Handover",
+      "mean_abs_shap": 0.1645
+    },
+    {
+      "feature": "current_stage_Documentation",
+      "display_name": "Current Stage Documentation",
+      "mean_abs_shap": 0.1499
+    },
+    {
+      "feature": "state_State-West (Demo)",
+      "display_name": "State State-West (Demo)",
+      "mean_abs_shap": 0.1391
+    },
+    {
+      "feature": "notification_status_Pending Review",
+      "display_name": "Notification Status Pending Review",
+      "mean_abs_shap": 0.1383
+    },
+    {
+      "feature": "current_stage_Notification",
+      "display_name": "Current Stage Notification",
+      "mean_abs_shap": 0.1373
+    },
+    {
+      "feature": "current_stage_Approval",
+      "display_name": "Current Stage Approval",
+      "mean_abs_shap": 0.1192
+    },
+    {
+      "feature": "compensation_status_Pending Hearing",
+      "display_name": "Compensation Status Pending Hearing",
+      "mean_abs_shap": 0.1161
+    },
+    {
+      "feature": "project_type_Highway Expansion",
+      "display_name": "Project Type Highway Expansion",
+      "mean_abs_shap": 0.1151
+    },
+    {
+      "feature": "approval_delay_ratio",
+      "display_name": "Delay Ratio per Hectare",
+      "mean_abs_shap": 0.1147
+    },
+    {
+      "feature": "state_State-East (Demo)",
+      "display_name": "State State-East (Demo)",
+      "mean_abs_shap": 0.093
+    },
+    {
+      "feature": "compensation_status_Partial Disbursement",
+      "display_name": "Compensation Status Partial Disbursement",
+      "mean_abs_shap": 0.0922
+    },
+    {
+      "feature": "notification_status_Declaration Published",
+      "display_name": "Notification Status Declaration Published",
+      "mean_abs_shap": 0.0701
+    },
+    {
+      "feature": "current_stage_R&R",
+      "display_name": "Current Stage R&R",
+      "mean_abs_shap": 0.0686
+    },
+    {
+      "feature": "current_stage_Possession",
+      "display_name": "Current Stage Possession",
+      "mean_abs_shap": 0.0661
+    },
+    {
+      "feature": "compensation_rehab_gap",
+      "display_name": "Compensation vs R&R Disparity",
+      "mean_abs_shap": 0.0647
+    },
+    {
+      "feature": "state_State-Central (Demo)",
+      "display_name": "State State-Central (Demo)",
+      "mean_abs_shap": 0.0485
+    },
+    {
+      "feature": "affected_families",
+      "display_name": "Number of Affected Project Families",
+      "mean_abs_shap": 0.0438
+    },
+    {
+      "feature": "notification_status_Inquiry Ongoing",
+      "display_name": "Notification Status Inquiry Ongoing",
+      "mean_abs_shap": 0.0434
+    },
+    {
+      "feature": "state_State-South (Demo)",
+      "display_name": "State State-South (Demo)",
+      "mean_abs_shap": 0.0358
+    },
+    {
+      "feature": "state_State-North (Demo)",
+      "display_name": "State State-North (Demo)",
+      "mean_abs_shap": 0.0258
+    },
+    {
+      "feature": "current_stage_Compensation",
+      "display_name": "Current Stage Compensation",
+      "mean_abs_shap": 0.0168
+    },
+    {
+      "feature": "land_per_family",
+      "display_name": "Land Density per Displaced Family",
+      "mean_abs_shap": 0.0078
+    },
+    {
+      "feature": "project_type_Industrial Corridor Hub",
+      "display_name": "Project Type Industrial Corridor Hub",
+      "mean_abs_shap": 0.0041
+    },
+    {
+      "feature": "current_stage_Legal",
+      "display_name": "Current Stage Legal",
+      "mean_abs_shap": 0.0031
+    }
+  ]
+}

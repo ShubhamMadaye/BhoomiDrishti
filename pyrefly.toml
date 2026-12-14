@@ -1,0 +1,12 @@
+python-interpreter-path = "c:/Projects/bhmooidristi/venv/Scripts/python.exe"
+python-version = "3.12"
+python-platform = "windows"
+
+search-path = [
+    "c:/Projects/bhmooidristi/backend",
+    "c:/Projects/bhmooidristi"
+]
+
+site-package-path = [
+    "c:/Projects/bhmooidristi/venv/Lib/site-packages"
+]

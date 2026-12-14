@@ -1,0 +1,29 @@
+{
+  "disclaimer": "Model performance shown in this prototype is measured on synthetic demonstration data and does not represent expected performance on real-world government or SIH operational data.",
+  "is_synthetic_evaluation": true,
+  "evaluation_timestamp": "2026-09-29T07:22:27.995715+00:00",
+  "selected_model": "Baseline_Ridge",
+  "models_compared": {
+    "Baseline_Ridge": {
+      "mae": 59.27,
+      "rmse": 71.04,
+      "r2": 0.5843
+    },
+    "Candidate_RandomForestRegressor": {
+      "mae": 60.77,
+      "rmse": 75.85,
+      "r2": 0.5261
+    },
+    "Candidate_GradientBoostingRegressor": {
+      "mae": 56.86,
+      "rmse": 71.69,
+      "r2": 0.5767
+    }
+  },
+  "test_partition_metrics": {
+    "test_sample_count": 375,
+    "mae_days": 57.37,
+    "rmse_days": 70.57,
+    "r2_score": 0.6155
+  }
+}

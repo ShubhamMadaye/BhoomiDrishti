@@ -1,0 +1,54 @@
+{
+  "status": "DATA REQUIRED FOR ISOLATED SUB-MODELS",
+  "official_statement": "Stage-wise prediction requires stage-specific historical telemetry.",
+  "feasibility_assessment": {
+    "current_capability": "The current prototype implements stage-conditioned predictive modeling: `current_stage` is encoded as a multi-class categorical predictor in the unified model. The unified model captures stage-specific risk variations with full cross-sample statistical power.",
+    "limitation": "Partitioning the data into 7 separate independent models for each stage reduces the training sample to ~350 records per stage, leading to high variance and unstable probability calibration. More importantly, true stage-level transition prediction requires granular stage telemetry (e.g. exact stage entry date, milestone SLA elapsed, inter-stage handoff latency), which is not available in the high-level demonstration dataset.",
+    "recommended_strategy": "Use the unified calibrated model with stage one-hot conditioning for prototype inference, while displaying the statutory notice: 'Stage-wise prediction requires stage-specific historical data' for sub-stage progression forecasts."
+  },
+  "stage_distribution": {
+    "Notification": {
+      "sample_count": 375,
+      "delay_occurrence_rate": 0.6,
+      "avg_delay_days": 144.4,
+      "median_delay_days": 182.0
+    },
+    "Legal": {
+      "sample_count": 374,
+      "delay_occurrence_rate": 0.6417,
+      "avg_delay_days": 153.0,
+      "median_delay_days": 185.5
+    },
+    "R&R": {
+      "sample_count": 340,
+      "delay_occurrence_rate": 0.6588,
+      "avg_delay_days": 153.6,
+      "median_delay_days": 181.5
+    },
+    "Approval": {
+      "sample_count": 341,
+      "delay_occurrence_rate": 0.6276,
+      "avg_delay_days": 152.9,
+      "median_delay_days": 190.0
+    },
+    "Documentation": {
+      "sample_count": 362,
+      "delay_occurrence_rate": 0.6215,
+      "avg_delay_days": 148.3,
+      "median_delay_days": 181.5
+    },
+    "Possession": {
+      "sample_count": 343,
+      "delay_occurrence_rate": 0.6501,
+      "avg_delay_days": 160.9,
+      "median_delay_days": 198.0
+    },
+    "Compensation": {
+      "sample_count": 365,
+      "delay_occurrence_rate": 0.6329,
+      "avg_delay_days": 155.1,
+      "median_delay_days": 190.0
+    }
+  },
+  "evaluation_timestamp": "2026-09-29T07:22:28.031358+00:00"
+}

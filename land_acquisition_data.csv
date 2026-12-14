@@ -1,0 +1,1000 @@
+project_id,state,district,project_type,land_area_hectares,affected_families,land_parcels,ownership_disputes,legal_cases,pending_approvals,approval_delay_days,documentation_completion_pct,compensation_assessed_pct,compensation_disbursed_pct,avg_compensation_delay_days,rehabilitation_progress_pct,possession_progress_pct,stakeholder_response_score,admin_processing_days,forest_clearance_required,grievances_count,survey_completion_pct,days_since_last_action,project_progress_pct,expected_completion_days,actual_completion_days,delay_days,delayed,risk_level,primary_delay_reason
+LA-OD-001,Odisha,Cuttack,Metro,76.6,135,89,9,4,5,109,66.6,94.3,75.2,32,85.9,73.8,68.9,226,Yes,37,88.3,51,74.3,1021,1075,54,1,Low,Approval Delay
+LA-BR-002,Bihar,Gaya,Highway,71.6,124,107,5,2,1,50,77.1,99.5,83.5,15,78.0,84.7,88.5,75,No,24,98.4,41,82.4,366,370,4,0,Low,Approval Delay
+LA-TG-003,Telangana,Hyderabad,Highway,87.9,210,138,3,3,5,93,86.2,90.1,52.5,73,73.2,74.9,76.0,94,No,20,91.5,23,73.4,449,521,72,1,Low,Approval Delay
+LA-WB-004,West Bengal,Siliguri,Irrigation,80.4,254,144,3,2,4,83,80.0,100.0,69.4,35,95.2,74.7,90.2,128,No,17,88.8,35,79.6,901,918,17,0,Low,Approval Delay
+LA-KL-005,Kerala,Kochi,Industrial Corridor,349.5,682,437,8,3,3,64,91.9,100.0,96.6,5,91.7,86.2,71.5,125,No,27,87.3,32,90.3,675,762,87,1,Low,Approval Delay
+LA-MP-006,Madhya Pradesh,Jabalpur,Railway,135.7,246,129,1,1,3,41,79.0,92.1,83.0,37,85.2,79.9,69.0,147,Yes,20,90.7,34,80.7,752,752,0,0,Low,Approval Delay
+LA-BR-007,Bihar,Gaya,Highway,454.0,1080,684,6,2,3,100,85.2,94.3,75.6,33,87.8,90.5,87.0,102,Yes,19,87.4,12,84.8,399,445,46,1,Low,Approval Delay
+LA-MH-008,Maharashtra,Aurangabad,Railway,65.8,173,151,10,3,3,94,76.1,94.4,75.8,40,90.0,67.5,89.4,140,Yes,28,76.7,55,74.6,360,429,69,1,Low,Approval Delay
+LA-UP-009,Uttar Pradesh,Agra,Highway,98.2,284,219,3,2,3,103,90.7,96.3,76.8,31,78.1,91.3,79.3,98,No,19,91.2,25,82.5,695,756,61,1,Low,Approval Delay
+LA-WB-010,West Bengal,Asansol,Expressway,35.0,50,48,3,1,0,5,93.4,95.1,74.9,25,83.8,78.6,89.4,57,No,19,98.7,4,85.5,1011,1045,34,1,Low,Compensation Delay
+LA-KA-011,Karnataka,Mysuru,Industrial Corridor,354.0,943,503,6,3,0,52,91.7,84.6,61.9,61,75.5,79.5,97.1,112,No,24,90.1,5,72.6,412,485,73,1,Low,Compensation Delay
+LA-TG-012,Telangana,Nizamabad,Irrigation,192.1,619,411,5,2,2,80,91.3,100.0,83.9,50,87.0,64.5,99.0,83,No,23,86.1,20,75.5,787,858,71,1,Low,Approval Delay
+LA-KL-013,Kerala,Kochi,Highway,79.2,57,70,8,2,4,39,77.8,93.5,61.1,71,70.7,78.1,84.0,129,No,21,93.7,52,74.0,1016,1122,106,1,Low,Compensation Delay
+LA-UP-014,Uttar Pradesh,Prayagraj,Irrigation,119.7,300,194,5,5,4,129,72.4,95.6,84.9,21,83.8,75.8,82.4,130,Yes,19,89.6,41,76.5,632,668,36,1,Low,Approval Delay
+LA-MP-015,Madhya Pradesh,Bhopal,Metro,64.0,173,155,4,7,4,128,81.8,97.4,61.3,17,74.7,85.8,70.8,169,Yes,39,85.7,61,76.5,899,927,28,0,Low,Approval Delay
+LA-KL-016,Kerala,Thrissur,Railway,127.4,343,282,3,4,2,75,91.6,90.7,73.0,63,74.9,86.0,77.9,109,Yes,15,91.9,51,79.3,598,677,79,1,Low,Approval Delay
+LA-TN-017,Tamil Nadu,Madurai,Irrigation,93.4,222,142,5,2,2,87,64.2,99.8,72.2,54,80.1,79.4,85.4,135,No,21,89.2,24,70.8,789,828,39,1,Low,Approval Delay
+LA-UP-018,Uttar Pradesh,Lucknow,Airport,217.6,459,299,6,5,0,53,94.8,94.5,75.4,43,73.6,82.6,86.8,59,No,22,97.8,49,81.0,636,651,15,0,Low,Approval Delay
+LA-KA-019,Karnataka,Mysuru,Highway,451.1,1100,822,7,4,0,13,83.5,84.7,68.8,42,80.9,87.3,94.9,65,No,22,81.7,9,76.9,687,726,39,1,Low,Compensation Delay
+LA-MH-020,Maharashtra,Nashik,Industrial Corridor,91.7,194,90,7,2,3,87,73.8,89.6,53.6,74,76.3,68.3,74.7,106,No,25,82.6,26,67.6,640,649,9,0,Low,Approval Delay
+LA-RJ-021,Rajasthan,Ajmer,Railway,149.7,199,127,3,2,3,87,85.3,84.1,61.1,62,88.4,93.1,79.6,91,No,17,89.5,23,83.9,643,691,48,1,Low,Approval Delay
+LA-KL-022,Kerala,Kozhikode,Highway,401.7,985,756,3,1,1,30,93.3,100.0,76.6,43,71.5,88.6,85.5,76,No,18,90.2,29,86.1,635,650,15,0,Low,Compensation Delay
+LA-TG-023,Telangana,Hyderabad,Railway,102.4,286,201,6,4,1,59,76.1,99.3,74.5,42,84.3,70.2,90.8,91,No,25,100.0,25,82.5,881,951,70,1,Low,Approval Delay
+LA-RJ-024,Rajasthan,Ajmer,Power Transmission,650.0,1100,702,4,2,2,80,80.0,95.4,82.1,52,68.8,74.4,93.4,124,Yes,19,100.0,26,82.5,875,940,65,1,Low,Approval Delay
+LA-UP-025,Uttar Pradesh,Kanpur,Irrigation,108.1,266,185,4,1,1,41,97.9,88.1,74.0,27,85.0,92.3,95.9,117,No,17,91.7,18,90.6,407,421,14,0,Low,Approval Delay
+LA-KA-026,Karnataka,Belagavi,Irrigation,218.6,308,187,3,1,4,94,87.1,100.0,77.6,57,70.2,77.8,71.9,104,No,17,95.0,46,81.8,371,441,70,1,Low,Approval Delay
+LA-TG-027,Telangana,Hyderabad,Industrial Corridor,136.7,407,251,4,2,0,44,89.0,97.4,91.3,35,76.1,77.2,77.0,82,Yes,19,89.2,7,84.6,593,615,22,0,Low,Approval Delay
+LA-GJ-028,Gujarat,Rajkot,Highway,62.2,129,76,5,5,3,111,87.9,88.5,63.8,56,76.9,75.6,82.4,128,No,25,84.7,30,80.1,521,603,82,1,Low,Approval Delay
+LA-KA-029,Karnataka,Hubballi,Highway,45.0,91,62,2,4,2,1,88.3,81.6,56.3,54,81.8,75.2,75.8,112,No,20,77.9,35,78.2,541,542,1,0,Low,Compensation Delay
+LA-WB-030,West Bengal,Durgapur,Highway,63.2,107,107,3,5,2,71,88.4,86.1,75.4,40,84.5,81.7,79.4,141,Yes,28,100.0,15,88.2,855,912,57,1,Low,Approval Delay
+LA-WB-031,West Bengal,Siliguri,Airport,131.1,284,214,9,3,5,108,75.5,94.7,82.6,44,73.3,82.4,85.7,153,No,28,89.0,27,79.4,1030,1122,92,1,Low,Approval Delay
+LA-UP-032,Uttar Pradesh,Kanpur,Metro,335.8,506,309,4,1,2,49,83.2,100.0,85.3,40,98.7,86.3,84.9,131,Yes,19,86.4,41,89.1,364,407,43,1,Low,Approval Delay
+LA-MH-033,Maharashtra,Thane,Highway,122.6,271,141,7,4,5,105,70.0,90.1,77.0,38,78.5,71.2,73.7,160,No,23,91.2,72,79.4,484,549,65,1,Low,Approval Delay
+LA-RJ-034,Rajasthan,Ajmer,Industrial Corridor,77.0,115,91,15,6,1,34,70.2,96.5,67.1,52,70.3,70.2,90.7,151,Yes,49,92.0,29,68.4,649,707,58,1,Low,Compensation Delay
+LA-WB-035,West Bengal,Siliguri,Industrial Corridor,98.9,206,97,1,4,1,68,89.8,88.8,62.2,72,88.1,85.4,92.9,167,Yes,22,90.5,37,84.0,383,400,17,0,Low,Compensation Delay
+LA-BR-036,Bihar,Muzaffarpur,Industrial Corridor,78.4,114,80,5,2,1,46,73.2,96.1,83.3,39,79.3,85.2,89.8,108,No,22,94.4,1,81.4,382,439,57,1,Low,Approval Delay
+LA-UP-037,Uttar Pradesh,Lucknow,Railway,147.5,355,234,9,1,2,51,83.4,98.1,93.9,16,100.0,76.7,79.0,164,Yes,23,82.7,16,82.2,763,847,84,1,Low,Approval Delay
+LA-GJ-038,Gujarat,Surat,Irrigation,128.8,320,191,9,1,4,80,70.0,100.0,84.2,35,85.7,67.1,81.6,180,Yes,27,79.2,48,77.5,953,1045,92,1,Low,Approval Delay
+LA-MH-039,Maharashtra,Mumbai,Expressway,44.7,80,49,10,2,4,98,74.6,93.3,79.5,47,94.1,73.7,84.3,167,No,30,83.2,15,77.6,808,893,85,1,Low,Approval Delay
+LA-UP-040,Uttar Pradesh,Prayagraj,Expressway,155.4,284,135,8,6,2,97,78.3,82.2,51.7,57,79.0,76.5,75.0,87,No,35,90.2,34,75.4,873,920,47,1,Low,Approval Delay
+LA-WB-041,West Bengal,Durgapur,Highway,153.0,190,117,7,2,0,21,82.4,97.2,88.4,13,91.8,79.4,96.7,64,No,14,88.4,23,85.3,700,769,69,1,Low,Possession Delay
+LA-UP-042,Uttar Pradesh,Prayagraj,Expressway,303.4,397,247,7,2,4,86,72.0,87.8,52.9,60,77.2,51.7,81.3,143,No,22,83.2,42,68.1,1025,1070,45,1,Low,Approval Delay
+LA-TG-043,Telangana,Warangal,Irrigation,42.7,148,108,14,6,4,110,77.0,77.4,58.1,77,57.5,50.1,73.1,85,No,38,73.1,56,66.2,592,663,71,1,Low,Approval Delay
+LA-UP-044,Uttar Pradesh,Lucknow,Industrial Corridor,305.9,719,564,9,1,0,29,70.5,88.6,70.3,48,77.5,65.6,99.0,87,No,25,92.4,17,75.7,968,1050,82,1,Low,Compensation Delay
+LA-WB-045,West Bengal,Asansol,Highway,96.3,289,170,9,3,1,51,82.0,98.1,87.3,15,81.1,80.9,85.7,82,Yes,35,86.7,17,78.8,914,964,50,1,Low,Approval Delay
+LA-WB-046,West Bengal,Asansol,Industrial Corridor,119.7,226,157,12,4,2,63,83.8,100.0,89.5,36,61.0,66.8,82.2,113,No,28,85.1,24,76.2,543,632,89,1,Low,Approval Delay
+LA-BR-047,Bihar,Bhagalpur,Airport,78.3,83,39,3,2,3,81,83.2,97.5,78.0,67,94.5,76.5,78.2,78,No,22,89.8,27,81.6,671,747,76,1,Low,Approval Delay
+LA-WB-048,West Bengal,Kolkata,Highway,247.7,718,541,0,1,3,77,78.4,100.0,82.5,26,80.1,85.6,96.9,112,No,13,100.0,9,87.5,815,855,40,1,Low,Approval Delay
+LA-MH-049,Maharashtra,Mumbai,Metro,341.0,649,484,3,3,2,17,95.1,93.2,67.4,47,85.9,71.5,84.7,144,Yes,21,88.1,17,87.4,803,824,21,0,Low,Compensation Delay
+LA-BR-050,Bihar,Bhagalpur,Highway,112.1,228,151,5,3,0,37,94.9,89.4,62.0,64,80.9,73.4,80.1,132,No,28,96.5,17,82.7,775,840,65,1,Low,Compensation Delay
+LA-BR-051,Bihar,Muzaffarpur,Irrigation,86.2,179,119,5,2,5,91,83.5,95.6,59.1,49,71.2,70.2,99.0,186,Yes,20,89.8,51,74.1,930,997,67,1,Low,Approval Delay
+LA-MH-052,Maharashtra,Nanded,Metro,650.0,1097,850,8,4,3,102,80.9,86.7,56.5,87,66.6,62.0,99.0,128,No,35,81.5,35,74.4,759,822,63,1,Low,Approval Delay
+LA-TG-053,Telangana,Warangal,Industrial Corridor,73.8,130,68,10,2,2,88,77.6,94.6,62.7,62,69.5,64.1,87.9,147,Yes,24,77.8,17,67.1,844,905,61,1,Low,Approval Delay
+LA-WB-054,West Bengal,Asansol,Metro,67.6,130,60,7,9,2,61,75.1,83.8,73.2,33,70.0,81.7,70.2,130,No,30,73.5,46,73.3,989,1050,61,1,Low,Approval Delay
+LA-GJ-055,Gujarat,Gandhinagar,Industrial Corridor,81.1,50,35,4,6,5,135,83.7,79.1,67.7,40,70.8,79.0,75.5,163,Yes,35,94.4,40,81.4,651,672,21,0,Low,Approval Delay
+LA-MH-056,Maharashtra,Kolhapur,Metro,143.6,396,210,13,8,4,99,72.1,99.7,63.3,45,74.4,52.3,65.6,194,Yes,50,91.4,49,74.1,513,638,125,1,Low,Approval Delay
+LA-WB-057,West Bengal,Siliguri,Metro,184.5,495,303,2,4,4,56,83.0,87.7,71.5,61,65.0,67.2,85.7,170,No,34,89.2,46,78.1,919,944,25,0,Low,Approval Delay
+LA-MP-058,Madhya Pradesh,Ujjain,Expressway,145.3,238,150,7,5,7,134,62.0,98.9,92.6,29,77.0,71.3,73.4,118,Yes,32,83.6,77,79.9,622,705,83,1,Low,Approval Delay
+LA-TG-059,Telangana,Karimnagar,Metro,87.0,289,195,7,5,2,61,89.1,96.8,73.7,31,82.7,81.6,81.8,132,No,25,93.7,37,86.4,941,972,31,1,Low,Approval Delay
+LA-UP-060,Uttar Pradesh,Kanpur,Power Transmission,100.3,179,121,7,2,1,61,97.5,92.9,66.2,60,75.6,61.1,99.0,47,No,26,93.5,37,83.1,1024,1068,44,1,Low,Compensation Delay
+LA-OD-061,Odisha,Rourkela,Power Transmission,58.9,182,100,7,7,6,161,75.6,100.0,72.8,53,77.4,58.4,57.2,171,Yes,36,92.8,60,76.4,713,799,86,1,Low,Approval Delay
+LA-KA-062,Karnataka,Bengaluru,Expressway,81.0,242,98,4,1,4,126,74.7,87.9,66.2,58,73.2,75.6,73.8,74,No,12,86.5,27,74.2,815,885,70,1,Low,Approval Delay
+LA-UP-063,Uttar Pradesh,Lucknow,Railway,79.1,212,156,6,4,1,36,89.5,92.9,82.6,37,79.4,87.3,94.3,63,No,22,84.7,38,80.6,803,864,61,1,Low,Compensation Delay
+LA-BR-064,Bihar,Patna,Industrial Corridor,35.0,80,42,6,3,2,32,78.2,100.0,87.9,44,84.2,79.5,89.8,51,No,25,81.0,12,81.9,552,587,35,1,Low,Compensation Delay
+LA-UP-065,Uttar Pradesh,Lucknow,Expressway,182.9,348,214,12,6,2,95,71.0,85.9,58.1,48,73.3,62.2,85.0,78,No,45,74.1,20,67.9,466,472,6,0,Low,Approval Delay
+LA-KA-066,Karnataka,Kalaburagi,Metro,139.1,124,78,4,0,5,55,80.6,95.1,52.4,84,78.6,51.1,79.0,118,No,17,89.1,26,65.8,413,430,17,0,Low,Compensation Delay
+LA-UP-067,Uttar Pradesh,Lucknow,Metro,51.8,81,77,3,1,2,89,81.7,95.8,66.8,77,78.5,68.7,86.8,104,No,18,90.3,8,76.4,1005,1032,27,0,Low,Approval Delay
+LA-BR-068,Bihar,Muzaffarpur,Highway,165.6,357,251,3,6,2,78,91.5,99.1,62.7,80,75.6,73.5,89.8,171,Yes,32,85.5,28,75.3,868,987,119,1,Low,Compensation Delay
+LA-TN-069,Tamil Nadu,Salem,Railway,107.1,310,248,2,5,2,84,84.6,81.9,73.3,66,69.4,64.1,79.4,173,No,19,94.0,36,71.0,622,660,38,1,Low,Approval Delay
+LA-GJ-070,Gujarat,Rajkot,Railway,150.5,247,166,3,0,3,11,90.4,94.4,69.7,48,84.6,76.1,95.3,106,No,16,100.0,26,83.4,869,880,11,0,Low,Compensation Delay
+LA-TN-071,Tamil Nadu,Salem,Highway,46.5,93,76,5,1,0,5,75.4,94.0,89.1,31,100.0,71.2,97.5,68,No,25,100.0,16,88.1,481,543,62,1,Low,Compensation Delay
+LA-WB-072,West Bengal,Kolkata,Railway,61.8,73,89,6,2,2,31,79.4,91.2,65.6,44,93.2,82.9,68.5,152,Yes,29,91.4,40,81.2,534,589,55,1,Low,Compensation Delay
+LA-KL-073,Kerala,Thrissur,Metro,167.7,498,370,5,4,5,68,75.6,100.0,86.7,31,85.8,76.8,68.9,99,No,23,93.3,32,83.1,666,749,83,1,Low,Approval Delay
+LA-WB-074,West Bengal,Asansol,Railway,296.5,776,474,5,3,3,28,69.8,99.8,85.1,26,80.1,84.3,93.4,78,No,25,89.8,29,75.2,805,857,52,1,Low,Approval Delay
+LA-TG-075,Telangana,Hyderabad,Industrial Corridor,60.1,99,52,5,3,0,29,92.8,90.2,72.2,38,80.4,73.3,89.3,61,No,27,92.7,48,79.0,756,780,24,0,Low,Compensation Delay
+LA-WB-076,West Bengal,Asansol,Highway,171.4,331,261,4,5,1,70,82.9,86.2,61.6,92,63.3,59.2,79.5,111,No,33,97.8,36,72.6,629,688,59,1,Low,Compensation Delay
+LA-GJ-077,Gujarat,Surat,Railway,59.7,146,112,5,4,0,8,93.8,96.6,80.0,32,89.7,83.7,95.0,136,Yes,23,87.5,20,93.2,762,782,20,0,Low,Compensation Delay
+LA-TN-078,Tamil Nadu,Tiruchirappalli,Metro,45.7,50,35,7,5,1,80,78.3,86.8,65.3,45,82.1,79.4,89.6,52,No,26,84.7,23,82.8,854,964,110,1,Low,Approval Delay
+LA-KL-079,Kerala,Thrissur,Railway,128.4,286,162,6,4,2,74,86.8,96.2,70.1,54,70.4,68.5,91.2,106,No,28,90.1,55,72.2,852,976,124,1,Low,Approval Delay
+LA-UP-080,Uttar Pradesh,Gorakhpur,Railway,176.2,313,223,6,2,1,30,98.8,93.3,72.9,23,92.1,82.9,95.6,134,Yes,20,88.5,28,89.1,472,476,4,0,Low,Approval Delay
+LA-WB-081,West Bengal,Durgapur,Airport,107.0,218,152,5,1,2,56,78.9,94.1,83.9,12,81.6,97.9,77.5,81,No,18,100.0,19,87.4,792,874,82,1,Low,Approval Delay
+LA-GJ-082,Gujarat,Rajkot,Metro,353.9,909,604,3,4,3,78,88.4,98.0,68.3,52,65.8,85.5,82.3,100,Yes,20,100.0,28,81.8,548,594,46,1,Low,Approval Delay
+LA-BR-083,Bihar,Muzaffarpur,Highway,191.9,345,225,7,0,1,74,93.6,97.7,80.2,25,92.2,76.9,76.6,74,No,19,96.5,8,90.5,785,785,0,0,Low,Approval Delay
+LA-TG-084,Telangana,Nizamabad,Airport,181.6,507,334,6,2,3,55,82.0,97.3,79.3,28,71.4,88.7,82.0,110,No,22,80.2,25,76.0,710,793,83,1,Low,Approval Delay
+LA-MH-085,Maharashtra,Thane,Metro,119.8,226,162,4,2,2,9,98.0,99.5,78.8,2,90.1,73.0,98.1,93,No,21,90.5,44,84.8,386,416,30,1,Low,Possession Delay
+LA-BR-086,Bihar,Gaya,Expressway,72.7,50,38,2,2,4,75,92.8,87.2,65.1,65,76.6,67.3,77.4,166,No,15,89.4,16,76.2,899,983,84,1,Low,Approval Delay
+LA-WB-087,West Bengal,Siliguri,Airport,70.5,66,45,2,3,3,54,86.6,82.0,44.6,53,84.1,75.4,83.1,124,No,16,98.0,47,75.4,775,824,49,1,Low,Compensation Delay
+LA-UP-088,Uttar Pradesh,Agra,Railway,167.4,279,176,5,5,2,68,86.8,95.3,86.6,78,57.2,61.4,83.5,150,No,26,93.6,18,74.4,821,900,79,1,Low,Compensation Delay
+LA-BR-089,Bihar,Patna,Metro,145.7,488,266,3,3,3,101,86.8,93.5,63.3,60,77.6,79.0,84.5,114,No,19,88.1,21,78.3,679,800,121,1,Low,Approval Delay
+LA-KA-090,Karnataka,Mysuru,Highway,59.2,73,69,2,2,3,72,92.1,93.5,72.3,47,82.4,88.2,72.6,163,Yes,22,95.6,30,81.0,1005,1005,0,0,Low,Approval Delay
+LA-UP-091,Uttar Pradesh,Gorakhpur,Expressway,42.7,99,97,6,4,2,82,91.7,95.7,73.5,22,79.0,84.9,88.9,76,No,29,82.1,35,82.2,662,761,99,1,Low,Approval Delay
+LA-OD-092,Odisha,Rourkela,Irrigation,60.5,131,101,10,3,0,0,85.3,91.6,69.9,41,87.7,72.1,96.2,103,No,17,93.9,38,81.2,968,1027,59,1,Low,Compensation Delay
+LA-KL-093,Kerala,Kozhikode,Metro,61.4,160,127,3,1,4,64,78.9,93.4,60.6,46,83.2,77.5,82.1,98,No,17,90.3,22,71.5,983,1043,60,1,Low,Approval Delay
+LA-WB-094,West Bengal,Asansol,Highway,263.4,761,498,1,4,0,26,91.3,100.0,97.0,32,77.6,93.0,84.3,78,No,17,90.3,12,86.7,715,763,48,1,Low,Compensation Delay
+LA-MP-095,Madhya Pradesh,Jabalpur,Highway,236.8,447,332,7,3,4,103,77.2,88.2,64.5,70,72.7,76.9,70.8,186,Yes,21,88.7,46,75.8,1033,1147,114,1,Low,Approval Delay
+LA-OD-096,Odisha,Rourkela,Highway,154.6,310,213,7,3,5,85,84.3,92.9,73.3,33,81.7,76.7,90.7,88,No,31,82.8,30,74.7,368,418,50,1,Low,Approval Delay
+LA-GJ-097,Gujarat,Ahmedabad,Railway,113.0,234,152,6,1,2,41,77.0,93.4,69.1,74,79.3,71.8,82.7,176,Yes,27,97.2,7,84.4,780,833,53,1,Low,Compensation Delay
+LA-WB-098,West Bengal,Kolkata,Metro,91.7,70,35,6,3,1,64,84.9,86.9,76.1,38,100.0,84.4,82.1,177,Yes,24,93.1,18,80.4,960,1052,92,1,Low,Approval Delay
+LA-KL-099,Kerala,Kochi,Highway,51.4,162,111,9,0,8,95,65.7,98.5,84.2,13,88.1,60.6,76.2,165,No,16,86.9,45,77.6,455,545,90,1,Low,Approval Delay
+LA-OD-100,Odisha,Rourkela,Expressway,87.5,196,137,4,0,3,92,83.4,98.2,81.5,34,79.9,83.0,75.3,131,Yes,11,95.3,17,82.8,832,832,0,0,Low,Approval Delay
+LA-KA-101,Karnataka,Kalaburagi,Airport,226.7,525,345,2,2,1,38,83.9,81.7,56.9,87,78.8,72.1,81.2,91,Yes,21,86.8,19,77.4,466,488,22,0,Low,Compensation Delay
+LA-MH-102,Maharashtra,Aurangabad,Highway,65.9,188,129,5,4,3,72,81.7,92.4,73.0,56,81.8,66.3,87.1,138,Yes,19,84.1,39,84.3,932,1013,81,1,Low,Approval Delay
+LA-WB-103,West Bengal,Kolkata,Expressway,85.7,65,35,2,0,5,90,100.0,95.2,84.4,40,83.4,88.7,80.0,156,No,16,97.8,33,89.2,624,684,60,1,Low,Approval Delay
+LA-KL-104,Kerala,Thiruvananthapuram,Highway,330.6,611,430,2,4,4,138,83.4,84.1,74.2,56,81.1,74.7,81.6,134,No,17,94.5,33,82.6,1022,1115,93,1,Low,Approval Delay
+LA-TN-105,Tamil Nadu,Salem,Expressway,150.9,236,110,8,6,3,86,70.6,82.4,49.1,105,68.0,60.9,68.0,112,No,37,89.3,27,65.6,818,906,88,1,Low,Compensation Delay
+LA-MP-106,Madhya Pradesh,Jabalpur,Metro,99.6,139,104,4,1,1,74,88.0,93.6,76.1,65,85.7,67.4,75.5,116,No,26,88.3,8,79.3,817,895,78,1,Low,Approval Delay
+LA-OD-107,Odisha,Rourkela,Metro,89.3,182,117,7,4,3,68,90.2,95.5,94.9,47,82.3,70.3,80.8,74,No,34,79.4,37,79.3,1028,1100,72,1,Low,Approval Delay
+LA-TN-108,Tamil Nadu,Coimbatore,Highway,56.8,163,105,5,0,1,40,82.8,91.7,60.9,77,72.9,71.2,91.1,59,No,15,89.8,29,74.7,485,587,102,1,Low,Compensation Delay
+LA-OD-109,Odisha,Sambalpur,Metro,147.2,339,222,10,3,2,64,70.7,93.6,61.1,39,85.4,80.0,83.2,91,No,43,76.1,31,76.0,888,942,54,1,Low,Approval Delay
+LA-WB-110,West Bengal,Siliguri,Highway,99.3,132,60,10,6,2,78,77.1,99.0,66.5,67,75.8,57.2,88.0,153,No,26,87.7,36,66.4,753,798,45,1,Low,Approval Delay
+LA-WB-111,West Bengal,Kolkata,Highway,66.3,225,137,2,1,5,100,85.8,98.1,73.5,52,92.4,73.1,88.7,133,No,17,97.4,33,78.2,454,515,61,1,Low,Approval Delay
+LA-MP-112,Madhya Pradesh,Ujjain,Irrigation,88.7,169,106,4,6,6,78,79.6,92.5,63.7,46,69.8,66.9,79.9,173,No,25,91.9,37,75.9,412,461,49,1,Low,Approval Delay
+LA-TG-113,Telangana,Hyderabad,Metro,56.6,181,89,4,1,1,0,83.6,97.1,88.8,31,81.8,96.1,95.0,125,Yes,18,81.2,22,87.8,934,1004,70,1,Low,Compensation Delay
+LA-KL-114,Kerala,Thiruvananthapuram,Metro,247.2,553,340,8,6,1,14,76.2,93.3,62.3,49,83.5,68.0,90.2,71,No,29,78.1,26,71.3,475,553,78,1,Low,Compensation Delay
+LA-MP-115,Madhya Pradesh,Indore,Highway,142.6,314,152,3,1,1,50,92.3,97.9,76.4,42,83.5,74.8,99.0,74,No,19,95.3,1,87.2,1036,1091,55,1,Low,Approval Delay
+LA-UP-116,Uttar Pradesh,Agra,Airport,40.4,103,88,6,4,0,17,81.4,92.6,70.1,45,87.5,77.8,88.5,77,No,30,91.4,5,80.4,775,807,32,1,Low,Compensation Delay
+LA-TG-117,Telangana,Karimnagar,Irrigation,35.0,76,35,6,2,2,70,76.5,96.0,77.6,63,78.7,71.1,78.1,130,Yes,23,85.2,22,69.5,906,978,72,1,Low,Approval Delay
+LA-MH-118,Maharashtra,Pune,Metro,107.7,99,65,4,3,5,107,90.8,90.2,80.6,36,89.1,78.8,91.6,145,No,21,81.1,41,87.1,893,975,82,1,Low,Approval Delay
+LA-KL-119,Kerala,Kochi,Railway,118.2,188,158,5,3,5,101,83.5,92.1,65.7,86,78.7,65.6,69.1,141,No,27,92.1,49,77.9,1017,1107,90,1,Low,Approval Delay
+LA-TN-120,Tamil Nadu,Coimbatore,Highway,158.1,226,155,8,1,2,64,81.3,91.8,67.9,39,85.1,69.2,91.9,191,Yes,27,84.0,41,76.9,636,682,46,1,Low,Approval Delay
+LA-WB-121,West Bengal,Kolkata,Highway,334.1,479,343,7,2,0,45,82.3,94.3,74.7,58,66.9,71.0,93.3,51,No,20,82.3,33,74.6,696,732,36,1,Low,Compensation Delay
+LA-TG-122,Telangana,Karimnagar,Power Transmission,66.9,91,39,5,0,1,11,76.1,91.2,68.8,95,74.1,66.7,83.4,138,Yes,19,100.0,8,74.8,630,636,6,0,Low,Compensation Delay
+LA-GJ-123,Gujarat,Ahmedabad,Highway,72.4,146,96,8,3,4,82,83.2,100.0,62.3,61,80.5,71.5,75.7,120,Yes,20,94.9,52,76.6,789,846,57,1,Low,Approval Delay
+LA-GJ-124,Gujarat,Surat,Railway,65.0,57,35,3,1,1,7,99.0,98.2,95.8,19,90.9,93.0,82.2,63,No,13,95.9,25,92.7,702,774,72,1,Low,Compensation Delay
+LA-MP-125,Madhya Pradesh,Indore,Highway,149.8,337,221,6,5,2,40,81.6,89.7,55.7,68,63.0,74.6,82.8,54,No,37,85.2,30,72.3,769,837,68,1,Low,Compensation Delay
+LA-MP-126,Madhya Pradesh,Indore,Irrigation,76.5,184,196,5,1,2,46,76.5,91.3,67.9,46,90.2,82.2,84.3,153,No,22,98.2,18,77.0,679,698,19,0,Low,Compensation Delay
+LA-GJ-127,Gujarat,Bhavnagar,Irrigation,64.5,125,57,3,4,4,85,94.0,92.7,70.2,58,92.9,83.7,61.0,219,Yes,22,92.9,31,87.0,1022,1064,42,1,Low,Approval Delay
+LA-GJ-128,Gujarat,Vadodara,Railway,99.4,269,217,2,4,1,77,100.0,83.5,54.6,87,72.2,82.4,95.9,171,Yes,24,81.0,19,83.1,408,493,85,1,Low,Compensation Delay
+LA-KA-129,Karnataka,Bengaluru,Expressway,199.4,319,252,3,1,1,1,89.4,92.4,67.7,16,95.7,82.6,82.6,70,No,18,93.9,9,86.5,695,717,22,0,Low,Compensation Delay
+LA-WB-130,West Bengal,Asansol,Irrigation,275.0,847,485,6,4,2,72,90.1,93.2,69.8,53,97.2,71.2,89.0,111,Yes,22,87.9,18,88.8,415,485,70,1,Low,Approval Delay
+LA-GJ-131,Gujarat,Ahmedabad,Highway,35.0,50,35,7,6,2,100,86.5,87.1,75.0,62,75.0,65.6,94.5,102,No,35,93.2,23,79.5,884,913,29,0,Low,Approval Delay
+LA-WB-132,West Bengal,Kolkata,Expressway,221.0,365,214,8,4,3,115,81.4,92.6,86.6,57,71.5,60.7,99.0,132,No,16,89.7,57,74.9,854,909,55,1,Low,Approval Delay
+LA-RJ-133,Rajasthan,Ajmer,Metro,540.6,921,631,10,2,2,27,74.9,94.7,63.8,96,66.3,61.7,69.7,100,No,26,85.1,33,65.3,650,650,0,0,Low,Compensation Delay
+LA-MH-134,Maharashtra,Thane,Power Transmission,177.1,373,245,2,4,4,59,90.2,86.5,76.5,46,85.5,75.4,71.1,106,No,25,83.2,21,82.8,836,913,77,1,Low,Approval Delay
+LA-GJ-135,Gujarat,Gandhinagar,Industrial Corridor,179.3,544,419,10,5,2,37,69.6,89.1,68.4,62,76.9,61.8,85.1,145,No,36,87.9,40,73.8,846,921,75,1,Low,Compensation Delay
+LA-WB-136,West Bengal,Kolkata,Railway,98.4,228,154,4,1,2,67,85.0,87.0,65.6,76,83.2,70.6,91.0,114,No,13,91.1,15,83.0,723,764,41,1,Low,Compensation Delay
+LA-MH-137,Maharashtra,Nagpur,Railway,112.0,384,306,3,3,3,102,81.2,87.8,66.0,56,74.0,80.1,89.4,103,No,22,100.0,21,78.0,508,561,53,1,Low,Approval Delay
+LA-MH-138,Maharashtra,Pune,Highway,187.7,442,283,8,2,1,38,89.8,92.5,61.1,69,77.2,60.2,91.4,76,No,16,99.0,35,76.1,600,634,34,1,Low,Compensation Delay
+LA-MP-139,Madhya Pradesh,Gwalior,Expressway,74.4,159,100,10,1,5,97,71.1,89.8,53.9,89,85.6,46.4,74.2,134,No,21,91.3,36,69.4,663,672,9,0,Low,Approval Delay
+LA-WB-140,West Bengal,Durgapur,Expressway,539.4,1100,792,5,2,7,115,74.7,89.2,68.2,22,85.9,71.0,79.7,155,Yes,26,90.9,43,82.5,815,849,34,1,Low,Approval Delay
+LA-MP-141,Madhya Pradesh,Jabalpur,Metro,577.7,820,619,5,3,2,60,87.8,85.3,61.4,48,95.9,86.3,82.6,98,No,24,88.1,24,81.4,705,794,89,1,Low,Approval Delay
+LA-KA-142,Karnataka,Kalaburagi,Highway,218.3,394,314,7,3,3,55,89.1,96.4,68.2,47,81.1,92.1,79.9,168,No,29,84.4,30,82.2,817,846,29,0,Low,Approval Delay
+LA-WB-143,West Bengal,Asansol,Airport,108.8,260,182,5,6,2,64,77.6,88.9,60.4,77,73.7,79.7,74.9,118,No,28,100.0,31,77.7,428,494,66,1,Low,Compensation Delay
+LA-MP-144,Madhya Pradesh,Jabalpur,Airport,96.6,252,151,5,1,0,59,92.9,100.0,74.2,57,91.3,83.7,99.0,74,No,19,88.0,6,84.6,878,974,96,1,Low,Compensation Delay
+LA-MP-145,Madhya Pradesh,Bhopal,Irrigation,300.4,815,644,7,3,2,47,86.9,93.1,83.6,58,73.1,67.4,78.6,98,Yes,17,88.4,26,77.2,806,846,40,1,Low,Compensation Delay
+LA-GJ-146,Gujarat,Gandhinagar,Power Transmission,210.6,451,242,5,3,1,50,83.6,90.4,78.3,38,88.2,73.7,86.2,78,No,19,82.8,17,77.9,809,822,13,0,Low,Approval Delay
+LA-MH-147,Maharashtra,Nanded,Irrigation,137.5,316,234,9,5,3,108,82.7,90.2,71.3,32,82.0,66.3,81.2,164,Yes,25,84.5,30,77.8,999,1065,66,1,Low,Approval Delay
+LA-KL-148,Kerala,Kozhikode,Expressway,217.2,474,367,10,2,2,58,75.4,94.9,85.2,48,72.0,61.2,69.2,188,Yes,24,87.9,28,75.5,739,825,86,1,Low,Approval Delay
+LA-OD-149,Odisha,Rourkela,Airport,179.7,303,230,7,1,1,86,84.8,100.0,84.9,24,70.9,72.1,71.3,90,No,23,93.1,15,83.9,687,709,22,0,Low,Approval Delay
+LA-KL-150,Kerala,Thiruvananthapuram,Metro,440.5,973,630,9,7,3,64,77.2,100.0,94.2,57,78.8,58.3,74.5,147,No,27,79.8,30,78.5,914,970,56,1,Low,Approval Delay
+LA-TG-151,Telangana,Hyderabad,Metro,321.7,505,291,8,7,2,65,67.4,88.2,65.7,53,91.1,66.1,80.6,111,No,36,86.6,44,72.5,779,860,81,1,Low,Approval Delay
+LA-MH-152,Maharashtra,Nashik,Highway,498.8,1089,713,3,4,1,66,85.8,86.8,75.3,39,82.1,68.0,71.0,115,Yes,17,97.9,16,81.1,594,687,93,1,Low,Approval Delay
+LA-KA-153,Karnataka,Bengaluru,Highway,253.4,356,206,10,2,3,75,64.2,98.2,98.0,12,83.8,88.3,77.3,122,No,23,96.8,28,80.3,957,977,20,0,Low,Approval Delay
+LA-UP-154,Uttar Pradesh,Gorakhpur,Highway,53.6,163,120,3,5,7,151,63.2,96.5,80.6,39,82.9,86.3,84.7,126,No,29,100.0,33,80.8,557,643,86,1,Low,Approval Delay
+LA-RJ-155,Rajasthan,Udaipur,Irrigation,39.0,76,99,8,7,0,47,85.5,85.6,53.0,100,63.5,64.8,84.7,91,No,27,85.3,9,77.6,569,653,84,1,Low,Compensation Delay
+LA-MH-156,Maharashtra,Nashik,Expressway,239.2,616,342,7,7,0,24,82.0,90.9,71.5,63,59.6,68.8,76.3,81,No,36,89.2,34,77.7,481,531,50,1,Low,Compensation Delay
+LA-MH-157,Maharashtra,Aurangabad,Expressway,94.9,101,97,8,3,4,72,77.8,85.7,61.4,57,82.9,54.8,71.2,73,No,35,98.3,51,74.2,847,847,0,0,Low,Approval Delay
+LA-KL-158,Kerala,Kozhikode,Metro,106.7,200,145,6,5,3,60,81.5,92.9,80.2,45,93.1,82.8,69.2,123,No,29,96.8,15,84.7,848,863,15,0,Low,Approval Delay
+LA-UP-159,Uttar Pradesh,Varanasi,Railway,198.1,469,393,8,3,4,112,72.8,85.9,56.4,73,71.7,66.9,84.4,104,No,27,84.2,36,68.3,629,737,108,1,Low,Approval Delay
+LA-KL-160,Kerala,Thiruvananthapuram,Highway,64.4,143,61,9,3,2,36,87.7,89.8,81.7,47,78.9,77.5,96.1,154,No,26,84.8,22,81.3,840,877,37,1,Low,Compensation Delay
+LA-MH-161,Maharashtra,Kolhapur,Railway,142.7,273,183,3,5,0,60,95.1,97.5,75.4,13,90.7,99.0,99.0,87,No,24,86.0,27,88.0,390,451,61,1,Low,Approval Delay
+LA-TG-162,Telangana,Warangal,Expressway,184.1,303,253,7,3,1,46,88.0,88.2,72.2,42,57.9,80.4,93.1,146,Yes,33,84.5,23,80.4,372,399,27,0,Low,Approval Delay
+LA-OD-163,Odisha,Sambalpur,Industrial Corridor,116.2,203,88,3,1,0,28,84.2,96.2,96.3,19,81.6,75.3,95.5,104,Yes,13,99.3,12,86.6,832,840,8,0,Low,Approval Delay
+LA-TG-164,Telangana,Nizamabad,Railway,161.6,329,260,10,2,2,58,74.1,84.6,64.3,42,74.7,65.6,85.4,110,Yes,20,86.5,16,69.0,404,404,0,0,Low,Approval Delay
+LA-WB-165,West Bengal,Kolkata,Railway,50.4,50,35,3,1,1,54,98.7,100.0,78.0,47,95.9,79.9,83.8,120,No,17,85.1,18,87.4,1044,1116,72,1,Low,Approval Delay
+LA-RJ-166,Rajasthan,Jaipur,Railway,196.7,492,324,7,2,1,42,87.7,85.8,79.1,26,84.9,72.8,98.1,84,No,9,83.5,28,82.5,892,934,42,1,Low,Approval Delay
+LA-KL-167,Kerala,Thrissur,Industrial Corridor,42.2,88,39,4,2,5,72,78.7,100.0,76.8,26,73.8,73.5,79.3,149,No,18,90.6,48,72.2,789,812,23,0,Low,Approval Delay
+LA-BR-168,Bihar,Gaya,Railway,65.5,164,89,2,4,4,96,91.7,98.6,79.4,21,74.7,84.0,85.8,92,No,19,97.7,38,89.1,786,881,95,1,Low,Approval Delay
+LA-MH-169,Maharashtra,Pune,Irrigation,123.6,229,127,7,2,2,44,83.3,89.2,75.9,54,82.8,66.2,97.9,67,No,26,85.8,13,76.2,935,979,44,1,Low,Compensation Delay
+LA-BR-170,Bihar,Gaya,Metro,84.3,255,213,1,3,8,149,85.7,88.0,54.7,68,83.5,74.5,61.1,198,No,23,99.4,47,81.4,943,1003,60,1,Low,Approval Delay
+LA-RJ-171,Rajasthan,Jaipur,Irrigation,55.1,154,86,6,4,2,48,78.4,95.5,61.9,49,74.4,74.9,80.1,110,No,35,94.9,36,75.2,414,457,43,1,Low,Compensation Delay
+LA-RJ-172,Rajasthan,Kota,Irrigation,214.5,342,259,6,2,4,97,70.5,94.9,76.1,53,74.0,73.4,75.3,149,Yes,20,91.8,15,72.5,571,601,30,1,Low,Approval Delay
+LA-BR-173,Bihar,Gaya,Highway,164.2,282,195,5,2,4,89,66.1,94.2,64.5,37,89.3,69.2,75.3,93,No,20,97.1,31,71.7,1018,1067,49,1,Low,Approval Delay
+LA-UP-174,Uttar Pradesh,Prayagraj,Highway,40.9,164,89,4,4,3,85,78.5,88.0,69.5,25,80.3,80.4,77.9,138,No,20,90.7,24,81.7,808,846,38,1,Low,Approval Delay
+LA-MH-175,Maharashtra,Thane,Highway,64.4,128,41,3,4,1,58,95.7,99.6,74.1,66,66.4,83.2,86.8,93,No,24,89.6,6,79.3,978,1009,31,1,Low,Compensation Delay
+LA-MP-176,Madhya Pradesh,Bhopal,Power Transmission,92.9,219,151,8,0,1,24,82.1,89.2,72.8,22,85.7,81.9,86.5,105,Yes,19,84.6,13,83.6,454,514,60,1,Low,Compensation Delay
+LA-MH-177,Maharashtra,Nanded,Highway,224.8,528,330,3,5,4,78,74.1,88.8,73.7,49,67.9,82.8,68.7,117,No,27,94.5,32,77.1,676,710,34,1,Low,Approval Delay
+LA-WB-178,West Bengal,Siliguri,Railway,111.2,328,238,9,1,2,25,87.2,93.2,84.6,16,94.4,71.5,94.2,130,Yes,20,82.2,24,80.5,735,735,0,0,Low,Approval Delay
+LA-UP-179,Uttar Pradesh,Kanpur,Power Transmission,208.6,285,161,8,2,2,92,73.2,91.1,74.1,58,78.0,67.9,81.5,80,No,32,92.4,19,76.5,714,819,105,1,Low,Approval Delay
+LA-BR-180,Bihar,Muzaffarpur,Expressway,269.1,681,411,8,2,2,74,71.4,98.9,78.2,18,100.0,78.6,94.5,93,Yes,20,86.4,1,79.4,841,868,27,0,Low,Approval Delay
+LA-UP-181,Uttar Pradesh,Lucknow,Irrigation,206.4,595,366,4,6,2,25,91.1,87.5,57.0,60,62.1,81.9,79.7,89,No,39,82.1,34,81.0,976,1042,66,1,Low,Compensation Delay
+LA-MP-182,Madhya Pradesh,Indore,Highway,46.6,96,75,3,1,1,31,73.8,90.0,62.9,40,87.2,77.7,99.0,129,Yes,16,88.8,16,75.6,891,943,52,1,Low,Compensation Delay
+LA-OD-183,Odisha,Rourkela,Irrigation,77.8,174,78,7,2,2,59,92.3,98.5,81.3,49,87.2,69.9,88.8,139,Yes,22,79.4,42,85.6,566,592,26,0,Low,Approval Delay
+LA-TG-184,Telangana,Nizamabad,Irrigation,76.9,109,54,9,3,2,53,75.5,91.9,74.2,28,82.0,72.8,84.4,79,No,27,100.0,16,85.0,580,605,25,0,Low,Approval Delay
+LA-TG-185,Telangana,Hyderabad,Metro,70.7,233,131,6,2,1,11,88.3,100.0,87.2,40,86.5,81.3,97.3,94,No,22,89.1,11,81.0,1044,1088,44,1,Low,Compensation Delay
+LA-TN-186,Tamil Nadu,Madurai,Expressway,96.7,292,235,4,3,0,43,87.3,100.0,89.6,45,81.7,70.1,99.0,124,Yes,18,96.2,19,87.3,592,664,72,1,Low,Compensation Delay
+LA-BR-187,Bihar,Patna,Highway,102.7,285,177,6,4,2,64,85.3,93.3,79.6,21,91.5,77.2,91.6,122,No,33,89.2,37,83.3,654,736,82,1,Low,Approval Delay
+LA-OD-188,Odisha,Cuttack,Highway,146.7,446,331,5,4,1,51,84.3,93.2,64.0,53,82.7,83.3,75.7,102,No,24,86.4,9,79.8,1023,1134,111,1,Low,Compensation Delay
+LA-OD-189,Odisha,Rourkela,Railway,191.5,493,374,6,3,6,130,76.2,89.8,74.8,52,75.9,57.0,83.1,140,No,27,88.3,25,75.1,781,901,120,1,Low,Approval Delay
+LA-MP-190,Madhya Pradesh,Sagar,Irrigation,427.0,528,384,5,2,3,119,93.7,98.1,62.5,62,87.3,71.0,93.0,122,No,14,96.5,56,83.0,398,474,76,1,Low,Approval Delay
+LA-BR-191,Bihar,Muzaffarpur,Irrigation,128.9,351,274,4,5,3,130,85.1,94.4,80.5,48,82.2,85.2,80.5,125,No,20,84.6,41,82.4,451,496,45,1,Low,Approval Delay
+LA-WB-192,West Bengal,Durgapur,Highway,100.2,93,61,7,3,3,112,76.8,87.1,76.8,29,82.5,64.4,81.3,119,No,25,89.1,39,77.4,633,725,92,1,Low,Approval Delay
+LA-MP-193,Madhya Pradesh,Ujjain,Irrigation,650.0,1100,654,4,2,3,70,88.4,99.6,71.0,58,78.8,70.7,90.3,116,No,12,93.5,42,77.1,516,617,101,1,Low,Approval Delay
+LA-UP-194,Uttar Pradesh,Prayagraj,Railway,160.1,151,87,4,1,1,54,86.7,92.0,81.6,53,89.7,71.8,94.7,100,No,20,100.0,39,83.9,986,1027,41,1,Low,Approval Delay
+LA-WB-195,West Bengal,Kolkata,Airport,75.3,62,70,7,6,2,69,94.0,87.4,58.9,63,64.4,70.1,84.2,111,No,35,76.4,27,78.7,657,748,91,1,Low,Approval Delay
+LA-OD-196,Odisha,Cuttack,Highway,54.7,133,46,5,2,4,66,77.6,93.4,58.1,68,83.1,77.6,74.2,61,No,26,90.7,25,72.3,809,917,108,1,Low,Approval Delay
+LA-KA-197,Karnataka,Belagavi,Airport,443.2,990,643,7,3,2,64,71.5,100.0,88.6,24,86.6,67.0,99.0,110,No,25,92.7,3,79.0,753,825,72,1,Low,Approval Delay
+LA-KA-198,Karnataka,Bengaluru,Irrigation,45.2,91,69,6,4,1,53,86.9,93.5,82.3,36,83.6,71.9,90.2,128,Yes,28,93.8,18,85.4,493,585,92,1,Low,Approval Delay
+LA-WB-199,West Bengal,Asansol,Expressway,162.4,308,184,5,6,1,55,78.8,88.7,80.1,28,77.6,81.2,99.0,70,No,27,87.9,14,80.8,558,607,49,1,Low,Approval Delay
+LA-MH-200,Maharashtra,Nanded,Irrigation,92.8,255,203,5,3,4,89,83.7,91.1,77.9,71,75.5,66.8,80.3,114,No,17,92.7,38,77.5,840,842,2,0,Low,Approval Delay
+LA-UP-201,Uttar Pradesh,Varanasi,Irrigation,95.5,63,59,2,1,4,75,90.0,97.2,71.5,36,87.0,87.6,82.5,146,No,15,100.0,22,89.8,727,807,80,1,Low,Approval Delay
+LA-MP-202,Madhya Pradesh,Gwalior,Highway,153.5,308,244,5,1,2,39,76.4,93.7,67.8,48,78.0,71.7,94.4,103,No,13,98.9,28,73.9,628,693,65,1,Low,Compensation Delay
+LA-TG-203,Telangana,Hyderabad,Industrial Corridor,131.1,195,143,4,4,5,108,84.9,90.3,75.7,64,74.8,79.8,64.2,143,Yes,17,93.0,40,82.7,868,880,12,0,Low,Approval Delay
+LA-UP-204,Uttar Pradesh,Agra,Highway,59.5,192,141,6,6,2,76,86.6,91.0,61.7,52,65.0,67.6,75.4,128,No,31,98.2,16,72.8,1043,1049,6,0,Low,Approval Delay
+LA-GJ-205,Gujarat,Rajkot,Industrial Corridor,89.9,212,192,5,1,0,43,86.8,100.0,77.8,18,92.4,85.1,99.0,63,No,25,84.5,9,85.5,917,962,45,1,Low,Approval Delay
+LA-KA-206,Karnataka,Hubballi,Power Transmission,149.1,279,175,6,2,3,75,70.4,94.4,69.9,46,83.1,70.2,95.0,97,No,23,91.3,50,74.3,921,981,60,1,Low,Approval Delay
+LA-WB-207,West Bengal,Asansol,Highway,365.3,835,582,4,4,0,21,98.7,89.6,72.5,41,81.9,71.6,99.0,40,No,34,83.7,21,82.1,464,533,69,1,Low,Compensation Delay
+LA-KA-208,Karnataka,Hubballi,Highway,321.4,797,627,7,3,3,51,75.1,98.8,78.1,52,72.2,57.8,80.9,114,No,26,95.9,22,75.3,869,936,67,1,Low,Approval Delay
+LA-WB-209,West Bengal,Siliguri,Airport,239.7,639,478,3,5,4,64,80.1,90.7,70.4,50,81.9,78.3,82.3,148,No,31,100.0,9,81.1,556,606,50,1,Low,Approval Delay
+LA-WB-210,West Bengal,Kolkata,Metro,35.0,114,91,5,3,3,128,69.4,91.2,78.7,50,72.0,74.4,81.1,129,Yes,20,94.9,30,74.8,908,993,85,1,Low,Approval Delay
+LA-WB-211,West Bengal,Siliguri,Power Transmission,56.1,121,71,6,2,3,63,83.2,83.7,78.5,53,76.6,67.2,80.3,116,No,22,85.4,15,75.2,389,450,61,1,Low,Approval Delay
+LA-KA-212,Karnataka,Hubballi,Expressway,123.8,334,196,4,6,2,51,91.0,84.7,53.4,58,74.6,66.2,81.8,166,Yes,23,89.2,41,75.6,657,719,62,1,Low,Compensation Delay
+LA-OD-213,Odisha,Rourkela,Railway,266.8,627,424,1,4,4,66,87.8,85.4,71.3,64,77.6,65.6,66.2,158,No,28,87.2,18,77.7,614,701,87,1,Low,Approval Delay
+LA-RJ-214,Rajasthan,Kota,Railway,53.2,104,80,3,2,1,37,78.5,96.0,79.2,65,76.4,79.7,99.0,108,No,12,94.1,26,80.0,577,637,60,1,Low,Compensation Delay
+LA-TN-215,Tamil Nadu,Tiruchirappalli,Industrial Corridor,142.7,388,240,12,4,5,84,62.3,92.3,73.8,27,79.3,65.6,71.6,108,No,25,83.0,29,67.5,849,876,27,0,Low,Approval Delay
+LA-KA-216,Karnataka,Mysuru,Irrigation,132.2,277,162,4,2,2,36,89.2,95.4,75.4,57,91.0,68.1,83.6,123,Yes,18,87.8,35,77.2,641,697,56,1,Low,Compensation Delay
+LA-TN-217,Tamil Nadu,Tiruchirappalli,Highway,162.7,239,111,8,0,2,51,83.9,90.4,77.1,49,93.9,74.8,99.0,86,No,18,83.9,19,83.8,573,622,49,1,Low,Approval Delay
+LA-TG-218,Telangana,Nizamabad,Railway,380.7,966,603,7,3,0,8,89.3,91.6,63.9,65,86.1,69.7,79.3,73,No,21,85.0,28,76.7,705,764,59,1,Low,Compensation Delay
+LA-TG-219,Telangana,Warangal,Power Transmission,102.8,332,306,6,4,2,59,85.1,94.3,70.4,41,98.1,62.2,71.4,147,Yes,33,83.0,17,77.9,683,749,66,1,Low,Approval Delay
+LA-WB-220,West Bengal,Siliguri,Irrigation,97.3,188,106,7,3,3,113,66.2,100.0,70.9,53,76.4,66.3,75.2,122,Yes,40,88.5,11,74.8,745,825,80,1,Low,Approval Delay
+LA-GJ-221,Gujarat,Vadodara,Railway,436.4,968,747,4,3,1,27,95.4,83.5,64.9,60,71.7,80.7,88.6,125,No,22,91.5,34,79.7,430,532,102,1,Low,Compensation Delay
+LA-UP-222,Uttar Pradesh,Lucknow,Highway,104.6,204,127,4,4,2,71,89.9,87.7,85.0,18,100.0,80.8,79.6,97,No,22,95.4,38,85.0,453,522,69,1,Low,Approval Delay
+LA-RJ-223,Rajasthan,Kota,Railway,92.8,200,139,8,5,3,47,67.2,86.8,68.3,54,86.2,61.8,65.9,124,No,33,78.6,37,71.2,586,676,90,1,Low,Compensation Delay
+LA-WB-224,West Bengal,Siliguri,Metro,150.1,468,325,6,7,3,74,81.5,82.1,56.5,93,63.1,56.1,82.7,132,No,32,89.4,16,71.9,978,1034,56,1,Low,Compensation Delay
+LA-KA-225,Karnataka,Belagavi,Railway,35.0,84,50,5,7,4,54,72.9,78.5,67.8,83,71.1,64.7,63.1,135,Yes,27,90.7,73,72.5,653,852,199,1,Medium,Compensation Delay
+LA-UP-226,Uttar Pradesh,Agra,Power Transmission,51.1,50,41,7,1,0,0,66.6,92.9,76.1,53,80.6,76.0,99.0,75,No,25,94.1,12,77.6,930,991,61,1,Low,Compensation Delay
+LA-UP-227,Uttar Pradesh,Varanasi,Highway,527.1,959,777,7,1,2,53,85.9,96.3,64.3,58,89.4,68.1,86.1,81,No,23,100.0,35,75.7,474,574,100,1,Low,Compensation Delay
+LA-KA-228,Karnataka,Bengaluru,Railway,69.0,178,176,5,4,2,84,74.9,90.3,84.0,42,77.0,65.9,89.6,85,Yes,24,91.6,16,78.5,629,745,116,1,Low,Approval Delay
+LA-OD-229,Odisha,Bhubaneswar,Highway,172.1,398,331,2,1,3,68,92.2,99.7,85.0,48,92.0,74.7,81.7,98,No,17,91.9,21,83.9,458,507,49,1,Low,Approval Delay
+LA-MP-230,Madhya Pradesh,Ujjain,Railway,49.0,50,53,5,1,7,121,80.9,100.0,67.2,54,73.0,67.3,65.8,121,No,18,94.1,55,74.4,468,534,66,1,Low,Approval Delay
+LA-KL-231,Kerala,Thiruvananthapuram,Metro,301.0,772,539,4,2,2,40,62.4,99.7,87.7,50,85.8,62.7,77.0,62,No,23,93.8,16,73.4,385,449,64,1,Low,Compensation Delay
+LA-KA-232,Karnataka,Mangaluru,Airport,363.4,482,298,3,3,0,51,84.0,95.6,87.8,3,70.1,91.9,98.8,44,No,16,82.8,20,83.4,382,452,70,1,Low,Approval Delay
+LA-MP-233,Madhya Pradesh,Indore,Expressway,38.6,124,60,5,4,4,108,65.5,95.0,71.0,39,93.8,67.8,78.0,173,Yes,17,92.8,50,74.2,684,783,99,1,Low,Approval Delay
+LA-WB-234,West Bengal,Asansol,Airport,97.0,305,150,5,6,2,38,77.9,87.6,52.4,78,74.0,65.2,88.4,159,No,23,90.1,38,72.2,990,1075,85,1,Low,Compensation Delay
+LA-UP-235,Uttar Pradesh,Prayagraj,Metro,102.2,177,150,5,4,2,62,90.6,92.0,86.3,10,87.9,83.9,83.6,115,No,27,89.0,28,82.9,814,845,31,1,Low,Approval Delay
+LA-KA-236,Karnataka,Hubballi,Highway,101.0,236,179,7,5,1,62,88.5,81.9,61.6,85,83.4,59.9,74.3,41,No,29,80.1,38,73.3,455,537,82,1,Low,Compensation Delay
+LA-MH-237,Maharashtra,Aurangabad,Irrigation,82.5,162,131,6,6,8,126,66.5,81.3,50.2,75,72.8,57.8,56.1,183,No,30,77.5,43,63.8,700,852,152,1,Medium,Approval Delay
+LA-UP-238,Uttar Pradesh,Gorakhpur,Highway,358.6,821,549,4,4,3,24,81.3,97.0,84.2,41,66.6,83.2,83.2,94,No,17,86.9,14,80.2,766,833,67,1,Low,Compensation Delay
+LA-RJ-239,Rajasthan,Udaipur,Railway,79.7,221,146,6,2,1,44,83.8,89.7,60.1,83,88.9,64.0,78.7,100,No,22,83.4,46,81.4,423,461,38,1,Low,Compensation Delay
+LA-GJ-240,Gujarat,Ahmedabad,Railway,35.0,50,80,7,3,3,91,73.8,92.1,82.4,41,83.1,70.6,88.3,77,No,16,77.9,40,76.1,625,626,1,0,Low,Approval Delay
+LA-KA-241,Karnataka,Bengaluru,Railway,53.7,50,35,9,3,3,54,81.7,94.3,81.8,27,78.7,69.9,79.7,106,No,17,81.0,41,76.8,419,490,71,1,Low,Approval Delay
+LA-GJ-242,Gujarat,Vadodara,Railway,361.1,969,655,7,4,1,50,69.8,88.6,70.7,44,66.8,80.0,80.3,108,No,35,87.5,47,67.2,503,590,87,1,Low,Approval Delay
+LA-KL-243,Kerala,Kozhikode,Highway,396.4,496,331,5,6,3,81,80.7,88.7,64.7,49,75.8,76.6,84.3,177,Yes,33,86.2,40,74.3,850,929,79,1,Low,Approval Delay
+LA-MH-244,Maharashtra,Kolhapur,Industrial Corridor,35.0,106,48,7,1,5,53,60.3,93.2,68.3,26,75.6,67.0,89.2,184,Yes,22,90.4,29,66.1,752,855,103,1,Low,Approval Delay
+LA-BR-245,Bihar,Bhagalpur,Railway,66.3,150,131,3,2,4,93,83.7,84.6,53.1,62,77.9,75.0,78.5,181,Yes,22,91.4,30,76.4,510,530,20,0,Low,Approval Delay
+LA-RJ-246,Rajasthan,Jodhpur,Railway,299.2,849,660,4,1,6,124,60.6,96.1,87.7,16,78.0,76.5,82.8,182,Yes,19,93.0,32,77.1,830,924,94,1,Low,Approval Delay
+LA-KL-247,Kerala,Kochi,Irrigation,172.5,247,202,5,2,5,104,85.3,95.0,68.5,58,78.3,74.1,70.0,116,No,19,89.5,23,79.8,459,545,86,1,Low,Approval Delay
+LA-BR-248,Bihar,Gaya,Industrial Corridor,63.9,133,117,7,3,5,92,84.3,97.0,80.0,58,77.3,73.3,73.2,95,No,26,85.4,53,82.0,590,661,71,1,Low,Approval Delay
+LA-TN-249,Tamil Nadu,Madurai,Industrial Corridor,125.1,291,207,7,3,6,107,77.3,90.0,60.3,87,63.6,63.3,63.4,197,Yes,28,83.7,67,71.1,631,741,110,1,Low,Approval Delay
+LA-OD-250,Odisha,Rourkela,Industrial Corridor,101.3,204,188,5,2,1,32,89.8,96.9,80.3,55,92.6,70.1,99.0,125,Yes,22,93.9,26,82.0,410,442,32,1,Low,Compensation Delay
+LA-MH-251,Maharashtra,Nagpur,Airport,88.4,265,211,6,2,2,94,72.4,98.4,87.1,39,82.0,72.7,85.9,144,Yes,16,98.5,24,83.4,620,674,54,1,Low,Approval Delay
+LA-OD-252,Odisha,Bhubaneswar,Irrigation,650.0,1094,850,3,2,3,68,82.8,94.1,66.4,82,77.5,65.6,88.1,52,No,25,94.5,9,84.1,873,936,63,1,Low,Compensation Delay
+LA-MP-253,Madhya Pradesh,Bhopal,Railway,265.7,450,250,5,4,2,69,91.2,91.7,75.9,39,80.6,76.5,86.1,100,No,11,97.7,30,84.1,978,1061,83,1,Low,Approval Delay
+LA-MP-254,Madhya Pradesh,Bhopal,Highway,93.3,220,146,2,0,2,20,89.1,96.8,87.2,34,91.3,93.5,99.0,131,No,8,89.1,18,91.8,447,487,40,1,Low,Compensation Delay
+LA-KA-255,Karnataka,Belagavi,Irrigation,97.6,191,140,1,5,4,99,82.2,91.2,74.6,59,84.1,82.0,96.3,124,No,33,86.6,47,81.0,621,684,63,1,Low,Approval Delay
+LA-KL-256,Kerala,Kozhikode,Railway,77.7,156,105,6,2,1,49,93.8,92.8,66.4,67,74.5,73.1,85.0,65,No,19,83.5,17,79.9,534,636,102,1,Low,Compensation Delay
+LA-TN-257,Tamil Nadu,Chennai,Metro,164.1,343,258,6,2,0,16,92.4,95.4,68.5,70,67.1,74.1,83.5,147,Yes,20,94.7,22,77.4,510,532,22,0,Low,Compensation Delay
+LA-OD-258,Odisha,Sambalpur,Metro,65.0,61,44,5,3,4,67,90.9,90.7,76.3,62,81.1,73.7,75.6,62,No,25,95.1,28,88.4,732,835,103,1,Low,Approval Delay
+LA-TN-259,Tamil Nadu,Salem,Irrigation,125.9,348,305,7,4,2,57,80.6,94.5,60.9,74,74.9,65.5,94.0,113,No,29,78.8,23,68.1,467,527,60,1,Low,Compensation Delay
+LA-MH-260,Maharashtra,Mumbai,Highway,117.2,318,263,6,4,2,36,87.5,88.9,79.0,33,74.4,71.2,86.3,167,Yes,27,93.1,33,82.8,781,819,38,1,Low,Approval Delay
+LA-MP-261,Madhya Pradesh,Gwalior,Railway,44.9,132,81,6,3,3,73,87.4,93.7,70.3,54,69.4,58.9,76.7,181,Yes,23,89.3,17,72.0,1011,1098,87,1,Low,Approval Delay
+LA-MP-262,Madhya Pradesh,Gwalior,Metro,274.8,447,287,7,2,1,8,86.2,92.7,66.4,57,86.0,59.4,87.9,70,No,29,85.7,30,76.5,714,740,26,0,Low,Compensation Delay
+LA-TN-263,Tamil Nadu,Salem,Metro,230.7,607,465,2,2,3,71,85.6,92.3,76.2,47,76.6,80.8,99.0,166,Yes,22,84.2,30,82.6,466,503,37,1,Low,Approval Delay
+LA-UP-264,Uttar Pradesh,Kanpur,Highway,188.8,378,326,6,3,4,89,62.7,93.5,65.5,85,73.9,66.0,66.2,99,No,25,91.7,32,71.5,696,769,73,1,Low,Approval Delay
+LA-TG-265,Telangana,Nizamabad,Railway,40.7,83,68,6,3,2,67,87.4,92.0,78.6,39,90.4,76.5,76.0,98,No,24,93.8,67,86.0,1043,1084,41,1,Low,Approval Delay
+LA-MH-266,Maharashtra,Nashik,Railway,82.7,115,74,5,2,1,48,79.6,85.9,63.7,78,71.8,75.7,81.9,53,No,22,89.1,20,78.0,534,623,89,1,Low,Compensation Delay
+LA-MH-267,Maharashtra,Nanded,Airport,178.7,417,228,2,5,3,82,86.6,100.0,69.6,44,73.4,82.5,81.3,133,No,20,98.3,12,87.0,517,577,60,1,Low,Approval Delay
+LA-MH-268,Maharashtra,Nagpur,Highway,76.7,181,114,5,1,1,46,88.9,94.2,79.6,40,85.5,88.9,99.0,35,No,20,85.6,14,89.9,851,881,30,1,Low,Approval Delay
+LA-OD-269,Odisha,Rourkela,Irrigation,49.4,91,53,9,2,1,52,79.7,98.9,93.4,22,80.0,85.8,99.0,88,No,30,80.6,9,82.7,866,932,66,1,Low,Approval Delay
+LA-BR-270,Bihar,Bhagalpur,Expressway,100.9,230,150,4,1,3,99,79.4,91.1,66.0,29,81.1,73.4,99.0,190,Yes,11,89.6,6,73.4,954,974,20,0,Low,Approval Delay
+LA-TN-271,Tamil Nadu,Salem,Metro,99.8,178,110,8,3,3,92,80.2,96.1,80.5,34,78.7,74.7,85.7,158,Yes,24,78.8,25,79.4,615,676,61,1,Low,Approval Delay
+LA-BR-272,Bihar,Bhagalpur,Expressway,35.0,112,64,4,2,4,87,75.6,80.5,53.1,88,62.3,72.9,89.0,40,No,23,86.4,16,71.3,729,797,68,1,Low,Approval Delay
+LA-BR-273,Bihar,Patna,Highway,244.2,650,420,11,4,2,42,70.8,94.8,75.5,54,78.1,55.4,87.8,116,No,33,73.2,33,74.6,929,1039,110,1,Low,Compensation Delay
+LA-KL-274,Kerala,Thrissur,Expressway,203.0,494,275,4,2,0,3,91.2,95.4,95.2,19,76.7,79.9,91.1,84,No,24,90.9,5,80.0,836,861,25,0,Low,Compensation Delay
+LA-KA-275,Karnataka,Mangaluru,Highway,311.2,525,319,6,5,8,162,72.8,87.5,59.7,48,71.1,71.7,69.0,225,Yes,23,91.9,59,72.1,412,517,105,1,Low,Approval Delay
+LA-MH-276,Maharashtra,Nanded,Highway,40.9,96,36,7,3,2,82,84.8,95.8,80.8,49,71.6,61.1,79.0,164,No,22,96.3,14,75.3,1044,1086,42,1,Low,Approval Delay
+LA-OD-277,Odisha,Cuttack,Expressway,311.7,411,287,2,4,3,84,96.4,88.2,57.0,50,77.0,89.1,71.0,109,No,17,100.0,36,84.4,1009,1145,136,1,Low,Approval Delay
+LA-WB-278,West Bengal,Siliguri,Highway,35.8,118,81,4,0,3,24,81.8,85.3,56.2,60,81.3,66.1,99.0,123,No,8,100.0,31,77.2,887,974,87,1,Low,Compensation Delay
+LA-OD-279,Odisha,Bhubaneswar,Metro,126.6,164,109,8,3,6,83,75.7,99.6,64.3,63,70.8,69.7,83.8,120,No,24,89.7,37,75.6,934,994,60,1,Low,Approval Delay
+LA-GJ-280,Gujarat,Bhavnagar,Industrial Corridor,242.5,409,302,6,1,2,69,79.2,100.0,62.1,58,85.4,79.4,96.5,100,Yes,15,86.7,24,78.6,371,402,31,1,Low,Approval Delay
+LA-BR-281,Bihar,Gaya,Highway,370.7,676,537,7,1,1,78,81.0,88.2,74.0,52,83.4,64.5,98.7,152,Yes,24,95.1,19,74.3,802,902,100,1,Low,Approval Delay
+LA-KA-282,Karnataka,Hubballi,Metro,165.9,280,148,3,2,2,66,82.7,99.1,79.8,50,91.7,68.6,94.4,106,No,11,100.0,28,82.4,774,812,38,1,Low,Approval Delay
+LA-TG-283,Telangana,Hyderabad,Expressway,185.1,492,340,4,3,0,59,97.2,89.6,77.3,39,82.3,80.2,76.9,121,Yes,22,82.3,1,85.4,1008,1044,36,1,Low,Approval Delay
+LA-TN-284,Tamil Nadu,Coimbatore,Expressway,117.8,211,212,11,2,1,94,71.8,89.3,68.0,67,85.5,70.5,90.9,66,No,28,94.6,8,75.2,900,1012,112,1,Low,Approval Delay
+LA-GJ-285,Gujarat,Gandhinagar,Expressway,89.8,173,133,6,2,0,4,77.4,94.6,81.0,48,81.8,75.3,94.8,91,No,13,87.4,14,80.8,454,488,34,1,Low,Compensation Delay
+LA-TN-286,Tamil Nadu,Salem,Highway,71.4,80,49,7,3,1,48,93.8,87.7,73.3,79,78.7,77.2,99.0,89,No,25,86.5,20,83.3,411,494,83,1,Low,Compensation Delay
+LA-MP-287,Madhya Pradesh,Bhopal,Highway,387.8,924,528,8,1,3,54,75.4,91.3,63.6,36,96.4,67.3,91.0,114,No,22,88.6,38,77.6,462,523,61,1,Low,Approval Delay
+LA-KA-288,Karnataka,Mysuru,Highway,258.4,353,263,6,2,2,72,83.8,92.0,87.3,53,82.2,74.7,77.6,110,No,13,91.2,21,80.5,758,770,12,0,Low,Approval Delay
+LA-TN-289,Tamil Nadu,Tiruchirappalli,Metro,154.7,361,201,3,3,2,53,91.7,87.3,77.0,46,87.8,62.2,83.4,104,Yes,22,90.8,31,84.9,930,1035,105,1,Low,Approval Delay
+LA-OD-290,Odisha,Bhubaneswar,Irrigation,121.3,226,151,5,1,4,94,64.7,95.8,85.5,29,73.4,85.6,93.1,102,No,17,97.8,25,73.6,691,727,36,1,Low,Approval Delay
+LA-UP-291,Uttar Pradesh,Varanasi,Railway,108.3,138,101,7,2,3,30,71.0,97.7,66.1,55,77.7,73.2,86.0,139,No,28,88.0,44,75.3,369,396,27,0,Low,Compensation Delay
+LA-RJ-292,Rajasthan,Jodhpur,Metro,57.9,50,83,8,2,5,107,76.2,97.3,78.1,79,84.2,68.0,81.9,140,No,25,89.1,57,76.0,673,704,31,1,Low,Approval Delay
+LA-RJ-293,Rajasthan,Bikaner,Power Transmission,58.6,193,175,7,3,2,71,68.6,100.0,92.0,29,83.3,74.0,71.3,54,No,24,86.9,37,81.1,714,770,56,1,Low,Approval Delay
+LA-UP-294,Uttar Pradesh,Varanasi,Power Transmission,54.4,135,74,9,4,3,47,70.0,89.0,66.2,62,83.6,72.4,80.4,133,No,27,84.1,21,77.0,918,938,20,0,Low,Compensation Delay
+LA-TG-295,Telangana,Nizamabad,Power Transmission,489.3,880,592,7,5,4,71,60.8,89.0,62.6,78,72.6,68.0,63.3,154,Yes,29,88.4,46,67.7,621,705,84,1,Low,Approval Delay
+LA-MP-296,Madhya Pradesh,Jabalpur,Airport,84.7,180,158,4,2,3,95,91.2,91.8,70.2,66,76.6,81.0,99.0,177,Yes,24,97.7,39,82.7,478,555,77,1,Low,Approval Delay
+LA-MP-297,Madhya Pradesh,Sagar,Metro,46.0,118,111,6,3,3,80,87.1,96.3,79.1,16,80.6,76.2,94.6,174,Yes,17,91.1,44,81.1,776,840,64,1,Low,Approval Delay
+LA-UP-298,Uttar Pradesh,Gorakhpur,Railway,76.4,250,186,3,2,1,103,94.6,93.5,90.1,3,87.2,91.6,99.0,92,No,17,91.7,35,92.6,507,521,14,0,Low,Approval Delay
+LA-BR-299,Bihar,Gaya,Highway,151.1,424,276,3,5,6,72,83.9,91.0,52.5,77,55.3,60.2,69.4,206,Yes,22,93.2,22,67.4,503,633,130,1,Low,Approval Delay
+LA-GJ-300,Gujarat,Gandhinagar,Highway,127.8,251,175,5,4,3,28,78.3,89.2,73.7,47,84.6,78.4,84.9,162,Yes,28,91.6,37,79.4,447,514,67,1,Low,Compensation Delay
+LA-TG-301,Telangana,Hyderabad,Highway,114.8,270,203,9,2,1,64,76.8,97.9,83.6,50,70.2,59.6,81.7,65,No,29,91.6,16,74.9,590,615,25,0,Low,Approval Delay
+LA-KA-302,Karnataka,Kalaburagi,Highway,273.6,720,419,6,6,3,97,81.7,95.2,77.9,44,67.9,74.9,80.5,182,Yes,19,95.6,34,77.6,875,900,25,0,Low,Approval Delay
+LA-OD-303,Odisha,Sambalpur,Power Transmission,247.2,441,282,6,2,1,81,97.5,95.3,87.9,40,77.9,73.8,96.5,145,Yes,28,94.1,23,81.9,1026,1119,93,1,Low,Approval Delay
+LA-UP-304,Uttar Pradesh,Kanpur,Metro,130.0,161,120,5,3,2,62,80.8,100.0,72.6,56,66.6,60.6,73.5,150,No,26,83.8,27,72.5,1044,1078,34,1,Low,Approval Delay
+LA-KA-305,Karnataka,Mangaluru,Railway,76.6,242,190,8,2,1,16,83.0,94.9,89.1,40,83.5,76.1,99.0,67,No,21,93.1,27,85.3,369,461,92,1,Low,Compensation Delay
+LA-GJ-306,Gujarat,Ahmedabad,Irrigation,35.0,110,108,6,3,7,141,61.8,91.1,55.8,47,91.0,76.1,63.9,146,No,15,90.5,50,72.1,621,749,128,1,Low,Approval Delay
+LA-UP-307,Uttar Pradesh,Agra,Industrial Corridor,123.3,301,172,9,2,5,81,72.1,93.5,83.8,35,87.9,74.8,80.7,108,No,26,81.1,32,74.0,558,603,45,1,Low,Approval Delay
+LA-BR-308,Bihar,Bhagalpur,Metro,111.6,266,107,8,2,5,70,73.4,87.5,54.5,43,89.6,71.3,91.8,158,No,19,89.4,36,73.8,802,825,23,0,Low,Approval Delay
+LA-MH-309,Maharashtra,Nagpur,Highway,131.2,152,78,5,3,2,79,91.5,93.9,70.8,80,67.4,63.4,77.0,85,No,21,89.6,44,81.2,954,1035,81,1,Low,Compensation Delay
+LA-WB-310,West Bengal,Siliguri,Irrigation,96.1,176,124,7,1,0,26,84.2,95.3,79.9,25,93.7,77.6,80.9,116,Yes,19,93.4,13,87.3,922,932,10,0,Low,Compensation Delay
+LA-MH-311,Maharashtra,Thane,Industrial Corridor,255.3,541,442,3,3,3,65,84.1,91.0,60.3,63,66.9,91.7,87.3,122,No,22,92.8,20,80.3,476,593,117,1,Low,Approval Delay
+LA-OD-312,Odisha,Rourkela,Highway,65.4,116,102,9,3,3,87,76.8,89.5,74.5,54,79.4,68.3,70.5,82,No,29,84.9,40,76.5,645,687,42,1,Low,Approval Delay
+LA-RJ-313,Rajasthan,Jaipur,Industrial Corridor,145.5,370,277,3,4,4,92,85.3,88.9,66.8,56,69.4,81.9,82.9,192,Yes,22,92.5,71,77.7,783,834,51,1,Low,Approval Delay
+LA-OD-314,Odisha,Rourkela,Railway,56.5,130,80,9,2,0,38,85.9,96.2,76.2,37,86.6,80.4,99.0,126,Yes,25,86.7,1,83.8,1014,1105,91,1,Low,Compensation Delay
+LA-GJ-315,Gujarat,Bhavnagar,Metro,118.4,260,204,9,6,2,120,83.2,90.8,56.0,42,71.8,62.3,81.8,139,No,29,90.7,7,74.4,451,585,134,1,Low,Approval Delay
+LA-MP-316,Madhya Pradesh,Sagar,Highway,258.6,577,422,7,3,4,67,82.7,94.5,60.7,70,85.3,63.8,82.3,178,No,28,90.2,42,80.7,516,652,136,1,Low,Approval Delay
+LA-GJ-317,Gujarat,Ahmedabad,Metro,137.0,284,161,8,3,0,30,76.3,84.2,59.0,90,70.0,75.2,99.0,155,Yes,23,94.1,48,76.5,726,794,68,1,Low,Compensation Delay
+LA-MP-318,Madhya Pradesh,Gwalior,Irrigation,197.2,500,354,9,4,2,59,69.4,89.6,64.4,76,62.5,69.9,88.8,102,No,37,87.8,49,72.0,817,902,85,1,Low,Compensation Delay
+LA-TN-319,Tamil Nadu,Coimbatore,Expressway,650.0,1100,773,6,4,3,84,86.9,93.4,76.2,36,84.4,74.5,92.2,84,No,27,86.4,42,79.1,542,610,68,1,Low,Approval Delay
+LA-BR-320,Bihar,Bhagalpur,Power Transmission,50.5,50,36,4,4,1,61,88.2,87.7,70.8,54,80.2,74.7,85.6,98,No,21,88.5,7,75.3,987,1066,79,1,Low,Approval Delay
+LA-OD-321,Odisha,Rourkela,Expressway,53.6,95,81,9,5,4,58,79.6,86.8,74.2,63,85.2,58.6,85.9,189,Yes,32,83.8,49,73.6,393,477,84,1,Low,Approval Delay
+LA-TN-322,Tamil Nadu,Chennai,Highway,59.5,83,54,4,2,1,71,90.8,100.0,81.3,47,68.4,87.2,98.6,73,No,18,86.7,33,82.2,862,930,68,1,Low,Approval Delay
+LA-OD-323,Odisha,Rourkela,Expressway,147.1,197,132,7,5,3,93,93.4,92.7,54.9,51,82.1,68.1,89.5,152,No,32,82.4,22,72.3,868,902,34,1,Low,Approval Delay
+LA-KA-324,Karnataka,Mangaluru,Railway,71.6,124,60,7,2,5,73,76.7,89.8,60.5,60,85.2,66.3,88.9,127,No,24,84.1,60,76.6,399,425,26,0,Low,Approval Delay
+LA-GJ-325,Gujarat,Ahmedabad,Industrial Corridor,64.1,64,35,7,3,1,60,86.3,95.9,88.0,22,58.9,83.1,75.7,88,No,21,79.1,13,82.4,465,477,12,0,Low,Approval Delay
+LA-KL-326,Kerala,Thrissur,Highway,126.5,305,232,6,0,3,100,76.3,96.1,83.0,35,77.8,87.1,88.0,114,No,21,81.7,22,77.1,932,939,7,0,Low,Approval Delay
+LA-TN-327,Tamil Nadu,Tiruchirappalli,Highway,39.6,50,35,7,3,3,87,82.9,100.0,63.5,74,80.8,55.2,86.4,86,No,33,83.4,17,75.2,823,851,28,0,Low,Approval Delay
+LA-KA-328,Karnataka,Hubballi,Metro,194.2,322,246,7,1,4,85,86.2,100.0,76.1,54,72.3,69.1,63.9,140,Yes,24,86.7,33,84.7,830,908,78,1,Low,Approval Delay
+LA-GJ-329,Gujarat,Surat,Power Transmission,38.2,50,40,3,2,3,83,77.4,84.6,68.2,60,76.2,68.7,83.3,144,Yes,23,97.3,51,73.8,947,1039,92,1,Low,Approval Delay
+LA-OD-330,Odisha,Bhubaneswar,Highway,234.5,444,342,10,1,2,41,91.1,98.7,83.0,38,94.8,65.1,88.2,115,No,22,76.4,28,83.8,604,621,17,0,Low,Approval Delay
+LA-OD-331,Odisha,Sambalpur,Irrigation,102.0,322,187,4,2,4,74,86.7,95.1,64.0,54,74.6,77.3,82.6,110,No,15,93.6,42,73.0,1032,1185,153,1,Low,Approval Delay
+LA-OD-332,Odisha,Sambalpur,Metro,54.1,105,66,1,4,2,93,91.0,91.0,69.4,48,74.7,99.0,94.6,133,Yes,18,96.1,26,89.5,889,938,49,1,Low,Approval Delay
+LA-MH-333,Maharashtra,Thane,Industrial Corridor,360.7,846,536,3,6,1,69,90.2,87.4,57.1,82,72.3,81.1,99.0,105,Yes,20,89.1,9,79.1,776,856,80,1,Low,Compensation Delay
+LA-BR-334,Bihar,Gaya,Highway,120.0,254,157,7,1,4,61,72.7,99.5,63.4,73,71.2,57.1,76.9,131,No,21,86.5,31,69.8,746,846,100,1,Low,Compensation Delay
+LA-BR-335,Bihar,Patna,Highway,35.0,70,35,4,1,0,68,90.8,95.1,72.0,53,70.0,80.3,91.7,54,No,15,96.7,8,79.0,847,900,53,1,Low,Approval Delay
+LA-BR-336,Bihar,Patna,Metro,221.8,668,487,7,4,1,43,86.9,100.0,83.9,32,77.3,67.0,83.6,103,No,27,75.0,30,74.0,975,1068,93,1,Low,Approval Delay
+LA-WB-337,West Bengal,Asansol,Metro,46.7,129,81,5,3,6,75,74.4,92.0,63.1,55,71.7,72.0,76.8,219,Yes,18,90.1,54,70.2,734,790,56,1,Low,Approval Delay
+LA-MP-338,Madhya Pradesh,Bhopal,Expressway,100.2,227,176,6,4,0,38,91.3,85.5,75.7,27,68.9,81.1,90.6,49,No,25,94.5,31,82.4,849,924,75,1,Low,Approval Delay
+LA-KL-339,Kerala,Thiruvananthapuram,Irrigation,61.6,58,35,2,3,2,40,95.0,89.0,65.6,52,75.3,78.1,88.9,51,No,18,98.9,47,83.7,552,600,48,1,Low,Compensation Delay
+LA-TN-340,Tamil Nadu,Salem,Power Transmission,35.0,50,41,9,4,5,88,74.1,95.6,70.1,38,76.1,60.4,68.2,120,No,34,86.8,49,75.1,398,499,101,1,Low,Approval Delay
+LA-KL-341,Kerala,Kochi,Power Transmission,35.0,50,35,4,4,3,77,85.0,96.3,79.1,67,76.7,68.7,92.3,115,No,21,88.8,29,80.3,944,969,25,0,Low,Approval Delay
+LA-KL-342,Kerala,Kochi,Highway,231.9,491,331,8,3,0,41,84.8,90.2,77.4,19,90.5,83.1,90.1,112,Yes,18,88.6,26,84.4,828,866,38,1,Low,Approval Delay
+LA-OD-343,Odisha,Cuttack,Irrigation,149.6,243,167,9,9,4,95,71.4,89.5,61.7,73,64.0,74.4,76.5,128,No,41,85.2,36,68.1,566,665,99,1,Low,Approval Delay
+LA-TG-344,Telangana,Hyderabad,Irrigation,47.4,92,35,5,4,0,8,77.4,98.4,93.9,9,86.3,74.2,81.5,59,No,26,83.3,25,84.1,848,848,0,0,Low,Possession Delay
+LA-BR-345,Bihar,Patna,Highway,339.4,504,363,6,1,3,80,78.5,100.0,77.9,39,85.5,76.1,98.9,129,No,19,89.3,28,80.0,697,697,0,0,Low,Approval Delay
+LA-OD-346,Odisha,Rourkela,Highway,111.0,145,115,6,1,2,86,87.5,91.2,67.6,67,76.3,65.1,78.4,105,Yes,18,83.1,50,75.4,662,761,99,1,Low,Approval Delay
+LA-MP-347,Madhya Pradesh,Bhopal,Expressway,120.9,218,150,3,3,2,55,96.1,98.0,71.7,66,76.5,64.6,96.1,75,Yes,21,95.4,22,84.4,963,978,15,0,Low,Compensation Delay
+LA-GJ-348,Gujarat,Ahmedabad,Expressway,116.7,275,157,10,1,1,47,73.4,88.6,61.2,53,78.5,74.7,99.0,124,Yes,22,73.8,3,75.0,1013,1050,37,1,Low,Compensation Delay
+LA-WB-349,West Bengal,Kolkata,Railway,35.0,90,82,5,3,2,61,89.3,85.5,78.1,12,83.9,82.1,83.8,82,No,30,90.9,27,86.2,987,1022,35,1,Low,Approval Delay
+LA-OD-350,Odisha,Bhubaneswar,Irrigation,35.0,50,35,3,1,2,69,94.7,95.6,75.1,25,91.1,76.7,89.6,87,No,13,93.1,18,82.8,858,890,32,1,Low,Approval Delay
+LA-RJ-351,Rajasthan,Jaipur,Highway,110.6,299,249,10,2,3,55,85.8,100.0,95.4,5,99.4,86.4,72.4,141,No,25,90.9,45,92.6,896,896,0,0,Low,Approval Delay
+LA-TG-352,Telangana,Nizamabad,Highway,35.0,50,40,7,3,3,74,75.5,91.8,67.1,61,65.8,65.3,82.0,93,No,30,95.8,30,75.7,703,781,78,1,Low,Approval Delay
+LA-KL-353,Kerala,Kochi,Highway,35.0,63,40,3,1,2,52,89.4,95.3,66.3,47,74.3,76.1,74.7,114,Yes,15,86.4,8,82.0,731,798,67,1,Low,Approval Delay
+LA-KA-354,Karnataka,Hubballi,Irrigation,191.9,263,182,6,1,2,53,77.0,96.9,68.1,50,88.5,59.3,84.0,56,No,22,94.4,35,75.6,998,1116,118,1,Low,Approval Delay
+LA-TN-355,Tamil Nadu,Coimbatore,Irrigation,339.1,486,295,4,3,3,66,91.3,98.7,89.9,28,79.8,73.1,76.0,96,No,23,79.6,13,86.9,568,587,19,0,Low,Approval Delay
+LA-KL-356,Kerala,Kozhikode,Railway,100.5,146,101,6,2,3,67,94.1,94.1,73.3,49,72.6,79.3,71.4,124,No,19,86.7,35,85.9,613,676,63,1,Low,Approval Delay
+LA-MH-357,Maharashtra,Nagpur,Highway,243.1,600,473,7,5,2,70,84.3,94.5,84.2,36,85.9,77.7,79.8,134,No,34,95.4,32,86.2,534,661,127,1,Low,Approval Delay
+LA-KL-358,Kerala,Thiruvananthapuram,Metro,82.0,132,108,7,2,3,46,91.5,84.9,70.1,57,79.8,58.4,84.1,114,No,19,97.6,19,81.8,750,840,90,1,Low,Compensation Delay
+LA-MH-359,Maharashtra,Thane,Expressway,220.7,515,392,8,5,3,95,75.6,100.0,72.5,37,77.8,62.0,87.0,104,No,30,83.5,48,79.1,628,743,115,1,Low,Approval Delay
+LA-WB-360,West Bengal,Kolkata,Industrial Corridor,155.6,235,231,9,1,4,86,76.0,99.9,90.3,30,87.0,71.4,80.2,114,No,27,86.0,45,77.9,762,787,25,0,Low,Approval Delay
+LA-KL-361,Kerala,Kozhikode,Railway,174.3,288,231,5,3,3,83,78.8,98.9,75.2,31,71.6,75.0,85.8,130,No,25,97.4,64,79.5,970,1037,67,1,Low,Approval Delay
+LA-TN-362,Tamil Nadu,Chennai,Railway,58.8,135,102,4,6,7,149,75.1,95.5,72.2,59,64.1,69.6,80.6,139,No,32,95.3,75,74.3,729,790,61,1,Low,Approval Delay
+LA-WB-363,West Bengal,Asansol,Expressway,224.3,597,353,7,5,2,32,84.0,91.4,63.5,71,67.1,67.9,86.6,114,No,32,79.9,28,71.4,747,788,41,1,Low,Compensation Delay
+LA-TN-364,Tamil Nadu,Chennai,Railway,64.5,161,70,8,3,2,73,77.2,100.0,83.3,30,92.2,86.2,88.8,101,No,26,78.6,16,86.0,617,678,61,1,Low,Approval Delay
+LA-KL-365,Kerala,Kochi,Expressway,43.1,74,61,5,1,3,94,93.7,89.0,64.4,45,100.0,77.1,85.5,93,No,17,77.0,6,86.2,916,985,69,1,Low,Approval Delay
+LA-KA-366,Karnataka,Bengaluru,Expressway,478.1,684,524,4,3,4,122,84.7,86.8,77.6,60,70.6,60.4,91.6,133,No,20,99.7,43,76.9,783,833,50,1,Low,Approval Delay
+LA-GJ-367,Gujarat,Bhavnagar,Metro,53.3,63,39,15,2,6,111,63.7,97.2,66.9,21,86.1,61.9,66.4,185,No,29,89.5,30,71.0,437,470,33,1,Low,Approval Delay
+LA-MP-368,Madhya Pradesh,Ujjain,Railway,144.6,384,270,4,6,4,50,83.2,84.8,62.2,58,50.8,78.8,75.5,173,Yes,26,83.0,40,76.0,1015,1085,70,1,Low,Compensation Delay
+LA-MH-369,Maharashtra,Kolhapur,Metro,41.4,113,106,5,1,2,29,89.3,100.0,67.0,79,91.7,66.2,91.0,144,Yes,19,94.6,33,85.4,684,765,81,1,Low,Compensation Delay
+LA-OD-370,Odisha,Sambalpur,Highway,172.4,340,239,5,4,3,65,93.1,97.7,61.5,74,79.7,70.6,72.8,106,No,19,94.7,5,84.5,811,910,99,1,Low,Compensation Delay
+LA-KA-371,Karnataka,Hubballi,Railway,612.8,1100,850,5,4,3,56,93.8,94.1,80.5,49,67.3,76.7,82.9,90,No,23,92.1,33,85.6,376,462,86,1,Low,Approval Delay
+LA-TN-372,Tamil Nadu,Madurai,Railway,42.5,93,71,0,1,4,75,100.0,86.9,69.8,84,61.4,73.7,80.4,144,Yes,8,94.2,21,80.7,943,981,38,1,Low,Approval Delay
+LA-MP-373,Madhya Pradesh,Ujjain,Railway,226.7,303,210,2,3,4,68,71.1,92.5,66.9,27,72.3,83.7,75.7,124,No,18,99.2,24,71.6,976,1050,74,1,Low,Approval Delay
+LA-UP-374,Uttar Pradesh,Agra,Power Transmission,201.8,606,395,7,3,2,47,82.5,96.6,74.8,54,87.5,78.1,74.3,87,No,37,87.6,15,84.0,770,870,100,1,Low,Compensation Delay
+LA-MP-375,Madhya Pradesh,Sagar,Metro,103.8,346,192,5,3,1,93,90.6,91.2,79.3,14,91.7,79.5,88.1,53,No,23,96.5,31,92.1,467,577,110,1,Low,Approval Delay
+LA-RJ-376,Rajasthan,Udaipur,Railway,147.1,332,228,10,4,2,75,90.0,88.3,75.8,16,78.6,82.2,81.7,103,No,28,76.4,40,87.6,949,1005,56,1,Low,Approval Delay
+LA-KL-377,Kerala,Kozhikode,Railway,108.9,321,252,5,3,4,116,76.4,84.6,72.1,21,84.3,80.1,69.6,117,No,23,81.8,42,84.6,492,599,107,1,Low,Approval Delay
+LA-TG-378,Telangana,Nizamabad,Metro,160.6,321,259,7,7,3,84,89.7,92.5,78.4,44,72.0,61.8,73.3,136,No,36,85.1,32,77.7,747,812,65,1,Low,Approval Delay
+LA-OD-379,Odisha,Sambalpur,Railway,42.1,50,35,9,0,4,92,87.4,100.0,74.6,61,81.4,51.2,92.8,170,Yes,15,100.0,63,76.3,434,558,124,1,Medium,Approval Delay
+LA-UP-380,Uttar Pradesh,Gorakhpur,Metro,137.1,132,95,4,4,4,117,88.3,89.5,60.2,63,68.3,73.0,87.2,145,No,29,86.8,24,77.5,637,713,76,1,Low,Approval Delay
+LA-BR-381,Bihar,Gaya,Irrigation,146.9,247,196,4,3,1,82,81.9,84.3,51.2,90,74.8,83.4,86.1,81,No,21,90.5,16,81.9,513,546,33,1,Low,Compensation Delay
+LA-MP-382,Madhya Pradesh,Sagar,Railway,108.3,257,159,4,3,1,71,90.3,87.4,75.8,47,71.0,67.0,91.9,84,No,13,88.9,46,81.0,876,948,72,1,Low,Approval Delay
+LA-UP-383,Uttar Pradesh,Lucknow,Railway,209.9,308,188,9,4,3,35,80.0,89.8,65.6,30,78.7,80.8,86.0,119,No,20,89.4,28,80.0,1025,1073,48,1,Low,Approval Delay
+LA-KA-384,Karnataka,Belagavi,Highway,36.1,50,59,4,3,1,88,73.9,97.3,71.5,58,72.1,62.9,84.3,96,No,24,81.8,29,76.4,452,485,33,1,Low,Approval Delay
+LA-OD-385,Odisha,Rourkela,Highway,79.9,115,68,7,1,5,90,75.3,89.4,62.6,59,86.7,57.1,68.7,175,No,17,94.4,31,77.1,611,664,53,1,Low,Approval Delay
+LA-WB-386,West Bengal,Asansol,Expressway,95.4,239,211,3,1,3,44,91.1,93.4,79.7,39,96.7,68.1,93.5,104,No,17,99.0,9,89.9,760,761,1,0,Low,Approval Delay
+LA-MH-387,Maharashtra,Kolhapur,Industrial Corridor,51.7,80,37,8,3,2,13,81.7,97.7,85.4,13,73.8,75.9,85.6,144,No,30,80.0,20,77.3,468,484,16,0,Low,Possession Delay
+LA-TG-388,Telangana,Hyderabad,Railway,69.5,69,48,4,4,2,65,74.0,92.6,74.0,39,67.1,73.4,84.4,89,No,30,100.0,33,76.3,372,454,82,1,Low,Approval Delay
+LA-MH-389,Maharashtra,Nashik,Expressway,50.1,83,63,10,3,5,76,71.0,92.4,78.3,36,85.7,58.8,85.1,136,Yes,30,81.6,23,75.6,374,494,120,1,Low,Approval Delay
+LA-WB-390,West Bengal,Asansol,Highway,163.1,229,165,7,3,3,54,88.6,100.0,85.2,46,88.5,76.6,72.3,143,Yes,21,76.2,23,80.4,880,996,116,1,Low,Approval Delay
+LA-MP-391,Madhya Pradesh,Ujjain,Expressway,95.1,162,86,4,5,4,55,81.3,100.0,94.6,30,77.5,89.5,73.1,130,No,26,85.3,42,83.4,827,859,32,1,Low,Approval Delay
+LA-TG-392,Telangana,Nizamabad,Irrigation,36.0,86,46,4,1,2,50,97.4,93.0,66.7,78,72.7,64.8,88.3,109,No,16,94.0,47,82.7,823,894,71,1,Low,Compensation Delay
+LA-RJ-393,Rajasthan,Ajmer,Highway,96.0,184,115,3,0,3,83,92.8,96.9,79.5,33,93.4,82.0,90.6,55,No,10,90.6,26,82.9,968,1011,43,1,Low,Approval Delay
+LA-GJ-394,Gujarat,Vadodara,Metro,650.0,1100,802,6,2,4,58,76.8,90.8,71.5,39,86.8,75.3,85.2,184,Yes,26,87.3,33,81.9,596,632,36,1,Low,Approval Delay
+LA-KA-395,Karnataka,Belagavi,Metro,354.8,954,643,5,3,2,66,82.2,97.0,88.7,43,81.1,67.6,92.9,99,No,29,95.0,30,84.9,1018,1104,86,1,Low,Approval Delay
+LA-UP-396,Uttar Pradesh,Gorakhpur,Railway,38.3,50,35,7,5,1,15,91.4,90.1,75.2,30,66.6,80.5,64.0,137,No,33,80.2,22,81.4,577,595,18,0,Low,Compensation Delay
+LA-KL-397,Kerala,Kochi,Expressway,43.2,58,40,5,6,2,91,69.7,89.2,59.3,55,71.0,81.6,68.6,179,Yes,19,89.9,48,74.3,457,571,114,1,Low,Approval Delay
+LA-GJ-398,Gujarat,Gandhinagar,Metro,448.8,946,489,6,4,2,66,76.7,97.5,70.1,59,63.1,78.8,88.1,150,Yes,32,83.2,28,77.4,624,671,47,1,Low,Approval Delay
+LA-OD-399,Odisha,Sambalpur,Highway,133.4,262,186,5,6,2,66,87.0,87.3,65.3,69,69.9,68.6,68.8,114,No,27,100.0,39,75.6,467,533,66,1,Low,Compensation Delay
+LA-BR-400,Bihar,Muzaffarpur,Highway,51.4,50,35,6,4,2,57,76.6,90.7,65.6,52,74.8,72.7,92.5,97,No,29,93.6,35,73.5,756,837,81,1,Low,Approval Delay
+LA-MH-401,Maharashtra,Nanded,Railway,135.1,281,202,6,2,2,29,80.6,96.3,79.9,29,100.0,77.8,94.2,95,No,21,79.6,22,84.5,892,919,27,0,Low,Approval Delay
+LA-MP-402,Madhya Pradesh,Gwalior,Highway,161.1,316,224,5,2,1,36,92.5,95.8,83.9,57,69.3,73.7,98.7,71,No,23,91.0,36,81.1,609,719,110,1,Low,Compensation Delay
+LA-BR-403,Bihar,Patna,Expressway,360.7,851,650,6,0,1,30,88.3,96.7,86.1,44,85.2,76.5,96.7,86,No,16,90.1,42,84.1,701,719,18,0,Low,Compensation Delay
+LA-MH-404,Maharashtra,Pune,Irrigation,239.5,629,463,2,4,2,67,78.5,100.0,83.7,37,90.1,84.5,77.2,99,No,20,100.0,39,82.8,689,711,22,0,Low,Approval Delay
+LA-RJ-405,Rajasthan,Ajmer,Highway,70.6,166,137,5,3,4,86,73.6,91.3,61.3,80,78.8,69.3,98.9,183,Yes,18,91.5,41,70.0,1015,1091,76,1,Low,Approval Delay
+LA-BR-406,Bihar,Patna,Industrial Corridor,158.3,419,334,6,3,0,7,90.0,91.2,81.7,72,71.8,68.4,82.9,71,No,20,81.5,12,71.4,1016,1069,53,1,Low,Compensation Delay
+LA-OD-407,Odisha,Cuttack,Highway,117.7,233,144,7,2,0,45,94.1,93.3,70.7,48,83.5,94.3,99.0,71,No,15,83.4,13,82.7,1031,1087,56,1,Low,Compensation Delay
+LA-GJ-408,Gujarat,Ahmedabad,Expressway,46.4,50,42,7,3,3,91,90.0,88.4,73.6,65,73.2,67.8,77.9,87,No,21,95.1,22,77.5,829,871,42,1,Low,Approval Delay
+LA-MP-409,Madhya Pradesh,Indore,Highway,257.8,401,228,5,0,3,73,89.2,88.3,62.3,62,88.8,62.2,88.6,121,No,19,96.7,35,80.7,527,603,76,1,Low,Approval Delay
+LA-OD-410,Odisha,Cuttack,Irrigation,304.3,784,527,5,3,0,38,87.2,96.3,70.1,46,74.7,76.1,89.0,25,No,19,84.2,20,78.8,627,716,89,1,Low,Compensation Delay
+LA-TN-411,Tamil Nadu,Madurai,Highway,161.7,301,215,4,1,5,74,68.3,94.8,75.4,37,87.3,80.2,85.4,106,No,27,94.6,17,80.5,540,656,116,1,Low,Approval Delay
+LA-KA-412,Karnataka,Kalaburagi,Railway,105.1,317,227,11,3,5,66,71.1,87.2,54.7,53,85.8,67.2,81.9,156,Yes,27,81.1,42,72.5,1007,1059,52,1,Low,Approval Delay
+LA-UP-413,Uttar Pradesh,Gorakhpur,Railway,471.4,1100,850,7,1,5,109,85.0,95.9,74.5,50,74.1,75.6,74.7,141,No,32,91.4,47,81.5,667,749,82,1,Low,Approval Delay
+LA-KA-414,Karnataka,Bengaluru,Metro,62.0,94,53,7,6,3,75,89.4,86.5,72.8,51,89.1,64.8,78.6,148,No,31,89.4,28,86.0,688,719,31,1,Low,Approval Delay
+LA-WB-415,West Bengal,Durgapur,Irrigation,45.2,107,46,8,6,1,22,74.3,89.8,84.7,20,76.9,77.5,77.0,94,No,25,87.7,32,82.2,466,515,49,1,Low,Documentation Delay
+LA-OD-416,Odisha,Rourkela,Airport,51.0,189,148,7,2,3,41,78.3,95.7,68.6,68,61.1,52.8,85.6,176,Yes,23,96.7,32,71.8,614,626,12,0,Low,Compensation Delay
+LA-GJ-417,Gujarat,Surat,Industrial Corridor,46.2,98,47,5,0,4,45,87.4,100.0,88.1,42,97.6,69.3,86.3,82,No,20,95.5,20,84.9,771,854,83,1,Low,Approval Delay
+LA-MP-418,Madhya Pradesh,Gwalior,Railway,317.8,931,661,3,1,3,76,72.5,89.4,68.8,26,80.1,84.7,92.5,76,No,9,87.8,43,75.9,436,503,67,1,Low,Approval Delay
+LA-KL-419,Kerala,Thiruvananthapuram,Industrial Corridor,96.7,233,122,3,2,1,39,92.1,94.6,60.3,70,76.1,60.4,88.9,81,No,25,94.7,38,74.7,442,490,48,1,Low,Compensation Delay
+LA-WB-420,West Bengal,Kolkata,Metro,122.7,227,176,6,2,2,82,93.3,100.0,71.0,69,67.6,89.4,77.2,102,No,21,94.3,35,82.5,582,678,96,1,Low,Approval Delay
+LA-KA-421,Karnataka,Mysuru,Airport,170.9,301,183,4,0,1,23,84.7,100.0,68.2,60,73.8,79.9,90.6,50,No,14,94.1,35,78.1,863,912,49,1,Low,Compensation Delay
+LA-TG-422,Telangana,Hyderabad,Industrial Corridor,327.1,479,348,4,3,0,15,80.6,95.0,61.0,58,82.2,70.8,89.0,48,No,21,92.0,26,76.5,568,595,27,0,Low,Compensation Delay
+LA-GJ-423,Gujarat,Bhavnagar,Railway,231.7,485,434,6,1,3,78,85.5,96.8,66.0,48,66.2,64.6,83.5,150,Yes,17,94.7,33,78.9,794,864,70,1,Low,Approval Delay
+LA-MP-424,Madhya Pradesh,Jabalpur,Airport,144.5,387,309,2,3,0,45,91.0,93.1,78.5,33,92.1,79.7,84.8,70,No,15,91.5,20,83.5,707,804,97,1,Low,Approval Delay
+LA-TG-425,Telangana,Nizamabad,Highway,100.0,233,161,7,1,3,82,70.0,97.5,88.2,41,85.2,85.7,80.1,90,No,21,85.3,26,86.0,455,494,39,1,Low,Approval Delay
+LA-WB-426,West Bengal,Siliguri,Airport,265.9,437,341,6,8,5,89,78.9,91.6,84.0,34,85.9,73.9,64.2,116,Yes,25,88.3,42,82.7,655,693,38,1,Low,Approval Delay
+LA-UP-427,Uttar Pradesh,Prayagraj,Irrigation,85.5,202,119,9,5,4,87,73.7,94.4,93.4,2,91.9,82.1,60.9,157,Yes,31,82.0,48,84.8,449,500,51,1,Low,Approval Delay
+LA-KA-428,Karnataka,Hubballi,Industrial Corridor,484.4,868,662,7,2,3,76,80.1,89.6,75.9,36,67.7,81.6,81.5,117,Yes,23,98.7,29,77.7,466,495,29,0,Low,Approval Delay
+LA-OD-429,Odisha,Sambalpur,Irrigation,125.2,313,222,5,5,0,72,89.5,87.9,67.5,66,60.1,69.2,94.5,92,No,28,97.4,23,75.2,634,634,0,0,Low,Compensation Delay
+LA-OD-430,Odisha,Cuttack,Power Transmission,99.8,117,68,6,2,2,34,80.1,97.0,68.6,68,76.7,55.8,75.5,119,Yes,22,85.0,45,72.1,777,802,25,0,Low,Compensation Delay
+LA-WB-431,West Bengal,Asansol,Power Transmission,110.7,285,124,8,3,3,96,85.7,84.0,60.3,80,66.9,66.0,91.6,175,Yes,25,80.4,39,73.3,433,565,132,1,Low,Approval Delay
+LA-MP-432,Madhya Pradesh,Jabalpur,Railway,175.2,431,254,6,3,3,90,91.6,96.8,87.1,25,89.2,87.7,81.0,77,No,14,90.2,37,87.7,436,538,102,1,Low,Approval Delay
+LA-MP-433,Madhya Pradesh,Ujjain,Irrigation,60.6,137,66,5,3,5,89,80.9,92.9,67.1,54,84.1,80.9,78.4,120,Yes,27,94.2,19,74.0,849,911,62,1,Low,Approval Delay
+LA-GJ-434,Gujarat,Vadodara,Highway,148.5,358,303,4,2,1,38,81.4,90.9,71.5,49,86.8,77.7,88.5,111,Yes,18,88.2,22,85.1,884,923,39,1,Low,Compensation Delay
+LA-KA-435,Karnataka,Mysuru,Industrial Corridor,135.0,359,247,1,3,3,68,89.7,98.8,84.8,12,98.9,87.5,87.9,79,No,18,100.0,28,98.0,372,424,52,1,Low,Approval Delay
+LA-GJ-436,Gujarat,Vadodara,Power Transmission,61.0,94,45,3,3,4,66,92.9,85.1,46.0,107,65.5,62.9,78.5,152,No,23,85.3,44,72.0,768,840,72,1,Low,Compensation Delay
+LA-KA-437,Karnataka,Mysuru,Highway,140.4,358,240,4,9,1,61,99.5,90.3,68.6,54,69.5,78.0,79.0,114,No,23,77.2,26,82.7,692,768,76,1,Low,Approval Delay
+LA-RJ-438,Rajasthan,Jaipur,Irrigation,116.9,253,196,5,7,2,91,91.4,91.8,62.8,36,89.3,75.7,86.5,189,No,28,87.9,43,85.0,509,553,44,1,Low,Approval Delay
+LA-MH-439,Maharashtra,Mumbai,Highway,232.5,607,469,6,6,2,100,82.6,84.6,56.4,74,72.2,59.6,77.7,116,No,34,80.1,1,62.8,638,667,29,0,Low,Approval Delay
+LA-TN-440,Tamil Nadu,Chennai,Highway,90.9,116,68,4,1,2,31,87.6,90.8,78.1,9,100.0,83.5,90.5,89,Yes,17,88.2,34,88.7,483,547,64,1,Low,Approval Delay
+LA-KL-441,Kerala,Kozhikode,Expressway,205.2,527,376,6,3,1,18,85.3,93.8,70.5,50,72.9,76.4,77.6,118,Yes,27,97.2,22,77.6,550,597,47,1,Low,Compensation Delay
+LA-KL-442,Kerala,Thiruvananthapuram,Railway,35.0,50,35,9,3,3,48,86.3,99.2,87.1,35,73.0,69.1,80.4,97,No,26,81.8,20,85.7,466,476,10,0,Low,Approval Delay
+LA-MP-443,Madhya Pradesh,Bhopal,Highway,85.9,118,79,7,4,5,123,87.4,89.1,62.4,71,66.9,58.4,74.6,150,No,30,86.3,55,74.5,417,502,85,1,Low,Approval Delay
+LA-MP-444,Madhya Pradesh,Sagar,Expressway,169.4,297,174,6,4,3,96,76.5,100.0,85.9,35,72.5,72.7,85.6,101,No,18,82.2,51,78.8,503,575,72,1,Low,Approval Delay
+LA-RJ-445,Rajasthan,Jodhpur,Power Transmission,134.7,323,243,6,3,5,116,76.9,83.9,60.8,87,82.2,57.6,83.9,144,No,29,97.6,54,77.0,923,1014,91,1,Low,Approval Delay
+LA-OD-446,Odisha,Rourkela,Railway,59.6,112,80,5,4,5,122,66.5,82.9,57.7,67,86.8,63.7,65.5,206,Yes,21,84.9,33,67.8,1036,1095,59,1,Low,Approval Delay
+LA-MP-447,Madhya Pradesh,Gwalior,Highway,62.7,95,74,6,1,3,60,85.2,88.0,69.2,48,74.1,88.4,93.3,104,No,20,100.0,24,89.7,818,874,56,1,Low,Approval Delay
+LA-UP-448,Uttar Pradesh,Agra,Highway,137.6,130,96,6,4,2,60,64.0,87.4,71.4,49,71.1,79.4,86.5,127,No,34,89.9,16,74.1,794,855,61,1,Low,Approval Delay
+LA-MP-449,Madhya Pradesh,Gwalior,Highway,230.5,434,372,5,6,5,83,68.9,81.8,43.9,65,61.2,62.7,62.0,109,No,38,85.5,36,69.3,693,781,88,1,Low,Approval Delay
+LA-GJ-450,Gujarat,Ahmedabad,Power Transmission,125.8,126,122,8,5,0,11,88.8,88.6,80.8,43,77.1,85.2,90.4,80,No,34,77.4,35,81.3,998,1066,68,1,Low,Compensation Delay
+LA-WB-451,West Bengal,Kolkata,Highway,79.3,130,95,8,0,1,12,71.8,100.0,92.1,9,100.0,85.4,89.4,61,No,18,88.3,20,79.7,458,458,0,0,Low,Documentation Delay
+LA-UP-452,Uttar Pradesh,Varanasi,Power Transmission,55.0,81,56,8,3,3,61,75.7,100.0,89.5,37,85.6,68.2,67.3,109,No,19,98.4,34,81.9,526,608,82,1,Low,Approval Delay
+LA-KL-453,Kerala,Kozhikode,Industrial Corridor,90.0,224,119,7,5,2,89,78.1,84.7,59.5,77,70.7,65.1,83.1,133,No,25,85.9,18,75.9,633,725,92,1,Low,Approval Delay
+LA-MP-454,Madhya Pradesh,Bhopal,Irrigation,39.3,50,35,3,3,3,111,84.2,93.9,81.1,29,72.4,82.0,84.3,106,No,18,100.0,23,89.1,900,960,60,1,Low,Approval Delay
+LA-KA-455,Karnataka,Bengaluru,Irrigation,188.4,437,287,9,3,2,71,74.3,86.6,52.3,100,62.4,46.3,99.0,94,No,42,75.9,15,64.7,432,538,106,1,Low,Compensation Delay
+LA-KA-456,Karnataka,Kalaburagi,Industrial Corridor,55.5,109,76,5,4,3,60,78.0,85.4,62.1,81,74.0,68.4,70.4,133,No,19,99.2,55,80.0,462,552,90,1,Low,Compensation Delay
+LA-RJ-457,Rajasthan,Jodhpur,Industrial Corridor,650.0,1100,631,7,5,1,28,97.6,93.3,76.5,51,70.8,71.2,89.1,97,No,19,83.6,17,82.1,823,833,10,0,Low,Compensation Delay
+LA-UP-458,Uttar Pradesh,Agra,Railway,299.5,534,341,7,1,2,43,96.1,87.3,66.8,67,79.5,62.9,83.9,99,No,11,86.2,19,74.0,898,962,64,1,Low,Compensation Delay
+LA-GJ-459,Gujarat,Ahmedabad,Expressway,62.0,72,35,10,5,3,106,65.8,97.6,68.7,58,65.7,68.0,87.8,202,Yes,26,79.9,24,70.7,750,841,91,1,Low,Approval Delay
+LA-MP-460,Madhya Pradesh,Ujjain,Highway,123.4,213,147,3,4,2,68,95.0,100.0,83.8,64,67.1,85.5,84.8,102,No,21,100.0,38,87.4,521,554,33,1,Low,Approval Delay
+LA-MP-461,Madhya Pradesh,Gwalior,Railway,144.7,298,176,2,4,3,58,89.9,93.7,84.7,19,94.3,91.1,90.3,199,Yes,24,88.9,45,88.9,424,450,26,0,Low,Approval Delay
+LA-UP-462,Uttar Pradesh,Agra,Power Transmission,320.6,747,446,5,9,3,50,96.0,80.6,63.0,45,75.3,67.3,81.3,241,Yes,25,76.4,23,82.8,404,522,118,1,Low,Approval Delay
+LA-RJ-463,Rajasthan,Udaipur,Irrigation,390.8,642,518,5,1,4,61,84.3,91.9,71.2,50,94.2,66.8,89.9,106,No,14,93.7,13,83.1,466,538,72,1,Low,Approval Delay
+LA-GJ-464,Gujarat,Vadodara,Highway,190.5,345,224,5,2,3,90,88.4,95.8,86.6,51,71.4,71.3,75.9,117,No,28,91.1,26,81.7,741,778,37,1,Low,Approval Delay
+LA-GJ-465,Gujarat,Rajkot,Railway,115.5,266,153,6,2,2,105,84.0,95.3,80.3,35,82.0,77.2,92.5,120,No,19,85.0,27,82.0,1003,1066,63,1,Low,Approval Delay
+LA-RJ-466,Rajasthan,Jodhpur,Highway,36.1,50,41,7,7,7,146,82.1,93.1,66.4,90,77.2,52.9,51.3,189,Yes,35,82.3,68,71.6,1011,1085,74,1,Low,Approval Delay
+LA-MP-467,Madhya Pradesh,Indore,Highway,88.3,262,138,14,0,1,59,74.9,99.7,83.8,35,87.7,66.4,91.3,69,No,25,78.8,39,76.6,749,811,62,1,Low,Approval Delay
+LA-RJ-468,Rajasthan,Jaipur,Expressway,151.1,265,197,6,2,1,55,96.9,88.2,63.7,59,78.5,78.3,92.9,58,No,21,93.2,34,87.2,916,932,16,0,Low,Compensation Delay
+LA-BR-469,Bihar,Bhagalpur,Metro,257.6,489,310,7,2,1,4,78.7,92.6,58.6,65,88.0,61.9,97.5,73,No,22,95.3,11,81.8,875,916,41,1,Low,Compensation Delay
+LA-KA-470,Karnataka,Bengaluru,Expressway,41.0,112,99,4,2,2,44,84.6,92.3,68.2,32,87.5,83.3,84.5,87,No,15,94.2,38,81.6,534,604,70,1,Low,Approval Delay
+LA-OD-471,Odisha,Sambalpur,Metro,83.0,166,113,3,0,3,42,91.7,94.5,75.2,44,100.0,65.2,97.5,86,No,18,99.8,30,83.0,991,1073,82,1,Low,Approval Delay
+LA-BR-472,Bihar,Muzaffarpur,Railway,35.0,73,43,4,4,4,112,87.7,88.6,57.7,40,87.6,66.8,84.4,161,No,25,86.2,47,79.4,945,1017,72,1,Low,Approval Delay
+LA-MH-473,Maharashtra,Nanded,Irrigation,425.2,556,356,5,6,1,31,95.1,89.8,66.8,29,85.0,81.6,71.9,70,No,26,96.6,48,84.4,861,974,113,1,Low,Compensation Delay
+LA-GJ-474,Gujarat,Bhavnagar,Metro,129.6,298,216,2,3,1,60,84.1,90.2,68.4,29,90.7,77.3,80.1,98,Yes,23,93.9,14,81.8,904,925,21,0,Low,Approval Delay
+LA-TN-475,Tamil Nadu,Coimbatore,Railway,150.0,254,241,6,6,2,118,79.6,86.8,62.7,70,63.4,67.1,85.7,89,No,33,88.6,47,72.9,812,869,57,1,Low,Approval Delay
+LA-RJ-476,Rajasthan,Ajmer,Metro,450.6,613,407,7,1,3,51,83.3,94.4,88.6,17,74.6,70.7,85.9,95,No,19,85.9,20,80.9,1034,1134,100,1,Low,Approval Delay
+LA-UP-477,Uttar Pradesh,Kanpur,Highway,53.6,78,73,3,3,3,116,83.5,92.5,83.4,8,82.3,78.1,64.1,148,No,27,85.0,35,81.7,441,520,79,1,Low,Approval Delay
+LA-UP-478,Uttar Pradesh,Agra,Airport,79.0,150,74,9,1,3,79,81.7,96.0,80.5,40,75.5,63.6,83.3,136,No,14,86.8,19,78.6,671,754,83,1,Low,Approval Delay
+LA-OD-479,Odisha,Sambalpur,Power Transmission,274.3,443,385,6,4,3,67,72.3,91.0,62.0,69,81.7,71.3,87.8,25,No,27,87.3,22,75.8,913,957,44,1,Low,Approval Delay
+LA-KL-480,Kerala,Thiruvananthapuram,Irrigation,134.5,206,126,3,2,3,60,87.6,97.0,80.0,33,83.5,84.1,84.3,121,No,16,91.4,31,82.5,997,1070,73,1,Low,Approval Delay
+LA-MH-481,Maharashtra,Kolhapur,Railway,79.8,112,88,7,2,0,13,91.9,86.2,70.7,50,78.0,61.9,98.3,31,No,26,90.0,39,76.6,948,984,36,1,Low,Compensation Delay
+LA-TG-482,Telangana,Warangal,Railway,136.6,277,165,3,0,2,46,98.8,100.0,87.5,22,80.5,79.5,89.8,113,No,12,89.4,27,91.0,692,692,0,0,Low,Approval Delay
+LA-KA-483,Karnataka,Mangaluru,Highway,145.6,317,212,12,2,5,91,70.7,91.7,74.6,55,71.8,51.7,74.0,140,No,21,85.8,27,72.4,522,574,52,1,Low,Approval Delay
+LA-WB-484,West Bengal,Kolkata,Highway,146.7,245,183,6,3,2,67,86.3,85.2,81.2,40,90.1,84.2,73.5,116,No,21,84.9,35,83.6,975,975,0,0,Low,Approval Delay
+LA-OD-485,Odisha,Bhubaneswar,Industrial Corridor,115.5,287,178,9,1,2,76,73.1,90.1,76.2,38,77.5,70.2,87.3,121,Yes,19,92.8,16,81.6,479,555,76,1,Low,Approval Delay
+LA-GJ-486,Gujarat,Gandhinagar,Highway,77.9,100,74,10,2,2,58,70.9,91.9,66.6,54,74.5,60.4,95.8,79,No,27,89.6,11,72.4,863,945,82,1,Low,Approval Delay
+LA-KL-487,Kerala,Kozhikode,Irrigation,157.5,242,150,10,9,5,112,64.2,86.3,48.3,74,62.9,65.4,69.5,171,No,31,90.9,35,65.3,931,1097,166,1,Low,Approval Delay
+LA-KA-488,Karnataka,Hubballi,Highway,51.5,103,76,7,4,4,86,79.0,97.8,84.9,34,78.0,71.9,93.7,153,No,26,81.7,32,76.4,968,970,2,0,Low,Approval Delay
+LA-TN-489,Tamil Nadu,Chennai,Metro,107.5,190,163,2,3,0,16,94.4,92.4,73.9,59,86.1,84.7,90.7,45,No,21,88.1,10,82.8,405,405,0,0,Low,Compensation Delay
+LA-TN-490,Tamil Nadu,Chennai,Industrial Corridor,71.4,198,139,3,4,1,86,93.2,90.1,71.4,38,76.8,91.1,95.2,136,Yes,24,87.6,33,82.4,435,511,76,1,Low,Approval Delay
+LA-RJ-491,Rajasthan,Jodhpur,Irrigation,147.0,490,332,3,3,1,43,85.8,95.9,84.5,12,89.1,83.0,87.5,96,No,27,89.1,23,85.6,472,545,73,1,Low,Approval Delay
+LA-GJ-492,Gujarat,Surat,Highway,257.1,745,417,11,6,3,61,71.7,88.8,54.6,80,65.3,61.8,75.1,116,No,33,83.5,36,64.1,869,943,74,1,Low,Compensation Delay
+LA-WB-493,West Bengal,Kolkata,Expressway,144.8,211,90,7,7,3,83,74.8,97.5,73.1,20,77.3,73.0,74.6,144,No,30,84.2,29,76.1,595,657,62,1,Low,Approval Delay
+LA-UP-494,Uttar Pradesh,Prayagraj,Railway,117.0,297,189,3,4,5,137,83.6,93.6,64.4,46,82.5,72.4,87.0,119,No,15,99.1,51,80.1,902,998,96,1,Low,Approval Delay
+LA-KL-495,Kerala,Thiruvananthapuram,Highway,260.8,630,545,3,3,4,71,82.4,90.9,68.1,59,80.9,85.3,80.8,176,Yes,22,88.0,39,82.3,465,495,30,1,Low,Approval Delay
+LA-WB-496,West Bengal,Durgapur,Railway,113.5,222,162,5,3,3,67,79.8,92.9,69.7,39,94.5,88.7,89.3,114,No,25,80.5,50,83.1,963,1043,80,1,Low,Approval Delay
+LA-UP-497,Uttar Pradesh,Kanpur,Irrigation,650.0,1100,640,10,3,2,66,80.1,97.8,91.4,21,86.5,72.4,91.7,121,Yes,30,92.2,25,82.3,666,734,68,1,Low,Approval Delay
+LA-TN-498,Tamil Nadu,Madurai,Metro,420.7,845,690,7,4,1,19,94.5,100.0,94.2,31,81.7,86.7,72.8,96,No,34,93.1,29,94.4,606,610,4,0,Low,Compensation Delay
+LA-TN-499,Tamil Nadu,Tiruchirappalli,Industrial Corridor,109.5,296,157,3,6,3,55,89.3,92.4,60.9,61,72.8,71.6,86.5,123,No,24,84.7,42,77.6,436,499,63,1,Low,Compensation Delay
+LA-UP-500,Uttar Pradesh,Gorakhpur,Irrigation,198.7,350,262,4,2,4,67,80.5,87.7,56.6,72,79.8,75.5,83.1,119,Yes,14,95.2,46,77.1,375,476,101,1,Low,Approval Delay
+LA-TN-501,Tamil Nadu,Madurai,Railway,568.6,905,643,6,2,4,55,78.7,98.0,76.6,74,90.9,69.1,82.5,133,No,19,99.6,11,78.4,986,1066,80,1,Low,Compensation Delay
+LA-UP-502,Uttar Pradesh,Agra,Industrial Corridor,158.8,355,234,5,4,0,41,86.9,93.9,68.5,30,86.4,76.6,91.3,117,No,16,82.3,9,84.1,736,793,57,1,Low,Approval Delay
+LA-BR-503,Bihar,Muzaffarpur,Expressway,107.8,317,220,1,2,4,133,84.3,96.4,63.1,51,91.7,74.0,65.6,154,No,25,97.0,37,83.1,813,862,49,1,Low,Approval Delay
+LA-TG-504,Telangana,Nizamabad,Expressway,109.4,300,204,3,1,4,87,92.3,100.0,66.8,63,85.3,70.3,78.5,121,No,13,90.1,3,77.3,573,688,115,1,Low,Approval Delay
+LA-GJ-505,Gujarat,Bhavnagar,Highway,416.3,911,732,5,3,2,47,73.4,87.2,75.0,29,91.2,72.6,97.5,84,No,23,94.7,36,75.0,605,664,59,1,Low,Approval Delay
+LA-BR-506,Bihar,Bhagalpur,Railway,234.6,571,389,8,4,2,53,65.5,100.0,77.9,37,94.7,68.3,99.0,131,No,23,91.2,43,83.8,843,933,90,1,Low,Approval Delay
+LA-RJ-507,Rajasthan,Ajmer,Airport,92.1,225,160,5,3,4,117,88.1,96.0,67.8,86,78.8,66.7,80.4,154,No,24,90.7,15,77.6,1033,1090,57,1,Low,Approval Delay
+LA-KL-508,Kerala,Thrissur,Airport,64.4,120,97,4,3,0,21,92.4,86.8,73.9,47,80.6,78.5,82.7,125,Yes,22,87.3,12,85.7,721,787,66,1,Low,Compensation Delay
+LA-TN-509,Tamil Nadu,Madurai,Irrigation,118.7,279,230,5,3,3,79,76.3,96.9,56.2,53,82.0,76.3,78.2,123,No,28,91.2,37,77.3,519,594,75,1,Low,Approval Delay
+LA-MH-510,Maharashtra,Mumbai,Railway,133.5,401,240,2,2,1,41,85.0,94.3,59.9,54,86.7,83.6,94.9,101,No,13,92.7,22,78.9,696,764,68,1,Low,Compensation Delay
+LA-MP-511,Madhya Pradesh,Ujjain,Metro,129.3,266,215,5,3,2,17,89.5,97.5,64.6,41,72.6,79.2,88.8,26,No,17,77.7,31,79.3,552,599,47,1,Low,Compensation Delay
+LA-UP-512,Uttar Pradesh,Lucknow,Irrigation,259.1,591,424,5,3,2,84,82.9,86.0,49.8,64,86.1,66.2,82.3,51,No,22,94.4,30,76.3,925,987,62,1,Low,Approval Delay
+LA-RJ-513,Rajasthan,Udaipur,Power Transmission,155.6,224,162,7,5,3,87,79.1,88.9,88.9,45,87.3,74.6,86.4,137,Yes,26,76.2,29,79.5,700,721,21,0,Low,Approval Delay
+LA-GJ-514,Gujarat,Ahmedabad,Metro,173.3,493,324,0,1,4,57,83.5,94.3,63.5,53,73.8,69.3,92.9,129,No,13,97.4,38,84.2,654,718,64,1,Low,Approval Delay
+LA-KA-515,Karnataka,Mysuru,Expressway,432.1,615,447,4,4,4,72,82.5,100.0,78.5,61,64.6,69.2,98.5,118,No,17,97.8,29,77.6,998,1066,68,1,Low,Approval Delay
+LA-OD-516,Odisha,Sambalpur,Industrial Corridor,35.0,50,35,8,1,1,49,81.2,88.7,82.5,48,83.0,65.5,90.2,70,No,20,86.7,6,83.5,522,530,8,0,Low,Approval Delay
+LA-GJ-517,Gujarat,Vadodara,Railway,386.2,829,624,11,1,0,22,74.0,96.3,75.8,60,66.9,66.0,95.4,52,No,24,78.8,17,73.9,870,951,81,1,Low,Compensation Delay
+LA-TG-518,Telangana,Warangal,Metro,114.3,151,114,5,3,3,56,93.3,92.1,69.9,62,80.9,63.2,85.8,159,No,17,95.9,25,82.6,655,680,25,0,Low,Compensation Delay
+LA-MH-519,Maharashtra,Kolhapur,Power Transmission,54.5,103,78,5,1,4,57,81.6,95.8,67.9,68,74.3,57.1,77.4,90,No,28,85.5,46,75.2,920,965,45,1,Low,Compensation Delay
+LA-GJ-520,Gujarat,Bhavnagar,Power Transmission,240.8,521,300,3,3,2,37,87.4,88.8,73.9,18,86.3,92.5,80.5,123,No,20,88.5,34,91.9,871,882,11,0,Low,Approval Delay
+LA-MH-521,Maharashtra,Nanded,Metro,202.3,354,243,10,4,3,67,87.5,90.6,59.2,75,72.9,65.7,77.4,90,No,21,87.4,18,68.0,538,669,131,1,Low,Compensation Delay
+LA-MP-522,Madhya Pradesh,Jabalpur,Airport,37.3,95,45,3,2,2,55,90.5,84.6,66.5,73,80.0,78.0,87.9,112,No,17,92.1,24,84.4,564,592,28,0,Low,Compensation Delay
+LA-KA-523,Karnataka,Mysuru,Metro,575.1,640,503,8,3,1,67,83.6,92.1,87.4,32,80.3,70.7,90.1,97,No,17,89.5,35,86.8,419,427,8,0,Low,Approval Delay
+LA-WB-524,West Bengal,Asansol,Metro,308.0,551,301,4,3,6,116,76.9,100.0,62.5,56,66.9,69.6,75.7,133,No,25,98.4,47,64.6,785,804,19,0,Low,Approval Delay
+LA-OD-525,Odisha,Bhubaneswar,Industrial Corridor,35.0,91,41,5,2,4,59,73.2,100.0,76.4,36,85.9,69.4,67.0,129,Yes,21,89.7,38,78.3,850,894,44,1,Low,Approval Delay
+LA-UP-526,Uttar Pradesh,Gorakhpur,Irrigation,119.0,221,184,5,0,2,43,82.4,100.0,79.8,19,100.0,81.5,83.2,45,No,19,100.0,29,86.3,637,684,47,1,Low,Approval Delay
+LA-KL-527,Kerala,Kozhikode,Industrial Corridor,44.8,103,75,6,7,2,117,82.4,86.5,63.3,37,77.3,82.3,83.7,159,No,23,87.1,28,80.5,786,859,73,1,Low,Approval Delay
+LA-OD-528,Odisha,Sambalpur,Expressway,161.5,470,375,3,3,3,11,91.1,99.2,75.4,73,67.2,70.4,90.9,97,No,19,94.8,18,77.7,815,868,53,1,Low,Compensation Delay
+LA-BR-529,Bihar,Muzaffarpur,Highway,273.2,407,248,6,4,0,10,85.2,89.3,85.0,12,82.9,86.6,91.1,86,No,21,97.2,1,89.4,505,543,38,1,Low,Compensation Delay
+LA-OD-530,Odisha,Bhubaneswar,Highway,67.1,59,35,2,5,3,106,91.6,86.7,70.4,40,71.9,76.2,75.7,118,No,21,94.7,49,83.7,817,963,146,1,Medium,Approval Delay
+LA-GJ-531,Gujarat,Vadodara,Industrial Corridor,235.1,491,371,2,8,3,96,93.5,78.6,72.0,45,64.4,80.6,67.4,202,Yes,27,80.5,30,79.8,387,429,42,1,Low,Approval Delay
+LA-KL-532,Kerala,Thrissur,Railway,35.0,143,127,4,1,4,77,74.4,91.7,69.1,70,85.9,71.8,88.3,120,No,22,93.6,36,81.5,974,1027,53,1,Low,Approval Delay
+LA-OD-533,Odisha,Cuttack,Railway,196.9,455,355,6,1,5,98,75.4,93.4,79.7,34,97.1,78.1,76.9,146,No,29,86.6,26,86.3,471,511,40,1,Low,Approval Delay
+LA-UP-534,Uttar Pradesh,Lucknow,Irrigation,120.7,303,211,7,9,1,35,86.2,84.0,49.2,78,60.1,65.3,89.7,168,Yes,35,72.5,46,67.4,522,629,107,1,Low,Compensation Delay
+LA-WB-535,West Bengal,Kolkata,Expressway,221.8,370,232,9,2,1,33,87.3,97.7,83.0,50,62.9,74.0,81.4,91,No,19,100.0,18,76.8,784,881,97,1,Low,Compensation Delay
+LA-UP-536,Uttar Pradesh,Prayagraj,Metro,133.8,359,191,7,3,3,104,80.9,100.0,97.0,14,92.4,92.5,93.0,182,Yes,20,94.9,30,91.1,363,378,15,0,Low,Approval Delay
+LA-KL-537,Kerala,Thrissur,Expressway,200.5,293,242,4,4,4,64,75.6,97.4,81.0,54,75.3,75.0,83.0,77,No,22,90.0,35,78.3,1004,1052,48,1,Low,Approval Delay
+LA-TN-538,Tamil Nadu,Madurai,Industrial Corridor,83.7,255,154,7,4,5,90,78.9,90.2,76.1,23,90.0,77.5,93.5,136,Yes,28,95.0,46,85.2,1004,1027,23,0,Low,Approval Delay
+LA-TN-539,Tamil Nadu,Salem,Irrigation,96.9,228,143,6,4,3,77,83.2,89.6,65.2,54,70.7,76.7,66.2,99,No,31,92.2,38,82.0,1004,1054,50,1,Low,Approval Delay
+LA-KA-540,Karnataka,Kalaburagi,Airport,51.9,79,71,4,2,5,58,81.6,96.2,62.4,33,80.4,83.4,93.4,129,No,24,86.8,14,80.3,374,504,130,1,Low,Approval Delay
+LA-UP-541,Uttar Pradesh,Agra,Expressway,83.3,152,126,6,3,5,85,81.8,95.7,67.1,73,68.4,61.1,83.4,182,Yes,23,99.2,64,70.3,403,444,41,1,Low,Approval Delay
+LA-KA-542,Karnataka,Kalaburagi,Industrial Corridor,546.3,1100,819,7,2,4,91,72.3,92.1,66.8,55,87.9,73.4,74.6,156,No,26,93.9,19,81.7,450,541,91,1,Low,Approval Delay
+LA-KL-543,Kerala,Kochi,Metro,111.0,249,167,7,7,2,83,74.7,81.6,49.3,79,68.7,58.0,81.6,134,Yes,45,82.3,38,66.3,872,980,108,1,Low,Compensation Delay
+LA-KL-544,Kerala,Kozhikode,Railway,40.6,118,72,3,2,1,68,84.7,88.5,67.0,67,74.7,77.4,92.0,119,Yes,14,83.0,29,74.9,904,981,77,1,Low,Compensation Delay
+LA-UP-545,Uttar Pradesh,Gorakhpur,Airport,67.3,149,97,7,0,3,29,68.0,98.0,86.2,38,85.3,81.6,98.7,134,No,19,100.0,25,84.3,1031,1052,21,0,Low,Approval Delay
+LA-MP-546,Madhya Pradesh,Indore,Metro,132.4,309,207,2,1,4,102,84.8,99.4,65.7,32,88.1,80.7,68.8,136,No,12,92.8,37,82.1,711,754,43,1,Low,Approval Delay
+LA-MH-547,Maharashtra,Thane,Metro,276.0,386,218,9,4,4,88,78.2,86.3,64.7,92,76.4,62.6,73.4,118,No,35,86.8,39,76.5,733,859,126,1,Low,Approval Delay
+LA-MH-548,Maharashtra,Nashik,Industrial Corridor,62.9,117,93,5,1,2,79,84.1,100.0,87.0,13,86.3,84.8,89.0,86,No,16,81.4,68,82.8,968,1007,39,1,Low,Approval Delay
+LA-KL-549,Kerala,Thiruvananthapuram,Power Transmission,118.1,307,208,6,4,4,97,82.2,89.3,79.6,60,76.1,69.6,70.3,212,Yes,28,95.5,24,80.7,806,849,43,1,Low,Approval Delay
+LA-RJ-550,Rajasthan,Bikaner,Expressway,128.9,263,167,8,5,3,91,82.4,98.2,65.4,74,83.1,59.0,84.9,132,No,28,94.1,57,75.3,784,821,37,1,Low,Approval Delay
+LA-OD-551,Odisha,Bhubaneswar,Expressway,59.8,103,35,8,5,0,73,84.7,94.8,77.3,34,70.4,80.9,82.6,109,No,34,83.6,24,77.6,740,802,62,1,Low,Approval Delay
+LA-MP-552,Madhya Pradesh,Gwalior,Metro,59.8,82,57,4,4,4,97,78.0,94.6,66.7,75,69.3,75.1,87.3,129,No,21,100.0,36,77.9,669,742,73,1,Low,Approval Delay
+LA-KL-553,Kerala,Thiruvananthapuram,Power Transmission,269.2,540,392,7,2,0,49,86.3,98.5,88.0,62,81.9,66.4,88.0,88,No,24,86.6,40,81.8,994,1079,85,1,Low,Compensation Delay
+LA-MP-554,Madhya Pradesh,Sagar,Irrigation,181.6,418,295,2,2,4,90,93.4,99.2,89.1,23,81.9,84.0,83.8,130,No,20,94.5,7,90.9,646,700,54,1,Low,Approval Delay
+LA-MP-555,Madhya Pradesh,Indore,Railway,486.2,967,579,6,4,2,74,92.5,87.4,63.3,49,60.5,68.1,87.7,148,Yes,22,88.4,35,73.8,835,892,57,1,Low,Approval Delay
+LA-KL-556,Kerala,Kochi,Metro,291.7,408,268,3,6,5,129,74.3,95.4,80.7,18,86.3,90.2,70.6,160,Yes,31,87.3,60,87.1,972,993,21,0,Low,Approval Delay
+LA-UP-557,Uttar Pradesh,Prayagraj,Irrigation,138.2,237,114,5,2,4,95,90.8,100.0,73.0,73,84.4,68.8,84.8,124,No,18,96.8,45,82.4,674,726,52,1,Low,Approval Delay
+LA-TG-558,Telangana,Hyderabad,Highway,86.6,180,112,7,4,1,69,86.4,100.0,74.9,54,73.0,73.0,86.6,116,No,14,86.9,10,79.4,516,534,18,0,Low,Approval Delay
+LA-MP-559,Madhya Pradesh,Sagar,Railway,106.3,199,126,3,5,1,32,91.4,99.6,83.6,40,69.6,80.7,95.5,67,Yes,24,96.2,33,84.8,534,582,48,1,Low,Compensation Delay
+LA-WB-560,West Bengal,Siliguri,Irrigation,122.7,189,137,2,3,4,63,90.2,88.7,59.8,56,84.4,70.7,67.4,144,No,15,96.2,25,76.5,447,520,73,1,Low,Approval Delay
+LA-OD-561,Odisha,Sambalpur,Power Transmission,173.9,408,224,5,3,3,57,85.6,90.8,88.7,46,87.3,83.3,84.3,105,Yes,17,90.9,47,83.7,417,424,7,0,Low,Approval Delay
+LA-WB-562,West Bengal,Kolkata,Highway,47.9,50,35,6,1,1,38,85.6,93.5,74.6,54,90.1,70.5,94.8,46,No,24,88.7,42,82.2,600,696,96,1,Low,Compensation Delay
+LA-KA-563,Karnataka,Hubballi,Railway,35.0,62,40,5,3,4,52,73.0,96.2,82.9,43,93.6,77.2,92.0,114,No,22,87.9,45,77.3,400,424,24,0,Low,Approval Delay
+LA-OD-564,Odisha,Cuttack,Highway,35.0,60,40,6,3,4,100,79.3,98.7,70.4,45,80.0,70.5,88.0,139,Yes,26,93.2,37,80.2,409,433,24,0,Low,Approval Delay
+LA-MP-565,Madhya Pradesh,Jabalpur,Highway,65.5,180,143,8,5,4,111,81.6,84.6,67.1,61,73.3,62.1,86.7,106,No,27,89.6,48,68.7,556,662,106,1,Low,Approval Delay
+LA-TN-566,Tamil Nadu,Chennai,Expressway,129.5,387,253,12,4,0,66,88.9,88.9,60.5,80,72.1,48.3,78.9,49,No,26,83.2,25,72.2,935,1018,83,1,Low,Compensation Delay
+LA-KL-567,Kerala,Thrissur,Irrigation,154.9,384,326,4,5,4,58,75.5,87.0,85.0,23,96.5,81.0,74.6,73,No,27,86.7,32,82.7,901,939,38,1,Low,Approval Delay
+LA-MP-568,Madhya Pradesh,Ujjain,Airport,35.0,91,92,5,3,3,78,83.7,89.9,71.3,49,71.5,79.2,97.3,134,No,20,91.1,29,81.1,990,1099,109,1,Low,Approval Delay
+LA-BR-569,Bihar,Muzaffarpur,Railway,61.7,192,131,4,3,3,97,74.2,88.7,90.0,26,88.7,88.8,95.9,101,No,23,87.3,27,89.8,781,823,42,1,Low,Approval Delay
+LA-MH-570,Maharashtra,Nagpur,Irrigation,222.9,362,240,8,4,4,76,76.4,94.3,64.6,75,74.3,60.8,86.8,122,No,31,91.2,31,73.3,731,774,43,1,Low,Approval Delay
+LA-UP-571,Uttar Pradesh,Varanasi,Metro,131.6,297,190,3,5,2,69,82.1,84.2,53.6,98,68.6,68.4,92.4,113,No,18,100.0,32,75.7,905,995,90,1,Low,Compensation Delay
+LA-TN-572,Tamil Nadu,Chennai,Highway,56.0,212,126,4,3,1,46,78.0,93.3,71.9,51,77.4,81.6,86.7,183,Yes,20,97.3,23,78.2,939,973,34,1,Low,Compensation Delay
+LA-MP-573,Madhya Pradesh,Indore,Railway,164.6,392,256,6,2,5,130,71.4,87.3,82.8,41,93.2,73.0,78.9,169,Yes,26,94.1,52,80.2,847,913,66,1,Low,Approval Delay
+LA-TN-574,Tamil Nadu,Tiruchirappalli,Expressway,77.0,226,164,3,6,3,69,85.8,96.8,77.8,46,72.4,79.5,82.8,142,No,29,86.4,16,81.8,462,520,58,1,Low,Approval Delay
+LA-KL-575,Kerala,Kochi,Metro,49.8,121,56,0,2,1,45,84.8,96.5,75.4,34,83.1,67.0,78.4,138,No,11,91.2,10,73.7,744,764,20,0,Low,Approval Delay
+LA-RJ-576,Rajasthan,Bikaner,Irrigation,454.4,1100,743,5,2,2,56,91.9,100.0,81.4,40,88.9,81.7,90.7,145,No,22,92.5,20,88.8,507,564,57,1,Low,Approval Delay
+LA-MH-577,Maharashtra,Aurangabad,Railway,137.4,210,143,2,4,2,52,98.3,89.9,65.1,73,83.8,78.5,84.5,121,No,19,92.2,36,83.7,983,995,12,0,Low,Compensation Delay
+LA-OD-578,Odisha,Sambalpur,Highway,35.0,122,62,7,2,2,62,84.0,87.6,82.6,35,91.6,80.5,85.9,97,No,22,90.0,29,84.7,1026,1103,77,1,Low,Approval Delay
+LA-BR-579,Bihar,Patna,Highway,410.7,606,379,8,3,4,101,89.6,88.6,66.9,28,79.7,81.6,84.1,124,No,37,85.4,30,78.0,995,1117,122,1,Low,Approval Delay
+LA-UP-580,Uttar Pradesh,Agra,Irrigation,74.1,130,124,7,7,2,53,85.3,82.9,52.6,53,81.4,75.0,79.7,114,Yes,25,84.2,55,81.4,964,1031,67,1,Low,Compensation Delay
+LA-KL-581,Kerala,Thrissur,Highway,259.5,614,441,12,2,1,67,77.1,93.8,72.3,40,79.4,67.5,99.0,58,No,24,88.2,24,68.2,880,951,71,1,Low,Approval Delay
+LA-TG-582,Telangana,Nizamabad,Metro,168.8,245,180,6,5,1,17,81.1,91.7,80.2,25,82.1,82.2,99.0,71,No,31,96.0,16,86.6,631,631,0,0,Low,Compensation Delay
+LA-KA-583,Karnataka,Hubballi,Highway,62.7,93,88,3,4,3,59,83.6,87.6,75.6,27,100.0,79.8,70.2,81,No,16,92.3,36,85.6,1041,1052,11,0,Low,Approval Delay
+LA-KA-584,Karnataka,Hubballi,Power Transmission,37.8,184,168,6,3,3,61,71.5,96.1,70.9,57,88.7,68.5,71.5,173,Yes,19,93.2,27,72.4,812,883,71,1,Low,Approval Delay
+LA-RJ-585,Rajasthan,Udaipur,Highway,66.0,57,35,8,2,3,72,78.4,93.4,79.5,37,85.5,66.4,70.8,147,Yes,26,94.1,23,83.4,403,509,106,1,Low,Approval Delay
+LA-TG-586,Telangana,Nizamabad,Railway,132.5,254,182,6,3,2,86,82.5,96.1,72.0,67,80.1,74.5,82.7,104,No,34,88.4,27,74.3,451,518,67,1,Low,Approval Delay
+LA-MP-587,Madhya Pradesh,Bhopal,Highway,75.0,121,54,9,2,3,87,76.6,100.0,75.1,77,88.2,44.5,74.7,71,No,27,93.2,53,73.9,439,513,74,1,Low,Approval Delay
+LA-MH-588,Maharashtra,Nashik,Irrigation,201.6,194,120,11,6,1,60,78.3,90.0,81.7,25,86.2,71.8,82.5,105,No,42,91.6,16,78.3,512,603,91,1,Low,Approval Delay
+LA-WB-589,West Bengal,Durgapur,Railway,149.4,218,144,5,4,6,76,68.5,90.5,57.9,86,69.7,69.6,71.0,169,Yes,18,88.3,50,67.8,976,1061,85,1,Low,Approval Delay
+LA-RJ-590,Rajasthan,Bikaner,Highway,89.6,197,89,6,5,1,64,81.4,88.5,48.1,74,59.0,70.7,98.7,95,No,31,83.7,24,73.0,641,706,65,1,Low,Compensation Delay
+LA-UP-591,Uttar Pradesh,Kanpur,Railway,99.7,196,147,3,4,3,95,96.0,90.7,64.8,71,77.8,66.9,77.6,110,No,21,89.2,35,77.6,611,726,115,1,Low,Approval Delay
+LA-UP-592,Uttar Pradesh,Kanpur,Highway,147.4,213,144,7,2,1,87,94.5,97.3,66.3,51,87.2,71.9,97.3,100,No,32,91.3,11,85.1,490,553,63,1,Low,Approval Delay
+LA-KA-593,Karnataka,Bengaluru,Highway,182.5,282,213,4,5,4,116,84.7,94.4,63.4,48,66.0,68.7,84.9,200,Yes,28,92.6,49,71.5,985,1045,60,1,Low,Approval Delay
+LA-GJ-594,Gujarat,Rajkot,Metro,199.9,311,189,4,4,1,39,84.2,97.9,95.9,18,98.4,95.7,79.5,87,No,28,85.3,39,92.1,880,949,69,1,Low,Approval Delay
+LA-GJ-595,Gujarat,Vadodara,Railway,335.7,804,660,5,1,4,77,80.9,98.2,80.3,22,98.6,78.9,73.2,133,Yes,15,96.9,35,83.6,680,743,63,1,Low,Approval Delay
+LA-RJ-596,Rajasthan,Udaipur,Railway,161.9,409,223,7,2,4,98,80.4,95.1,70.6,56,81.3,70.2,74.3,100,No,27,88.8,57,79.4,470,530,60,1,Low,Approval Delay
+LA-BR-597,Bihar,Bhagalpur,Industrial Corridor,58.5,106,74,13,5,4,89,65.5,93.9,76.5,38,72.2,80.2,74.3,164,Yes,42,94.2,53,70.5,722,817,95,1,Low,Approval Delay
+LA-BR-598,Bihar,Muzaffarpur,Metro,167.8,407,244,7,1,2,58,97.6,93.5,65.0,63,70.6,60.2,94.1,116,No,24,92.2,6,79.3,743,812,69,1,Low,Compensation Delay
+LA-TG-599,Telangana,Karimnagar,Highway,342.2,555,356,4,0,2,68,81.9,100.0,74.8,77,88.9,65.1,91.4,77,No,15,85.8,18,77.4,993,1112,119,1,Low,Compensation Delay
+LA-GJ-600,Gujarat,Vadodara,Metro,116.7,203,136,11,1,4,114,71.2,90.5,68.0,59,83.5,65.5,89.7,110,No,18,80.7,30,76.1,1027,1106,79,1,Low,Approval Delay
+LA-MH-601,Maharashtra,Thane,Highway,219.5,456,260,6,3,2,78,85.7,87.4,59.6,64,80.1,71.5,76.8,142,No,24,94.1,29,73.7,660,770,110,1,Low,Approval Delay
+LA-TG-602,Telangana,Nizamabad,Irrigation,199.9,514,345,13,6,2,63,65.3,83.6,68.1,49,72.6,53.3,90.5,93,No,51,85.2,62,63.3,876,967,91,1,Low,Approval Delay
+LA-KL-603,Kerala,Thrissur,Expressway,58.4,214,137,6,0,2,34,90.0,98.9,81.3,44,87.7,78.1,95.0,88,No,18,84.2,13,77.3,659,723,64,1,Low,Compensation Delay
+LA-KL-604,Kerala,Kochi,Metro,87.2,231,154,8,2,2,28,82.3,99.2,80.3,67,69.1,79.4,88.0,76,No,28,86.8,6,77.4,586,609,23,0,Low,Compensation Delay
+LA-KL-605,Kerala,Kozhikode,Power Transmission,297.8,286,203,5,4,3,61,94.0,94.1,77.5,51,95.7,73.4,89.3,108,No,24,82.0,11,82.6,798,827,29,0,Low,Approval Delay
+LA-MP-606,Madhya Pradesh,Jabalpur,Railway,150.9,275,201,6,2,2,77,77.7,94.0,71.0,44,89.5,71.7,81.6,159,Yes,18,88.1,27,82.4,889,904,15,0,Low,Approval Delay
+LA-UP-607,Uttar Pradesh,Agra,Power Transmission,248.5,667,465,4,3,4,61,95.2,89.6,78.8,23,86.0,73.0,76.9,101,No,22,90.3,36,84.8,558,597,39,1,Low,Approval Delay
+LA-BR-608,Bihar,Muzaffarpur,Railway,93.3,100,92,3,1,3,64,87.1,92.1,70.7,38,87.1,94.6,92.2,113,No,18,95.2,31,89.2,603,713,110,1,Low,Approval Delay
+LA-KL-609,Kerala,Thiruvananthapuram,Airport,205.5,348,268,7,3,2,74,78.9,95.7,83.7,58,87.2,75.4,87.2,61,No,31,85.1,34,89.9,562,696,134,1,Low,Approval Delay
+LA-BR-610,Bihar,Gaya,Highway,43.7,98,62,7,3,2,45,83.1,93.6,81.9,32,86.7,84.6,89.0,87,No,19,80.8,27,82.4,475,475,0,0,Low,Approval Delay
+LA-OD-611,Odisha,Cuttack,Metro,39.4,50,45,14,4,5,140,65.6,85.7,58.7,28,68.4,71.8,72.1,108,No,29,92.2,28,73.0,478,550,72,1,Low,Approval Delay
+LA-MP-612,Madhya Pradesh,Bhopal,Power Transmission,135.7,249,196,8,5,2,80,76.8,89.1,75.0,71,75.0,57.6,79.7,72,No,33,91.2,33,76.1,930,954,24,0,Low,Approval Delay
+LA-UP-613,Uttar Pradesh,Agra,Railway,35.0,127,100,8,8,4,72,81.5,88.4,66.1,66,52.8,71.1,70.5,136,No,34,83.0,73,72.1,418,521,103,1,Low,Approval Delay
+LA-OD-614,Odisha,Bhubaneswar,Metro,180.9,451,303,2,7,5,110,59.6,98.3,70.9,44,80.9,74.2,73.4,125,No,34,82.1,43,70.4,721,827,106,1,Low,Approval Delay
+LA-MP-615,Madhya Pradesh,Sagar,Highway,35.0,91,63,4,2,3,45,84.1,100.0,60.6,68,71.1,69.9,74.0,82,No,29,96.9,47,79.7,573,620,47,1,Low,Compensation Delay
+LA-OD-616,Odisha,Cuttack,Airport,117.6,277,148,5,5,5,98,81.3,91.6,68.2,28,79.3,64.7,81.0,162,No,21,81.2,43,73.6,855,960,105,1,Low,Approval Delay
+LA-TN-617,Tamil Nadu,Madurai,Railway,142.9,180,155,6,3,5,128,70.4,86.7,59.4,55,63.1,66.0,82.0,165,Yes,20,87.5,28,66.8,986,1051,65,1,Low,Approval Delay
+LA-MH-618,Maharashtra,Nagpur,Metro,111.2,278,161,3,6,3,69,78.4,91.3,79.4,39,84.3,84.2,80.3,171,Yes,25,92.5,24,82.7,708,758,50,1,Low,Approval Delay
+LA-GJ-619,Gujarat,Rajkot,Industrial Corridor,42.7,178,131,9,6,1,29,77.4,81.6,72.0,34,66.6,73.2,86.7,117,No,40,87.5,45,74.8,404,492,88,1,Low,Compensation Delay
+LA-KL-620,Kerala,Kozhikode,Railway,120.0,331,204,3,1,2,51,91.9,92.6,68.6,24,83.5,87.5,80.5,72,No,12,93.4,18,82.8,963,1001,38,1,Low,Approval Delay
+LA-KL-621,Kerala,Thrissur,Irrigation,39.5,109,67,9,4,3,27,78.6,88.0,83.2,47,66.8,74.1,87.7,144,Yes,31,89.1,30,76.7,772,877,105,1,Low,Compensation Delay
+LA-TG-622,Telangana,Karimnagar,Expressway,100.1,221,170,8,2,3,85,81.4,89.8,88.0,51,81.0,76.6,79.5,132,No,18,93.6,24,83.8,463,533,70,1,Low,Approval Delay
+LA-MH-623,Maharashtra,Nagpur,Highway,279.4,769,604,2,2,3,48,79.3,87.4,61.4,50,80.0,66.5,80.7,151,Yes,13,90.8,18,76.9,646,649,3,0,Low,Approval Delay
+LA-MH-624,Maharashtra,Mumbai,Metro,67.2,177,153,5,3,2,60,80.3,94.5,77.2,15,66.2,86.5,93.1,75,No,27,83.9,33,77.9,467,561,94,1,Low,Approval Delay
+LA-WB-625,West Bengal,Durgapur,Highway,364.1,793,601,5,2,1,33,94.4,90.2,71.2,73,70.3,68.2,87.7,105,No,29,100.0,30,87.6,544,606,62,1,Low,Compensation Delay
+LA-TG-626,Telangana,Warangal,Highway,73.1,106,66,6,1,1,78,74.9,97.9,67.2,34,77.5,69.7,87.0,67,Yes,17,81.3,34,73.5,919,951,32,1,Low,Approval Delay
+LA-RJ-627,Rajasthan,Jodhpur,Industrial Corridor,109.0,301,247,3,2,3,106,85.0,94.0,75.1,65,79.5,81.2,76.5,67,No,21,95.3,1,80.3,948,1032,84,1,Low,Approval Delay
+LA-UP-628,Uttar Pradesh,Gorakhpur,Highway,130.0,243,139,4,4,2,52,90.0,96.2,92.7,22,91.9,84.8,74.7,91,No,25,90.5,38,82.0,993,1043,50,1,Low,Approval Delay
+LA-KL-629,Kerala,Thrissur,Highway,214.6,288,201,8,3,0,12,87.6,93.5,58.9,78,71.8,73.8,91.3,47,No,24,98.0,8,77.9,758,797,39,1,Low,Compensation Delay
+LA-BR-630,Bihar,Patna,Metro,85.3,250,148,6,5,2,92,75.7,90.6,57.6,55,62.2,75.8,76.7,131,No,32,96.5,12,73.5,597,629,32,1,Low,Approval Delay
+LA-UP-631,Uttar Pradesh,Gorakhpur,Highway,233.6,466,292,8,5,2,60,90.7,93.3,86.7,25,75.3,87.0,91.7,179,Yes,25,81.4,29,87.2,663,699,36,1,Low,Approval Delay
+LA-KA-632,Karnataka,Kalaburagi,Irrigation,271.3,698,389,11,3,3,70,57.5,96.1,77.5,53,81.1,64.7,80.3,85,No,48,76.6,22,71.2,908,1008,100,1,Low,Approval Delay
+LA-MP-633,Madhya Pradesh,Jabalpur,Irrigation,50.7,113,86,6,3,3,33,85.5,94.3,73.3,45,65.7,73.3,75.1,83,No,25,87.0,48,78.0,1012,1012,0,0,Low,Compensation Delay
+LA-TN-634,Tamil Nadu,Chennai,Highway,217.3,395,250,8,5,2,51,86.3,84.9,67.2,50,71.9,69.1,79.0,113,No,22,83.2,41,75.4,831,928,97,1,Low,Approval Delay
+LA-WB-635,West Bengal,Asansol,Metro,46.0,64,81,5,3,2,40,91.0,95.7,73.6,50,80.1,82.3,81.5,106,No,17,91.5,17,83.6,685,698,13,0,Low,Compensation Delay
+LA-TN-636,Tamil Nadu,Chennai,Expressway,60.1,77,48,4,2,2,92,84.6,91.0,83.1,41,100.0,76.9,76.8,57,No,19,83.0,32,84.4,788,882,94,1,Low,Approval Delay
+LA-TG-637,Telangana,Hyderabad,Highway,242.4,514,332,2,0,1,45,94.9,93.7,69.3,68,67.4,70.9,99.0,57,No,17,91.4,33,78.7,598,630,32,1,Low,Compensation Delay
+LA-BR-638,Bihar,Muzaffarpur,Railway,262.8,724,550,5,5,4,85,82.5,88.7,72.9,32,100.0,94.8,78.0,111,No,30,100.0,54,92.1,794,823,29,0,Low,Approval Delay
+LA-KA-639,Karnataka,Hubballi,Railway,98.8,244,149,6,5,5,93,76.6,90.4,82.5,42,76.5,67.5,73.8,108,No,25,83.9,33,80.5,579,657,78,1,Low,Approval Delay
+LA-TN-640,Tamil Nadu,Chennai,Metro,91.2,111,60,2,4,2,64,82.7,93.4,73.3,30,77.3,74.0,91.2,97,No,28,90.3,29,74.4,441,561,120,1,Low,Approval Delay
+LA-TG-641,Telangana,Nizamabad,Railway,106.6,119,66,5,3,4,116,77.5,94.5,82.0,41,80.4,59.8,75.0,158,No,20,89.7,39,76.6,547,654,107,1,Low,Approval Delay
+LA-UP-642,Uttar Pradesh,Prayagraj,Highway,67.8,181,157,14,4,4,85,71.7,89.9,56.0,69,80.6,50.1,69.6,116,Yes,35,75.3,43,66.0,612,759,147,1,Low,Approval Delay
+LA-MP-643,Madhya Pradesh,Jabalpur,Metro,269.3,782,487,4,0,1,64,89.4,95.0,69.8,73,75.9,74.5,99.0,56,No,17,96.6,21,86.2,450,549,99,1,Low,Compensation Delay
+LA-WB-644,West Bengal,Siliguri,Railway,35.0,112,89,7,1,3,88,86.1,94.4,71.4,36,74.4,70.6,93.4,68,No,16,86.1,27,72.3,983,1057,74,1,Low,Approval Delay
+LA-MP-645,Madhya Pradesh,Bhopal,Metro,73.0,215,195,5,5,0,32,95.5,87.2,70.0,57,55.2,87.0,86.7,125,No,20,79.7,6,74.4,969,980,11,0,Low,Compensation Delay
+LA-TG-646,Telangana,Hyderabad,Highway,81.3,200,163,2,4,2,68,81.0,96.8,88.5,46,80.9,82.5,94.0,116,No,21,88.3,18,88.0,745,789,44,1,Low,Approval Delay
+LA-TG-647,Telangana,Nizamabad,Irrigation,41.6,81,54,8,4,2,93,79.5,86.2,74.1,41,69.5,79.8,92.7,116,No,29,94.4,18,83.9,1017,1131,114,1,Low,Approval Delay
+LA-KA-648,Karnataka,Bengaluru,Irrigation,650.0,1100,810,5,2,1,42,87.4,96.5,84.1,29,100.0,74.6,80.0,124,No,21,78.9,32,78.4,950,950,0,0,Low,Approval Delay
+LA-BR-649,Bihar,Gaya,Metro,97.8,269,244,6,4,4,109,81.0,90.8,69.6,45,83.8,77.3,69.0,112,No,34,85.1,26,79.9,625,656,31,1,Low,Approval Delay
+LA-BR-650,Bihar,Muzaffarpur,Highway,134.9,382,267,1,6,4,116,87.1,89.2,70.8,29,76.5,94.3,77.3,135,Yes,22,98.6,51,85.9,980,1060,80,1,Low,Approval Delay
+LA-OD-651,Odisha,Bhubaneswar,Highway,290.0,688,400,5,1,1,24,87.2,100.0,77.3,36,90.6,83.5,97.5,60,No,13,85.1,19,86.9,1047,1062,15,0,Low,Compensation Delay
+LA-TG-652,Telangana,Hyderabad,Highway,103.5,149,120,8,3,2,44,69.6,96.9,66.7,33,75.2,74.9,88.8,119,Yes,20,87.7,32,68.4,927,996,69,1,Low,Approval Delay
+LA-TG-653,Telangana,Warangal,Metro,221.1,330,220,3,0,4,75,87.8,95.1,63.6,60,83.6,88.7,82.6,140,No,26,98.1,42,88.6,1034,1047,13,0,Low,Approval Delay
+LA-OD-654,Odisha,Sambalpur,Railway,93.1,171,115,8,2,7,120,70.6,90.9,50.0,70,76.6,69.3,90.9,176,No,31,94.1,25,73.3,970,1066,96,1,Low,Approval Delay
+LA-OD-655,Odisha,Rourkela,Metro,39.8,147,71,5,3,3,24,85.8,98.4,84.7,36,89.6,75.0,88.8,153,No,29,88.9,30,85.6,632,732,100,1,Low,Compensation Delay
+LA-OD-656,Odisha,Rourkela,Railway,333.0,795,539,8,3,0,82,82.4,93.3,76.5,37,74.9,72.1,87.0,126,Yes,30,80.4,6,78.8,387,459,72,1,Low,Approval Delay
+LA-TG-657,Telangana,Karimnagar,Expressway,62.0,149,107,6,5,3,87,80.6,87.8,78.6,37,69.8,76.3,89.9,113,No,26,79.1,32,77.0,511,592,81,1,Low,Approval Delay
+LA-BR-658,Bihar,Bhagalpur,Metro,86.0,213,123,3,3,3,91,90.2,92.7,83.6,29,100.0,82.2,92.9,116,No,18,98.7,44,95.3,482,494,12,0,Low,Approval Delay
+LA-TG-659,Telangana,Karimnagar,Metro,55.6,103,47,6,4,0,23,78.3,84.9,70.3,19,89.3,81.7,99.0,140,No,18,93.1,16,82.2,486,516,30,1,Low,Compensation Delay
+LA-TN-660,Tamil Nadu,Coimbatore,Metro,152.2,301,218,5,1,5,68,74.0,100.0,88.5,28,88.2,68.7,69.9,222,Yes,13,87.7,41,77.9,532,537,5,0,Low,Approval Delay
+LA-KL-661,Kerala,Thiruvananthapuram,Highway,224.8,480,256,3,2,2,17,81.1,90.8,75.6,73,71.4,68.9,85.3,124,Yes,17,95.2,28,78.6,1013,1049,36,1,Low,Compensation Delay
+LA-MP-662,Madhya Pradesh,Bhopal,Airport,93.5,176,113,3,3,4,70,83.4,90.9,67.9,62,75.5,65.7,81.4,186,No,18,96.4,36,80.1,370,439,69,1,Low,Approval Delay
+LA-MP-663,Madhya Pradesh,Ujjain,Metro,74.9,69,57,12,3,5,109,80.7,85.2,61.1,76,83.1,50.1,85.1,111,No,25,79.4,63,69.7,429,565,136,1,Medium,Approval Delay
+LA-TN-664,Tamil Nadu,Tiruchirappalli,Expressway,66.7,183,173,5,2,1,20,77.2,99.8,86.4,11,69.2,86.6,93.4,87,No,23,92.1,13,85.8,885,915,30,1,Low,Approval Delay
+LA-KA-665,Karnataka,Mangaluru,Railway,85.5,213,162,7,2,0,75,70.0,99.9,76.3,8,98.6,76.7,96.4,73,No,19,87.6,1,77.8,897,967,70,1,Low,Approval Delay
+LA-OD-666,Odisha,Rourkela,Airport,402.6,632,458,5,3,2,73,79.4,96.2,85.6,12,83.6,91.4,96.9,69,No,22,97.7,10,87.6,418,418,0,0,Low,Approval Delay
+LA-UP-667,Uttar Pradesh,Agra,Industrial Corridor,101.8,99,69,10,2,2,59,78.4,90.9,83.9,20,87.0,75.7,99.0,147,No,30,83.2,26,80.1,894,917,23,0,Low,Approval Delay
+LA-TN-668,Tamil Nadu,Chennai,Irrigation,170.0,314,242,3,5,0,50,97.6,85.2,65.1,67,69.9,85.4,88.0,144,Yes,27,100.0,41,86.2,825,866,41,1,Low,Compensation Delay
+LA-UP-669,Uttar Pradesh,Prayagraj,Highway,71.3,108,39,5,3,2,80,79.6,89.2,81.3,40,73.0,70.0,81.0,156,Yes,27,91.9,6,82.6,892,903,11,0,Low,Approval Delay
+LA-TN-670,Tamil Nadu,Salem,Highway,164.6,248,212,6,6,2,30,74.4,97.7,83.7,69,71.9,73.0,83.2,81,No,46,80.0,35,78.7,553,587,34,1,Low,Compensation Delay
+LA-TG-671,Telangana,Karimnagar,Expressway,94.4,233,146,5,6,2,47,96.9,96.3,79.3,34,70.8,85.4,76.7,102,No,35,86.2,43,82.4,491,536,45,1,Low,Approval Delay
+LA-TG-672,Telangana,Warangal,Industrial Corridor,155.9,388,244,3,1,2,70,98.1,99.0,90.8,16,79.7,90.4,82.6,113,Yes,21,97.7,33,94.9,643,689,46,1,Low,Approval Delay
+LA-GJ-673,Gujarat,Bhavnagar,Railway,192.6,504,418,3,2,4,64,79.6,96.8,80.6,49,64.1,71.9,91.5,103,No,17,90.5,41,77.0,524,599,75,1,Low,Approval Delay
+LA-KA-674,Karnataka,Mangaluru,Metro,67.9,250,170,5,1,2,57,79.2,94.7,77.2,51,92.5,78.0,79.0,77,No,10,86.8,11,83.4,586,646,60,1,Low,Approval Delay
+LA-GJ-675,Gujarat,Ahmedabad,Railway,94.0,215,146,6,7,4,103,83.2,89.5,66.9,77,65.9,64.4,57.0,129,No,32,92.6,38,78.5,713,799,86,1,Low,Approval Delay
+LA-TN-676,Tamil Nadu,Madurai,Industrial Corridor,62.4,146,107,5,4,6,105,80.2,99.9,78.0,50,80.7,62.8,76.5,123,No,15,87.1,47,71.5,594,742,148,1,Low,Approval Delay
+LA-BR-677,Bihar,Gaya,Highway,112.1,271,211,6,3,2,49,94.6,91.8,70.3,54,74.3,65.5,82.6,150,Yes,28,92.8,39,81.4,1013,1130,117,1,Low,Compensation Delay
+LA-KL-678,Kerala,Thiruvananthapuram,Industrial Corridor,55.0,191,115,8,3,2,59,81.3,91.6,66.5,62,67.5,65.5,77.4,83,No,19,92.8,13,69.4,985,1053,68,1,Low,Compensation Delay
+LA-OD-679,Odisha,Sambalpur,Expressway,589.1,1100,657,6,3,3,47,88.6,85.9,71.6,66,79.4,81.8,72.0,132,Yes,24,94.0,32,84.1,717,806,89,1,Low,Compensation Delay
+LA-TN-680,Tamil Nadu,Coimbatore,Railway,121.7,299,204,6,2,4,71,73.1,88.8,59.4,57,71.6,73.3,76.6,91,No,19,93.2,26,73.9,545,611,66,1,Low,Approval Delay
+LA-BR-681,Bihar,Muzaffarpur,Metro,92.5,248,145,6,1,2,71,86.6,96.9,85.6,29,77.3,77.8,92.5,96,No,19,91.4,26,79.8,798,806,8,0,Low,Approval Delay
+LA-RJ-682,Rajasthan,Jodhpur,Irrigation,43.1,117,61,8,3,0,41,92.2,92.5,72.2,75,79.2,74.5,90.3,107,No,27,76.3,9,81.8,1024,1112,88,1,Low,Compensation Delay
+LA-RJ-683,Rajasthan,Jaipur,Highway,126.7,335,144,7,1,4,61,75.0,90.0,68.2,27,88.6,79.9,84.9,110,Yes,28,90.4,42,78.4,758,880,122,1,Low,Approval Delay
+LA-TG-684,Telangana,Karimnagar,Railway,125.1,161,64,11,6,6,110,62.8,88.9,62.4,54,71.7,71.1,69.9,195,Yes,34,78.6,50,67.4,900,975,75,1,Low,Approval Delay
+LA-TN-685,Tamil Nadu,Coimbatore,Expressway,650.0,1100,753,3,5,1,67,94.3,91.3,82.6,48,81.7,74.7,99.0,126,No,22,93.4,16,92.8,869,907,38,1,Low,Approval Delay
+LA-WB-686,West Bengal,Siliguri,Railway,265.5,403,296,8,4,6,107,59.9,88.0,67.8,52,78.1,58.4,69.1,194,Yes,35,85.5,47,64.6,1046,1134,88,1,Low,Approval Delay
+LA-MP-687,Madhya Pradesh,Jabalpur,Railway,151.3,301,170,4,2,0,46,97.9,96.7,73.8,51,85.8,74.2,91.3,78,No,17,99.4,5,87.3,429,509,80,1,Low,Compensation Delay
+LA-MH-688,Maharashtra,Pune,Highway,42.6,50,39,7,6,2,45,75.6,83.9,67.2,57,79.1,71.7,81.6,157,Yes,27,81.5,30,76.9,497,555,58,1,Low,Compensation Delay
+LA-TN-689,Tamil Nadu,Salem,Metro,397.1,929,725,4,4,5,57,76.3,93.4,71.7,70,65.9,60.4,69.8,110,No,24,91.7,57,70.5,976,1084,108,1,Low,Approval Delay
+LA-UP-690,Uttar Pradesh,Prayagraj,Industrial Corridor,317.8,663,483,2,3,2,56,82.3,97.6,78.8,43,94.6,85.7,88.7,136,No,22,81.0,17,85.6,805,843,38,1,Low,Approval Delay
+LA-TG-691,Telangana,Hyderabad,Highway,143.7,304,170,1,6,2,66,85.8,90.7,80.5,38,83.0,86.3,90.7,91,No,22,100.0,57,81.1,479,511,32,1,Low,Approval Delay
+LA-UP-692,Uttar Pradesh,Agra,Irrigation,36.1,134,100,2,2,4,96,80.5,91.7,79.9,22,91.6,88.1,82.1,111,No,18,89.0,46,88.9,736,801,65,1,Low,Approval Delay
+LA-GJ-693,Gujarat,Surat,Highway,50.7,144,87,4,1,2,102,76.5,90.3,62.8,62,77.5,74.3,99.0,86,No,21,93.9,39,78.7,742,821,79,1,Low,Approval Delay
+LA-UP-694,Uttar Pradesh,Lucknow,Industrial Corridor,114.9,154,134,3,1,2,36,81.1,97.6,87.6,32,71.6,84.0,89.6,60,No,21,99.7,25,87.0,908,953,45,1,Low,Approval Delay
+LA-MP-695,Madhya Pradesh,Jabalpur,Industrial Corridor,63.0,113,71,4,2,5,120,76.7,100.0,70.0,51,77.4,70.8,93.5,122,No,25,91.0,47,77.1,906,991,85,1,Low,Approval Delay
+LA-BR-696,Bihar,Gaya,Highway,250.6,659,492,2,1,1,45,94.0,86.6,70.1,66,80.5,78.9,93.3,55,No,10,95.6,39,85.2,956,1037,81,1,Low,Compensation Delay
+LA-KL-697,Kerala,Thiruvananthapuram,Industrial Corridor,159.6,378,256,7,2,3,95,68.9,88.2,54.8,56,100.0,66.1,80.1,94,No,32,95.2,54,72.5,414,494,80,1,Low,Approval Delay
+LA-RJ-698,Rajasthan,Jodhpur,Metro,50.3,50,64,5,3,1,57,94.1,90.0,60.7,29,87.5,89.1,89.3,120,No,35,81.8,19,84.6,642,680,38,1,Low,Approval Delay
+LA-RJ-699,Rajasthan,Udaipur,Railway,163.9,226,170,6,2,2,78,91.6,92.9,60.6,82,66.7,67.3,88.5,120,No,14,87.1,40,77.3,874,954,80,1,Low,Compensation Delay
+LA-WB-700,West Bengal,Siliguri,Metro,53.3,96,51,5,3,2,73,80.5,85.1,66.5,42,86.3,82.7,90.5,52,No,24,100.0,38,85.1,473,492,19,0,Low,Approval Delay
+LA-UP-701,Uttar Pradesh,Gorakhpur,Expressway,346.0,950,747,4,4,2,26,78.1,93.0,63.5,79,83.3,54.8,82.8,175,Yes,18,89.0,38,76.3,748,797,49,1,Low,Compensation Delay
+LA-TN-702,Tamil Nadu,Madurai,Power Transmission,337.0,687,526,4,5,4,75,81.5,89.5,78.8,57,76.7,69.1,64.7,150,No,25,87.3,51,80.9,888,943,55,1,Low,Approval Delay
+LA-UP-703,Uttar Pradesh,Lucknow,Irrigation,348.8,785,498,4,2,4,116,81.6,91.5,64.4,78,72.1,70.1,78.3,150,No,27,90.5,29,75.8,679,723,44,1,Low,Approval Delay
+LA-KA-704,Karnataka,Bengaluru,Industrial Corridor,55.1,87,36,8,3,3,70,85.9,93.1,62.5,70,73.4,68.2,71.8,105,No,19,93.2,36,72.7,458,504,46,1,Low,Approval Delay
+LA-UP-705,Uttar Pradesh,Kanpur,Industrial Corridor,216.0,427,307,4,4,1,59,71.7,91.1,74.2,31,99.3,78.9,86.6,99,No,24,92.2,39,83.3,978,978,0,0,Low,Approval Delay
+LA-MH-706,Maharashtra,Aurangabad,Irrigation,234.2,444,251,2,0,0,13,91.9,95.1,87.2,42,78.7,89.3,99.0,48,No,12,95.4,4,88.0,697,751,54,1,Low,Compensation Delay
+LA-MH-707,Maharashtra,Nashik,Power Transmission,602.1,1100,728,4,1,0,5,84.2,95.3,72.9,49,74.6,81.8,99.0,70,No,24,86.7,25,82.6,713,802,89,1,Low,Compensation Delay
+LA-MH-708,Maharashtra,Aurangabad,Airport,650.0,1100,675,3,2,1,41,84.8,93.7,89.6,31,79.2,85.6,89.8,53,No,15,91.3,6,81.8,631,707,76,1,Low,Approval Delay
+LA-KA-709,Karnataka,Kalaburagi,Power Transmission,93.3,211,153,4,1,4,65,84.8,92.3,67.1,73,71.7,73.1,93.2,131,No,18,82.8,38,76.2,824,846,22,0,Low,Approval Delay
+LA-KA-710,Karnataka,Mysuru,Power Transmission,243.9,661,504,4,3,0,5,82.0,95.9,74.8,31,75.5,82.1,91.2,84,No,19,96.6,14,81.5,852,874,22,0,Low,Compensation Delay
+LA-MP-711,Madhya Pradesh,Ujjain,Irrigation,382.0,879,558,8,1,3,81,72.8,89.3,69.7,59,70.2,63.2,87.2,179,Yes,25,85.9,51,71.3,763,801,38,1,Low,Approval Delay
+LA-GJ-712,Gujarat,Ahmedabad,Irrigation,141.2,367,234,7,2,2,97,83.9,96.3,77.0,31,80.1,70.9,83.7,144,Yes,32,95.5,36,82.0,809,861,52,1,Low,Approval Delay
+LA-MP-713,Madhya Pradesh,Ujjain,Airport,66.8,168,124,6,6,0,24,94.0,81.1,52.6,62,63.1,70.6,99.0,91,No,31,95.9,28,74.7,374,430,56,1,Low,Compensation Delay
+LA-KA-714,Karnataka,Hubballi,Airport,60.6,157,90,5,3,5,92,71.1,93.0,56.9,57,71.2,57.0,78.3,167,No,28,86.3,35,67.6,954,1023,69,1,Low,Approval Delay
+LA-BR-715,Bihar,Muzaffarpur,Irrigation,102.3,179,111,8,2,3,108,76.3,98.4,79.4,58,89.3,72.9,97.4,107,No,28,97.5,20,78.3,424,448,24,0,Low,Approval Delay
+LA-OD-716,Odisha,Rourkela,Metro,399.0,915,610,5,3,1,12,85.8,96.5,86.1,28,67.5,75.6,91.4,79,No,12,86.0,29,77.4,522,587,65,1,Low,Compensation Delay
+LA-KL-717,Kerala,Thrissur,Highway,77.3,179,123,5,4,0,32,75.4,91.5,75.6,46,75.9,71.5,81.4,120,Yes,20,94.3,1,83.8,595,668,73,1,Low,Compensation Delay
+LA-OD-718,Odisha,Bhubaneswar,Railway,122.5,197,126,3,2,0,0,100.0,98.9,73.0,8,90.4,99.0,99.0,65,No,24,97.1,36,92.5,1041,1079,38,1,Low,Compensation Delay
+LA-MP-719,Madhya Pradesh,Sagar,Power Transmission,104.8,274,175,6,2,6,139,82.7,99.5,69.9,37,85.2,72.8,76.6,125,No,24,83.3,18,76.3,981,1056,75,1,Low,Approval Delay
+LA-TN-720,Tamil Nadu,Coimbatore,Highway,386.3,601,388,4,4,3,57,79.5,94.5,74.2,45,86.1,72.2,74.6,180,Yes,27,99.4,30,81.4,737,827,90,1,Low,Approval Delay
+LA-RJ-721,Rajasthan,Ajmer,Irrigation,209.4,542,413,9,2,2,52,68.2,96.8,72.9,54,87.7,79.1,80.3,38,No,18,94.9,26,77.4,380,389,9,0,Low,Compensation Delay
+LA-TN-722,Tamil Nadu,Chennai,Industrial Corridor,164.7,268,189,0,3,4,91,97.9,92.9,65.0,58,83.4,79.5,79.3,125,No,19,94.0,60,82.3,583,665,82,1,Low,Approval Delay
+LA-GJ-723,Gujarat,Vadodara,Metro,174.6,400,303,5,4,0,18,86.9,89.5,62.8,76,72.4,73.7,99.0,72,No,25,80.5,12,81.7,731,797,66,1,Low,Compensation Delay
+LA-MH-724,Maharashtra,Mumbai,Highway,105.0,308,185,7,2,2,33,85.1,91.0,76.4,38,83.3,72.4,81.1,136,Yes,28,90.2,20,80.0,626,732,106,1,Low,Compensation Delay
+LA-OD-725,Odisha,Cuttack,Metro,63.8,146,90,3,0,3,40,87.7,95.1,75.7,39,92.4,84.2,88.6,101,No,11,95.2,18,89.1,793,804,11,0,Low,Approval Delay
+LA-TN-726,Tamil Nadu,Madurai,Metro,172.1,377,282,11,5,4,119,66.8,91.0,54.8,74,78.1,41.4,75.5,122,Yes,34,75.6,36,66.2,614,669,55,1,Low,Approval Delay
+LA-MP-727,Madhya Pradesh,Jabalpur,Industrial Corridor,186.5,461,305,7,3,0,40,100.0,90.3,80.4,40,71.0,60.3,92.7,64,Yes,19,97.9,42,74.7,1027,1085,58,1,Low,Compensation Delay
+LA-TN-728,Tamil Nadu,Madurai,Power Transmission,200.4,327,232,10,4,2,44,77.4,93.2,91.6,33,79.1,82.8,78.2,191,Yes,29,89.2,42,82.0,512,582,70,1,Low,Approval Delay
+LA-GJ-729,Gujarat,Rajkot,Irrigation,106.0,176,108,3,2,2,86,98.7,94.9,77.3,56,68.6,83.9,99.0,95,No,19,97.0,27,85.8,456,511,55,1,Low,Approval Delay
+LA-OD-730,Odisha,Sambalpur,Metro,109.1,327,219,7,5,4,135,77.2,95.4,68.1,63,77.8,60.0,93.1,172,Yes,38,92.4,38,75.4,796,910,114,1,Low,Approval Delay
+LA-RJ-731,Rajasthan,Jaipur,Railway,109.5,255,135,4,3,2,65,88.3,90.1,69.6,56,73.8,82.0,81.3,123,Yes,17,90.1,29,77.9,857,1015,158,1,Medium,Approval Delay
+LA-RJ-732,Rajasthan,Kota,Highway,184.5,352,182,7,1,3,58,84.3,97.2,65.8,60,94.3,64.5,87.3,99,No,23,88.2,23,78.5,390,457,67,1,Low,Approval Delay
+LA-MH-733,Maharashtra,Aurangabad,Irrigation,375.2,1047,749,4,2,1,45,100.0,90.1,72.1,40,73.0,90.9,99.0,91,Yes,22,100.0,14,88.9,982,1038,56,1,Low,Approval Delay
+LA-KL-734,Kerala,Kozhikode,Expressway,63.2,89,53,8,6,1,34,85.8,95.0,65.1,59,77.0,70.3,85.1,109,Yes,33,82.1,20,71.2,402,486,84,1,Low,Compensation Delay
+LA-OD-735,Odisha,Rourkela,Metro,105.3,195,166,3,5,5,112,80.4,93.9,54.3,83,71.8,75.3,78.8,148,No,22,82.8,36,71.2,875,979,104,1,Low,Approval Delay
+LA-UP-736,Uttar Pradesh,Varanasi,Railway,153.5,212,125,7,4,0,24,80.7,95.3,79.2,28,77.9,81.9,83.1,87,No,34,89.8,13,80.6,974,975,1,0,Low,Compensation Delay
+LA-TN-737,Tamil Nadu,Tiruchirappalli,Metro,130.6,279,216,11,0,8,120,68.5,88.3,70.5,42,97.2,65.3,76.7,168,No,29,90.3,41,75.7,874,948,74,1,Low,Approval Delay
+LA-BR-738,Bihar,Bhagalpur,Highway,337.9,571,364,12,1,3,58,69.0,92.9,65.0,51,83.1,72.4,80.5,120,Yes,25,99.4,27,77.0,942,965,23,0,Low,Approval Delay
+LA-RJ-739,Rajasthan,Udaipur,Irrigation,45.1,50,42,11,6,1,7,70.9,83.4,61.8,78,57.5,56.7,91.8,171,No,28,69.4,28,66.5,677,753,76,1,Low,Compensation Delay
+LA-MH-740,Maharashtra,Kolhapur,Highway,35.0,50,35,7,3,5,95,83.2,94.1,61.2,45,76.0,62.9,87.2,118,No,28,89.3,54,70.5,658,729,71,1,Low,Approval Delay
+LA-TG-741,Telangana,Warangal,Railway,293.7,630,499,4,3,1,31,91.5,84.3,69.7,39,65.1,70.9,77.9,100,No,15,93.4,32,80.9,809,847,38,1,Low,Compensation Delay
+LA-WB-742,West Bengal,Asansol,Metro,49.1,70,92,5,8,4,89,94.8,84.1,57.5,59,74.9,63.1,87.9,133,No,33,90.2,41,78.8,990,1087,97,1,Low,Approval Delay
+LA-TN-743,Tamil Nadu,Chennai,Railway,111.7,229,182,1,1,5,98,100.0,95.3,70.1,49,91.2,66.9,78.9,133,No,17,97.5,44,87.9,731,784,53,1,Low,Approval Delay
+LA-UP-744,Uttar Pradesh,Varanasi,Metro,75.6,161,102,5,6,1,57,90.5,91.4,76.1,35,86.2,85.9,98.4,107,No,22,73.1,43,80.7,845,919,74,1,Low,Approval Delay
+LA-OD-745,Odisha,Sambalpur,Metro,79.2,262,161,8,2,1,30,75.1,89.5,82.3,71,75.2,75.0,99.0,53,No,29,82.2,29,79.8,527,542,15,0,Low,Compensation Delay
+LA-BR-746,Bihar,Bhagalpur,Highway,85.3,197,173,3,4,3,85,88.7,97.7,72.8,47,91.7,86.6,91.9,124,No,22,94.4,46,87.0,574,629,55,1,Low,Approval Delay
+LA-TG-747,Telangana,Hyderabad,Airport,172.4,335,233,4,1,2,79,100.0,90.5,80.5,52,81.8,61.3,99.0,74,No,27,98.3,43,84.9,408,459,51,1,Low,Approval Delay
+LA-TN-748,Tamil Nadu,Tiruchirappalli,Railway,125.7,232,142,7,0,1,40,94.7,97.8,80.4,31,82.1,66.5,96.1,101,No,18,93.1,1,85.5,554,561,7,0,Low,Approval Delay
+LA-OD-749,Odisha,Bhubaneswar,Power Transmission,103.9,184,115,4,3,2,66,90.8,91.5,65.8,48,78.4,66.7,82.8,52,No,17,94.8,32,78.7,776,867,91,1,Low,Approval Delay
+LA-MP-750,Madhya Pradesh,Ujjain,Railway,78.8,151,101,6,2,3,76,82.3,89.8,67.1,52,82.2,86.5,95.4,36,No,26,100.0,22,81.6,417,441,24,0,Low,Approval Delay
+LA-KA-751,Karnataka,Belagavi,Highway,51.2,97,57,6,1,4,59,75.1,98.1,76.1,13,90.7,71.1,83.0,156,No,22,96.3,43,77.9,759,801,42,1,Low,Approval Delay
+LA-WB-752,West Bengal,Kolkata,Industrial Corridor,131.2,263,225,8,1,4,59,72.2,93.0,64.6,46,81.6,76.2,83.4,86,No,26,85.0,27,71.5,958,1058,100,1,Low,Approval Delay
+LA-TN-753,Tamil Nadu,Coimbatore,Irrigation,376.8,641,483,6,0,4,58,74.4,84.0,68.1,57,64.5,75.3,76.8,123,No,19,88.8,11,74.9,806,842,36,1,Low,Approval Delay
+LA-GJ-754,Gujarat,Vadodara,Railway,84.1,180,125,4,4,3,88,88.4,92.8,49.9,31,81.2,76.7,89.8,157,Yes,25,100.0,54,76.7,560,652,92,1,Low,Approval Delay
+LA-KA-755,Karnataka,Mysuru,Airport,238.4,439,238,5,1,4,91,87.3,96.4,56.7,57,88.4,58.1,97.4,159,No,23,84.2,23,73.7,475,575,100,1,Low,Approval Delay
+LA-TG-756,Telangana,Nizamabad,Metro,50.4,210,87,8,5,3,57,73.3,95.9,72.7,60,65.1,58.1,80.5,86,No,34,75.1,48,72.4,383,482,99,1,Low,Approval Delay
+LA-UP-757,Uttar Pradesh,Kanpur,Irrigation,111.4,255,103,4,3,2,90,88.9,98.2,86.1,19,93.7,92.5,86.1,93,Yes,26,86.6,12,89.8,647,734,87,1,Low,Approval Delay
+LA-GJ-758,Gujarat,Vadodara,Industrial Corridor,35.0,82,59,7,2,1,39,78.6,99.7,81.4,14,78.8,73.9,89.3,144,Yes,37,99.5,4,82.6,896,957,61,1,Low,Approval Delay
+LA-MH-759,Maharashtra,Aurangabad,Power Transmission,61.8,97,64,6,3,2,16,82.8,98.1,72.9,43,94.0,64.4,77.0,123,No,25,98.7,58,83.1,450,530,80,1,Low,Compensation Delay
+LA-MH-760,Maharashtra,Nagpur,Railway,122.9,166,55,3,5,5,102,68.7,86.8,64.7,100,71.3,64.7,81.1,105,No,29,90.3,41,73.0,1046,1170,124,1,Low,Approval Delay
+LA-TN-761,Tamil Nadu,Madurai,Highway,69.1,159,102,6,4,3,105,71.8,89.6,63.3,50,73.0,69.3,76.8,135,Yes,27,84.5,50,73.3,999,1092,93,1,Low,Approval Delay
+LA-TG-762,Telangana,Warangal,Railway,119.4,209,151,3,4,2,96,85.2,92.2,68.7,55,78.9,69.3,81.4,49,No,30,98.3,33,82.4,856,949,93,1,Low,Approval Delay
+LA-OD-763,Odisha,Rourkela,Highway,79.4,130,57,5,2,3,28,79.2,95.4,71.8,75,49.3,64.8,78.3,147,Yes,12,88.8,45,72.6,485,564,79,1,Low,Compensation Delay
+LA-RJ-764,Rajasthan,Jodhpur,Highway,66.3,172,123,4,1,4,103,77.9,92.8,60.5,56,90.2,86.6,85.5,79,No,19,81.8,42,79.5,867,915,48,1,Low,Approval Delay
+LA-GJ-765,Gujarat,Ahmedabad,Highway,429.1,963,562,7,4,2,82,74.3,98.7,73.2,49,82.6,77.7,86.1,96,No,25,78.5,23,78.5,670,749,79,1,Low,Approval Delay
+LA-WB-766,West Bengal,Siliguri,Railway,650.0,1100,704,6,5,1,56,91.2,79.5,66.8,63,80.7,86.5,84.3,107,No,35,97.2,15,86.0,763,837,74,1,Low,Compensation Delay
+LA-MP-767,Madhya Pradesh,Sagar,Power Transmission,119.9,275,236,3,3,4,76,87.4,98.6,90.9,43,89.1,75.4,87.8,96,No,17,98.6,44,88.9,659,717,58,1,Low,Approval Delay
+LA-OD-768,Odisha,Bhubaneswar,Metro,167.0,199,93,9,2,2,60,86.2,97.5,74.1,59,74.4,74.3,80.9,113,No,28,98.1,45,79.1,630,662,32,1,Low,Approval Delay
+LA-RJ-769,Rajasthan,Ajmer,Airport,221.6,438,270,2,2,2,37,91.3,96.1,68.8,61,76.2,76.2,93.6,101,No,16,93.4,24,83.7,486,499,13,0,Low,Compensation Delay
+LA-RJ-770,Rajasthan,Jaipur,Railway,44.5,171,114,5,2,1,96,74.9,94.3,70.2,45,86.0,81.8,98.5,55,No,28,75.7,18,72.9,532,643,111,1,Low,Approval Delay
+LA-MP-771,Madhya Pradesh,Gwalior,Railway,62.9,50,35,2,0,2,66,85.0,93.3,65.7,85,67.6,61.5,79.3,145,Yes,19,94.0,16,79.1,498,568,70,1,Low,Compensation Delay
+LA-BR-772,Bihar,Muzaffarpur,Highway,154.0,259,140,4,3,0,7,83.0,91.1,58.8,46,67.6,80.2,79.0,94,No,27,92.7,19,73.2,1007,1020,13,0,Low,Compensation Delay
+LA-RJ-773,Rajasthan,Ajmer,Industrial Corridor,157.9,217,171,6,0,4,91,77.5,84.8,74.2,49,96.0,80.4,99.0,128,Yes,21,100.0,37,85.4,492,542,50,1,Low,Approval Delay
+LA-RJ-774,Rajasthan,Bikaner,Airport,426.3,1100,762,6,7,3,79,93.5,88.7,57.7,70,62.8,69.1,74.5,128,No,34,89.0,50,75.7,626,732,106,1,Low,Approval Delay
+LA-TN-775,Tamil Nadu,Tiruchirappalli,Highway,515.8,928,563,8,5,3,68,80.8,82.2,60.8,62,67.3,72.7,76.8,132,No,29,92.2,26,69.9,827,904,77,1,Low,Approval Delay
+LA-OD-776,Odisha,Bhubaneswar,Irrigation,158.9,265,196,1,0,5,53,96.4,96.9,79.3,17,90.6,92.3,76.4,141,No,17,88.9,33,90.1,680,687,7,0,Low,Approval Delay
+LA-MP-777,Madhya Pradesh,Bhopal,Expressway,244.3,338,233,5,2,4,73,88.2,89.1,64.5,44,73.0,86.5,72.7,167,Yes,28,84.9,35,77.4,788,842,54,1,Low,Approval Delay
+LA-RJ-778,Rajasthan,Bikaner,Metro,147.5,385,296,6,0,5,67,78.1,93.5,72.7,68,81.5,73.4,68.4,197,Yes,18,79.2,37,75.2,514,568,54,1,Low,Approval Delay
+LA-TG-779,Telangana,Hyderabad,Highway,50.4,50,63,5,4,3,92,89.9,89.8,57.4,85,51.9,69.4,83.8,139,No,21,97.0,36,75.5,837,921,84,1,Low,Approval Delay
+LA-MH-780,Maharashtra,Thane,Metro,59.1,157,105,8,3,3,71,71.3,96.3,75.3,52,79.7,69.1,99.0,151,No,22,83.3,11,75.0,809,813,4,0,Low,Approval Delay
+LA-BR-781,Bihar,Patna,Highway,93.6,195,179,6,5,1,52,79.4,85.5,82.0,57,70.4,74.3,99.0,135,Yes,34,85.0,20,78.6,445,474,29,0,Low,Compensation Delay
+LA-UP-782,Uttar Pradesh,Gorakhpur,Railway,358.9,914,594,5,3,2,54,88.7,93.6,74.4,67,66.6,78.4,98.9,78,Yes,13,95.9,20,83.9,977,1052,75,1,Low,Compensation Delay
+LA-TG-783,Telangana,Nizamabad,Metro,548.5,1100,600,6,1,5,123,77.6,92.5,61.8,62,83.8,70.1,81.8,131,No,27,84.5,9,76.9,777,781,4,0,Low,Approval Delay
+LA-TN-784,Tamil Nadu,Madurai,Industrial Corridor,353.9,513,284,6,3,4,64,79.9,90.9,74.4,64,75.0,72.5,73.2,160,No,24,95.2,26,79.9,717,819,102,1,Low,Approval Delay
+LA-KL-785,Kerala,Thrissur,Irrigation,37.7,176,89,4,3,1,30,88.2,98.5,85.7,22,93.1,90.2,88.6,143,No,31,84.3,53,89.4,843,907,64,1,Low,Approval Delay
+LA-MH-786,Maharashtra,Mumbai,Highway,132.9,359,224,4,2,1,45,86.5,96.6,69.3,37,85.6,87.6,99.0,113,No,15,91.1,15,81.2,690,690,0,0,Low,Approval Delay
+LA-BR-787,Bihar,Muzaffarpur,Industrial Corridor,146.0,246,173,3,2,4,67,78.1,98.2,74.0,47,84.4,81.6,89.6,161,No,22,96.7,37,82.3,489,599,110,1,Low,Approval Delay
+LA-MH-788,Maharashtra,Thane,Highway,54.7,115,51,5,4,2,0,89.4,94.8,80.1,43,80.8,78.6,99.0,159,No,25,88.8,36,84.5,812,840,28,0,Low,Compensation Delay
+LA-TN-789,Tamil Nadu,Madurai,Power Transmission,432.7,579,375,9,2,3,80,88.3,92.3,82.4,52,97.5,70.3,93.8,93,No,27,88.2,33,83.5,436,518,82,1,Low,Approval Delay
+LA-TN-790,Tamil Nadu,Madurai,Highway,42.7,95,78,6,4,3,94,77.5,86.8,73.6,54,79.8,74.5,86.4,121,No,24,92.7,9,75.3,517,577,60,1,Low,Approval Delay
+LA-MH-791,Maharashtra,Nashik,Metro,257.7,469,281,0,2,4,89,92.0,100.0,67.3,59,63.6,70.2,92.3,172,Yes,11,100.0,24,82.5,976,1037,61,1,Low,Approval Delay
+LA-MP-792,Madhya Pradesh,Jabalpur,Industrial Corridor,67.3,139,94,7,3,1,8,86.7,98.3,72.0,32,85.8,70.2,85.9,64,No,21,97.2,24,83.7,931,1034,103,1,Low,Compensation Delay
+LA-GJ-793,Gujarat,Rajkot,Railway,50.1,50,68,3,2,5,94,89.0,100.0,78.4,56,71.2,83.9,92.1,135,No,26,85.8,40,81.3,1021,1070,49,1,Low,Approval Delay
+LA-KL-794,Kerala,Kochi,Railway,503.4,1100,760,4,4,2,42,80.9,88.0,73.4,32,92.1,83.4,94.7,46,No,21,97.8,16,84.2,787,821,34,1,Low,Approval Delay
+LA-BR-795,Bihar,Bhagalpur,Railway,78.7,235,192,7,6,4,78,78.5,94.9,80.2,47,74.3,66.6,73.7,169,Yes,32,90.5,33,75.1,687,770,83,1,Low,Approval Delay
+LA-MP-796,Madhya Pradesh,Indore,Railway,78.7,145,120,6,2,0,13,94.1,91.5,64.9,32,85.8,75.9,97.1,48,No,24,91.2,23,83.9,564,586,22,0,Low,Compensation Delay
+LA-KA-797,Karnataka,Mysuru,Airport,67.7,227,114,6,3,2,54,94.1,93.3,59.8,82,74.9,59.3,79.8,61,No,30,82.2,30,70.9,983,1026,43,1,Low,Compensation Delay
+LA-RJ-798,Rajasthan,Kota,Metro,180.5,241,160,4,3,1,53,92.9,93.2,86.2,34,62.1,65.6,90.4,75,No,32,97.3,27,78.8,480,518,38,1,Low,Approval Delay
+LA-OD-799,Odisha,Bhubaneswar,Highway,119.9,304,212,5,2,6,69,72.9,91.0,54.9,83,78.1,70.4,80.2,186,Yes,24,99.9,45,73.0,438,510,72,1,Low,Approval Delay
+LA-MH-800,Maharashtra,Kolhapur,Expressway,220.6,471,325,3,4,2,62,90.8,95.3,71.3,56,71.3,67.7,85.7,133,Yes,17,92.4,25,78.5,865,961,96,1,Low,Approval Delay
+LA-MH-801,Maharashtra,Nagpur,Irrigation,78.3,217,139,6,7,2,61,77.8,93.0,67.3,66,56.6,69.8,76.9,99,No,30,82.6,34,74.2,566,640,74,1,Low,Compensation Delay
+LA-WB-802,West Bengal,Siliguri,Expressway,135.0,306,221,5,3,4,80,83.2,92.3,72.8,38,83.0,73.6,79.2,92,No,22,92.6,65,77.3,473,575,102,1,Low,Approval Delay
+LA-TN-803,Tamil Nadu,Tiruchirappalli,Metro,308.8,408,230,7,2,3,100,82.9,100.0,78.3,49,70.4,87.1,69.3,100,No,28,95.0,36,88.8,755,813,58,1,Low,Approval Delay
+LA-RJ-804,Rajasthan,Kota,Industrial Corridor,153.6,345,282,4,1,3,139,91.7,96.8,64.3,56,81.5,76.2,92.9,185,Yes,14,93.6,18,81.4,642,712,70,1,Low,Approval Delay
+LA-BR-805,Bihar,Patna,Metro,156.1,186,114,7,1,3,62,72.7,89.6,72.8,68,67.2,66.8,85.5,130,No,29,84.5,27,72.7,387,455,68,1,Low,Compensation Delay
+LA-TG-806,Telangana,Karimnagar,Highway,118.5,270,199,2,5,4,109,78.8,87.7,67.4,65,75.3,76.8,65.5,101,No,29,93.7,45,80.9,501,568,67,1,Low,Approval Delay
+LA-MP-807,Madhya Pradesh,Gwalior,Airport,157.9,264,160,3,3,2,12,79.2,86.1,72.5,61,71.8,60.5,75.9,109,No,20,89.9,41,76.1,802,823,21,0,Low,Compensation Delay
+LA-KA-808,Karnataka,Belagavi,Irrigation,285.4,670,373,2,5,4,79,84.0,100.0,92.4,42,69.8,73.3,66.2,147,No,22,85.2,23,78.1,371,379,8,0,Low,Approval Delay
+LA-KA-809,Karnataka,Kalaburagi,Highway,51.8,200,114,7,4,3,94,76.7,93.2,64.0,59,77.8,72.3,83.8,128,No,20,86.6,27,77.6,785,822,37,1,Low,Approval Delay
+LA-UP-810,Uttar Pradesh,Prayagraj,Expressway,135.8,178,116,6,3,3,13,78.9,87.1,67.8,76,71.9,66.4,83.5,130,No,21,86.4,10,74.8,833,879,46,1,Low,Compensation Delay
+LA-MH-811,Maharashtra,Nashik,Metro,35.0,50,35,6,2,3,107,88.2,95.5,66.4,82,74.9,73.0,97.9,130,No,16,100.0,14,78.2,728,803,75,1,Low,Approval Delay
+LA-KL-812,Kerala,Kozhikode,Highway,55.7,50,50,6,3,2,56,93.2,86.8,68.6,44,69.5,74.4,81.5,156,Yes,19,90.3,20,80.0,587,631,44,1,Low,Approval Delay
+LA-TN-813,Tamil Nadu,Madurai,Power Transmission,163.3,249,213,4,2,2,62,89.4,95.6,93.3,18,99.6,85.1,94.6,67,No,16,87.2,20,93.9,958,985,27,0,Low,Approval Delay
+LA-TN-814,Tamil Nadu,Madurai,Railway,65.5,61,49,6,5,1,88,85.0,95.6,80.5,49,74.0,65.9,94.8,119,No,28,100.0,46,85.6,689,767,78,1,Low,Approval Delay
+LA-MH-815,Maharashtra,Nashik,Industrial Corridor,650.0,1100,841,10,5,4,139,80.5,95.9,92.5,2,84.6,74.5,75.9,153,No,35,81.7,44,89.0,780,843,63,1,Low,Approval Delay
+LA-RJ-816,Rajasthan,Ajmer,Metro,106.9,205,182,5,2,3,63,82.1,97.8,81.5,20,76.0,81.9,79.5,94,No,22,89.3,22,77.8,438,488,50,1,Low,Approval Delay
+LA-OD-817,Odisha,Sambalpur,Expressway,35.0,91,35,3,0,3,108,95.0,95.2,66.1,58,99.1,76.5,85.4,145,Yes,8,95.1,13,85.3,986,1058,72,1,Low,Approval Delay
+LA-WB-818,West Bengal,Siliguri,Industrial Corridor,207.0,376,296,14,6,2,63,60.8,89.1,59.6,39,70.3,62.4,95.3,73,No,43,88.0,29,67.9,663,780,117,1,Low,Approval Delay
+LA-TN-819,Tamil Nadu,Chennai,Irrigation,154.7,223,193,3,1,1,66,91.0,88.4,65.7,35,83.8,68.9,95.2,101,No,20,100.0,15,80.9,429,449,20,0,Low,Approval Delay
+LA-TN-820,Tamil Nadu,Coimbatore,Railway,181.1,476,342,7,6,2,66,90.1,95.8,77.3,53,70.9,77.1,82.5,117,No,26,87.4,39,82.0,435,501,66,1,Low,Approval Delay
+LA-RJ-821,Rajasthan,Ajmer,Railway,40.0,76,35,3,6,0,9,91.0,97.3,74.7,66,70.2,83.7,81.3,113,No,27,88.5,19,81.4,1011,1125,114,1,Low,Compensation Delay
+LA-MP-822,Madhya Pradesh,Sagar,Airport,43.4,60,35,8,0,3,84,79.8,95.5,70.2,81,81.6,60.0,83.6,134,Yes,16,100.0,13,75.5,778,860,82,1,Low,Approval Delay
+LA-RJ-823,Rajasthan,Kota,Highway,319.7,718,406,5,6,2,94,96.7,90.2,64.7,72,68.5,83.5,88.9,87,No,27,91.9,40,80.3,511,559,48,1,Low,Approval Delay
+LA-TG-824,Telangana,Karimnagar,Expressway,138.3,145,108,7,4,4,110,75.8,91.3,61.8,49,90.3,77.4,81.4,102,No,18,91.5,41,79.5,796,890,94,1,Low,Approval Delay
+LA-KL-825,Kerala,Kochi,Railway,54.9,85,35,1,3,1,46,90.1,100.0,88.6,16,76.0,85.3,90.0,74,Yes,17,97.2,1,91.1,446,461,15,0,Low,Approval Delay
+LA-TG-826,Telangana,Warangal,Railway,97.8,255,163,7,4,2,91,84.9,92.0,76.7,19,84.4,83.6,85.9,134,Yes,31,85.4,11,80.6,949,1024,75,1,Low,Approval Delay
+LA-UP-827,Uttar Pradesh,Kanpur,Industrial Corridor,143.2,284,224,4,3,2,60,86.2,95.1,93.1,13,77.6,86.3,89.0,101,No,19,98.8,32,90.3,691,735,44,1,Low,Approval Delay
+LA-UP-828,Uttar Pradesh,Varanasi,Industrial Corridor,172.0,266,154,2,3,2,51,100.0,95.3,77.1,43,81.0,76.8,90.5,154,No,22,98.4,12,88.5,589,664,75,1,Low,Approval Delay
+LA-OD-829,Odisha,Sambalpur,Railway,64.7,92,66,3,3,5,66,84.3,97.8,66.0,64,70.9,64.8,80.6,140,No,20,94.5,34,74.5,369,403,34,1,Low,Approval Delay
+LA-WB-830,West Bengal,Durgapur,Irrigation,114.6,290,172,11,1,6,97,65.3,92.5,59.3,98,72.3,39.1,85.6,122,No,41,90.5,62,63.0,824,887,63,1,Low,Approval Delay
+LA-BR-831,Bihar,Patna,Railway,435.6,1089,723,9,3,3,62,71.4,91.6,68.7,35,93.2,66.3,92.6,134,Yes,37,86.5,20,71.4,756,804,48,1,Low,Approval Delay
+LA-KA-832,Karnataka,Mangaluru,Metro,135.3,291,237,5,4,1,36,84.7,91.3,82.1,46,86.8,91.6,99.0,87,No,19,89.1,37,86.8,449,518,69,1,Low,Compensation Delay
+LA-UP-833,Uttar Pradesh,Agra,Irrigation,50.8,55,38,5,3,0,20,97.4,90.3,83.8,41,67.4,87.3,91.0,41,No,11,97.4,9,85.2,571,604,33,1,Low,Compensation Delay
+LA-TN-834,Tamil Nadu,Madurai,Power Transmission,35.0,101,35,3,3,2,72,83.7,88.0,68.0,72,80.3,69.7,87.8,75,No,21,100.0,26,77.1,605,676,71,1,Low,Compensation Delay
+LA-TN-835,Tamil Nadu,Salem,Expressway,122.7,314,217,6,1,3,62,73.3,92.9,68.7,52,78.1,70.7,80.4,118,No,14,90.7,22,76.7,554,639,85,1,Low,Approval Delay
+LA-TG-836,Telangana,Karimnagar,Metro,233.5,527,280,1,1,3,75,94.4,94.4,72.5,52,86.5,66.9,81.5,66,No,11,100.0,39,89.6,675,746,71,1,Low,Approval Delay
+LA-TG-837,Telangana,Hyderabad,Airport,225.6,445,341,6,0,3,108,86.0,98.3,85.1,46,80.6,66.7,66.8,113,No,20,94.3,27,80.5,779,854,75,1,Low,Approval Delay
+LA-OD-838,Odisha,Cuttack,Airport,176.2,224,118,7,4,2,84,78.3,89.7,78.8,71,65.5,69.5,91.3,79,No,33,80.8,36,71.6,840,882,42,1,Low,Approval Delay
+LA-RJ-839,Rajasthan,Udaipur,Railway,78.3,73,38,5,0,1,52,88.3,95.0,70.9,46,84.4,85.3,92.3,90,No,18,89.4,22,82.6,510,616,106,1,Low,Approval Delay
+LA-MH-840,Maharashtra,Pune,Metro,96.6,208,136,5,3,3,115,80.9,95.4,58.6,72,68.5,70.1,91.9,112,Yes,21,91.2,18,71.7,496,617,121,1,Low,Approval Delay
+LA-UP-841,Uttar Pradesh,Prayagraj,Metro,85.9,152,137,4,3,3,71,84.6,91.5,84.8,50,75.2,75.4,90.4,125,Yes,21,91.1,15,83.8,745,841,96,1,Low,Approval Delay
+LA-BR-842,Bihar,Patna,Metro,120.5,161,121,7,2,6,87,88.0,94.4,60.5,63,63.4,61.1,72.9,126,No,21,96.8,45,74.7,486,557,71,1,Low,Approval Delay
+LA-OD-843,Odisha,Rourkela,Highway,74.0,168,161,13,3,5,90,60.9,92.9,85.6,49,88.2,58.9,62.6,139,No,29,80.0,51,69.0,688,743,55,1,Low,Approval Delay
+LA-TG-844,Telangana,Hyderabad,Highway,183.3,343,262,5,1,7,109,87.0,98.3,66.1,28,81.4,71.9,66.3,202,Yes,25,93.8,58,79.7,599,676,77,1,Low,Approval Delay
+LA-GJ-845,Gujarat,Bhavnagar,Metro,61.3,147,108,6,0,3,77,81.9,99.6,92.0,17,86.3,80.2,90.1,116,Yes,16,93.7,26,86.9,637,725,88,1,Low,Approval Delay
+LA-MP-846,Madhya Pradesh,Jabalpur,Highway,326.7,888,498,2,3,4,111,73.9,89.8,79.7,37,83.9,74.8,92.8,131,No,14,93.8,23,79.0,506,587,81,1,Low,Approval Delay
+LA-WB-847,West Bengal,Kolkata,Highway,148.4,265,133,6,2,7,91,68.3,87.9,38.0,99,75.5,65.4,83.6,153,No,24,93.4,60,69.8,661,795,134,1,Low,Approval Delay
+LA-BR-848,Bihar,Muzaffarpur,Metro,448.5,1100,850,7,4,2,90,85.5,93.6,81.8,38,81.3,65.8,73.9,155,Yes,26,89.6,22,80.7,601,643,42,1,Low,Approval Delay
+LA-TN-849,Tamil Nadu,Salem,Expressway,88.1,104,82,5,3,2,74,83.5,87.5,51.2,79,75.5,67.6,99.0,106,No,26,81.7,32,74.7,798,868,70,1,Low,Compensation Delay
+LA-GJ-850,Gujarat,Rajkot,Metro,35.1,70,57,2,1,4,77,79.6,100.0,66.9,58,84.4,59.0,91.9,139,No,21,94.8,26,76.2,580,703,123,1,Low,Approval Delay
+LA-GJ-851,Gujarat,Rajkot,Industrial Corridor,263.3,438,316,10,2,3,114,73.0,100.0,84.7,49,76.1,75.3,89.0,100,No,29,85.1,29,72.8,646,718,72,1,Low,Approval Delay
+LA-OD-852,Odisha,Rourkela,Industrial Corridor,130.8,237,163,3,1,2,65,81.8,91.0,79.2,35,91.2,83.4,99.0,90,No,16,94.3,37,87.8,668,706,38,1,Low,Approval Delay
+LA-MH-853,Maharashtra,Mumbai,Highway,169.6,524,314,3,4,2,59,97.8,94.1,86.0,58,92.8,73.8,79.2,111,No,17,85.2,24,90.1,758,828,70,1,Low,Approval Delay
+LA-MH-854,Maharashtra,Kolhapur,Irrigation,63.0,140,141,6,2,2,38,87.6,93.6,78.5,21,85.2,70.8,90.3,68,No,18,88.1,24,78.1,546,597,51,1,Low,Approval Delay
+LA-MH-855,Maharashtra,Pune,Metro,121.2,279,161,7,2,1,0,89.0,86.1,73.4,36,79.5,80.2,93.3,122,Yes,27,98.1,18,88.5,813,897,84,1,Low,Compensation Delay
+LA-KL-856,Kerala,Thrissur,Airport,290.3,762,457,4,0,2,75,95.3,100.0,82.4,56,72.6,84.5,81.1,83,No,18,100.0,34,88.0,366,465,99,1,Low,Approval Delay
+LA-RJ-857,Rajasthan,Kota,Highway,330.6,971,679,5,1,2,63,87.8,100.0,74.9,36,88.2,83.8,83.0,110,Yes,16,96.1,35,79.5,730,783,53,1,Low,Approval Delay
+LA-KA-858,Karnataka,Mysuru,Metro,113.9,247,194,5,2,4,109,71.0,92.0,79.3,32,94.4,79.8,82.7,82,No,29,100.0,28,83.3,459,559,100,1,Low,Approval Delay
+LA-KL-859,Kerala,Thrissur,Power Transmission,205.8,466,353,7,2,4,90,79.6,93.5,80.8,61,77.6,71.5,86.9,82,No,20,83.9,20,83.4,570,576,6,0,Low,Approval Delay
+LA-RJ-860,Rajasthan,Jaipur,Railway,172.2,514,296,3,5,2,103,88.6,91.8,71.7,72,65.5,70.7,79.1,77,No,24,95.3,37,78.9,874,981,107,1,Low,Approval Delay
+LA-TN-861,Tamil Nadu,Coimbatore,Power Transmission,93.1,282,179,6,4,4,90,76.5,95.7,69.9,65,72.9,79.5,84.1,125,No,21,97.6,23,80.4,731,794,63,1,Low,Approval Delay
+LA-GJ-862,Gujarat,Ahmedabad,Industrial Corridor,35.0,67,60,3,2,3,84,92.2,100.0,85.2,39,82.7,77.2,78.2,92,No,23,95.9,22,86.6,626,727,101,1,Low,Approval Delay
+LA-KL-863,Kerala,Thiruvananthapuram,Irrigation,122.0,224,172,9,3,1,62,89.8,92.4,82.3,56,74.5,64.6,99.0,159,Yes,25,87.0,41,80.6,807,847,40,1,Low,Approval Delay
+LA-MH-864,Maharashtra,Nanded,Irrigation,92.9,133,64,4,2,2,57,91.3,96.7,77.5,30,79.3,78.4,88.5,149,Yes,26,99.4,33,86.3,1007,1045,38,1,Low,Approval Delay
+LA-OD-865,Odisha,Rourkela,Industrial Corridor,76.2,164,118,5,2,2,63,81.5,86.6,59.7,95,63.7,77.8,94.3,166,Yes,19,97.1,29,80.6,661,731,70,1,Low,Compensation Delay
+LA-BR-866,Bihar,Muzaffarpur,Expressway,128.3,238,195,5,3,3,33,67.4,98.9,91.8,20,91.4,84.6,91.6,113,No,23,86.7,33,78.9,466,475,9,0,Low,Approval Delay
+LA-BR-867,Bihar,Gaya,Railway,161.2,86,58,5,3,9,137,75.9,92.3,66.9,63,81.7,60.1,67.8,157,No,12,100.0,48,74.2,1039,1146,107,1,Low,Approval Delay
+LA-MH-868,Maharashtra,Mumbai,Highway,97.6,238,182,3,0,3,56,70.3,100.0,87.8,31,100.0,84.5,85.6,78,No,14,89.0,21,84.4,460,477,17,0,Low,Approval Delay
+LA-OD-869,Odisha,Sambalpur,Highway,92.6,214,128,4,4,1,58,91.0,93.2,67.3,55,65.8,69.9,81.0,63,No,21,90.5,22,79.9,1019,1098,79,1,Low,Compensation Delay
+LA-MP-870,Madhya Pradesh,Indore,Railway,46.6,112,90,5,2,5,105,72.0,98.2,79.2,17,91.7,82.2,83.5,151,No,24,92.9,49,82.3,550,650,100,1,Low,Approval Delay
+LA-MH-871,Maharashtra,Kolhapur,Expressway,51.2,154,128,8,2,2,82,81.3,91.4,82.5,58,75.7,87.4,92.2,97,No,25,80.3,41,84.0,954,1013,59,1,Low,Approval Delay
+LA-UP-872,Uttar Pradesh,Agra,Industrial Corridor,78.4,177,123,6,3,4,81,74.6,88.8,70.0,65,71.6,68.3,82.2,123,No,28,86.7,53,73.1,709,781,72,1,Low,Approval Delay
+LA-WB-873,West Bengal,Kolkata,Metro,262.7,543,399,2,5,0,50,100.0,89.3,72.3,48,70.6,69.5,95.5,93,Yes,30,88.3,29,81.5,809,880,71,1,Low,Compensation Delay
+LA-TG-874,Telangana,Nizamabad,Industrial Corridor,481.4,963,553,6,7,3,62,78.9,92.2,84.4,30,92.7,78.0,67.3,97,No,31,83.6,52,78.3,947,948,1,0,Low,Approval Delay
+LA-MH-875,Maharashtra,Pune,Railway,51.0,82,105,4,1,4,50,88.4,100.0,79.8,31,86.2,78.3,91.5,126,No,20,100.0,40,84.6,466,503,37,1,Low,Approval Delay
+LA-MH-876,Maharashtra,Thane,Power Transmission,35.0,50,35,12,2,2,82,73.1,100.0,82.8,23,77.2,71.7,82.5,65,No,28,85.2,12,77.4,480,582,102,1,Low,Approval Delay
+LA-TG-877,Telangana,Hyderabad,Industrial Corridor,151.3,313,227,6,2,7,147,70.0,92.4,66.8,48,82.6,68.2,69.9,238,Yes,26,97.1,46,77.1,896,943,47,1,Low,Approval Delay
+LA-UP-878,Uttar Pradesh,Prayagraj,Expressway,69.6,114,87,10,6,0,61,80.0,92.7,83.5,44,79.2,78.9,88.5,114,No,36,82.4,26,84.5,456,476,20,0,Low,Approval Delay
+LA-UP-879,Uttar Pradesh,Varanasi,Railway,83.2,202,121,9,3,6,117,72.1,84.1,55.1,89,57.1,59.1,70.6,176,Yes,27,96.2,43,73.0,903,1029,126,1,Low,Approval Delay
+LA-MH-880,Maharashtra,Nanded,Highway,112.2,224,182,0,0,5,88,82.5,100.0,82.1,51,94.7,74.2,72.3,80,No,14,93.6,23,84.1,615,644,29,0,Low,Approval Delay
+LA-MH-881,Maharashtra,Pune,Highway,88.3,50,65,6,5,2,72,92.1,87.0,79.6,40,83.6,69.5,92.3,106,No,29,100.0,29,88.0,1014,1071,57,1,Low,Approval Delay
+LA-BR-882,Bihar,Gaya,Power Transmission,135.0,50,64,4,0,4,53,82.0,97.6,85.8,23,89.4,83.0,70.4,73,No,14,95.6,35,84.1,441,455,14,0,Low,Approval Delay
+LA-OD-883,Odisha,Rourkela,Metro,60.0,185,178,1,3,2,53,98.6,91.6,75.9,4,96.2,90.7,92.2,132,No,12,93.7,27,91.4,408,410,2,0,Low,Approval Delay
+LA-KA-884,Karnataka,Mangaluru,Irrigation,80.9,93,35,4,2,1,20,83.3,91.3,73.4,72,74.9,66.8,99.0,96,No,18,89.5,35,79.9,1006,1008,2,0,Low,Compensation Delay
+LA-TG-885,Telangana,Nizamabad,Airport,60.4,152,109,6,5,0,29,90.6,94.4,91.9,17,77.5,85.6,75.8,82,No,19,88.9,4,86.9,623,679,56,1,Low,Approval Delay
+LA-TN-886,Tamil Nadu,Salem,Railway,57.8,168,92,9,4,2,61,89.0,100.0,85.2,42,75.1,84.3,79.7,154,No,27,81.7,26,91.4,420,425,5,0,Low,Approval Delay
+LA-TN-887,Tamil Nadu,Coimbatore,Railway,116.9,175,130,3,1,4,83,86.9,94.9,92.0,29,94.6,73.5,71.4,123,Yes,16,92.7,25,83.9,792,839,47,1,Low,Approval Delay
+LA-KL-888,Kerala,Thiruvananthapuram,Metro,112.3,279,210,4,2,1,70,93.2,93.0,80.9,47,76.9,82.3,89.8,77,No,12,77.6,32,82.2,397,459,62,1,Low,Approval Delay
+LA-OD-889,Odisha,Bhubaneswar,Industrial Corridor,71.2,130,61,4,3,1,87,87.6,78.0,57.6,108,67.5,62.8,95.2,49,No,25,90.7,11,76.1,624,693,69,1,Low,Compensation Delay
+LA-UP-890,Uttar Pradesh,Prayagraj,Metro,165.9,438,376,6,2,4,95,75.1,88.6,66.8,55,72.8,78.4,85.1,162,Yes,19,93.0,27,72.8,903,990,87,1,Low,Approval Delay
+LA-BR-891,Bihar,Bhagalpur,Expressway,35.0,76,36,6,5,7,151,70.0,98.5,71.1,26,78.0,59.6,63.9,226,Yes,23,84.5,46,68.0,831,873,42,1,Low,Approval Delay
+LA-KL-892,Kerala,Thiruvananthapuram,Railway,100.9,222,197,5,2,4,59,77.4,96.4,72.7,75,73.2,64.0,74.5,217,Yes,25,87.4,40,66.3,878,964,86,1,Low,Compensation Delay
+LA-RJ-893,Rajasthan,Bikaner,Highway,201.7,653,519,5,3,5,72,91.3,89.3,60.1,48,80.6,61.4,84.9,162,Yes,28,83.9,22,68.1,924,970,46,1,Low,Approval Delay
+LA-TG-894,Telangana,Nizamabad,Railway,35.0,68,67,2,3,3,65,94.1,96.4,66.2,63,83.4,70.3,71.8,110,No,20,93.2,46,80.0,940,982,42,1,Low,Approval Delay
+LA-UP-895,Uttar Pradesh,Kanpur,Railway,364.8,750,478,5,5,3,62,78.5,89.4,76.3,58,69.6,66.3,76.0,140,No,21,97.3,44,78.2,963,1015,52,1,Low,Approval Delay
+LA-GJ-896,Gujarat,Ahmedabad,Industrial Corridor,128.0,214,144,2,4,2,67,100.0,92.5,76.2,13,99.4,85.1,91.8,80,No,12,95.2,41,95.6,441,441,0,0,Low,Approval Delay
+LA-RJ-897,Rajasthan,Bikaner,Irrigation,231.4,441,341,6,6,1,72,94.8,86.6,59.1,82,62.5,72.4,88.2,107,No,22,89.9,31,74.2,1029,1104,75,1,Low,Compensation Delay
+LA-UP-898,Uttar Pradesh,Kanpur,Metro,66.5,169,120,6,3,2,94,74.8,90.0,61.0,47,88.7,76.9,99.0,62,No,24,93.6,43,78.5,518,582,64,1,Low,Approval Delay
+LA-KL-899,Kerala,Thrissur,Railway,192.3,344,193,4,2,2,56,87.7,93.4,71.8,39,78.0,84.9,95.5,106,Yes,20,90.5,29,81.2,505,525,20,0,Low,Approval Delay
+LA-WB-900,West Bengal,Siliguri,Expressway,138.5,238,167,8,4,2,28,83.2,99.5,86.8,55,78.8,80.1,99.0,135,No,25,80.2,27,80.0,509,596,87,1,Low,Compensation Delay
+LA-MP-901,Madhya Pradesh,Sagar,Industrial Corridor,194.9,403,319,5,4,3,33,71.8,93.1,85.4,39,83.6,76.0,87.9,84,No,25,87.1,23,81.4,981,1041,60,1,Low,Approval Delay
+LA-KL-902,Kerala,Kozhikode,Railway,160.9,419,292,6,5,3,88,85.6,94.2,73.9,59,83.9,64.7,71.5,115,No,29,89.8,27,78.6,1019,1093,74,1,Low,Approval Delay
+LA-GJ-903,Gujarat,Gandhinagar,Airport,117.5,257,215,4,5,2,56,100.0,96.8,67.6,45,71.3,76.5,71.1,69,No,22,82.5,47,86.0,712,788,76,1,Low,Approval Delay
+LA-TG-904,Telangana,Karimnagar,Railway,119.5,303,179,5,2,2,73,86.7,97.5,73.0,45,88.4,74.2,86.6,160,Yes,23,93.1,37,86.0,685,732,47,1,Low,Approval Delay
+LA-TN-905,Tamil Nadu,Salem,Highway,95.7,262,135,5,7,2,63,87.8,89.2,78.2,15,77.6,94.3,57.8,117,Yes,29,86.3,40,83.1,795,828,33,1,Low,Approval Delay
+LA-KL-906,Kerala,Kochi,Metro,221.0,392,242,8,3,1,59,89.9,98.0,88.6,24,87.9,80.8,90.9,46,Yes,33,90.0,29,86.1,368,396,28,0,Low,Approval Delay
+LA-OD-907,Odisha,Rourkela,Metro,37.3,50,75,5,3,4,96,83.4,84.6,56.4,77,77.0,73.3,86.3,105,No,21,98.1,49,80.6,1020,1135,115,1,Low,Approval Delay
+LA-BR-908,Bihar,Gaya,Highway,35.0,69,35,5,3,2,51,81.7,97.6,81.7,47,84.7,68.5,88.8,92,No,17,80.2,32,83.9,407,419,12,0,Low,Approval Delay
+LA-MP-909,Madhya Pradesh,Ujjain,Highway,650.0,841,502,6,9,3,172,72.1,90.9,83.3,75,68.2,69.0,66.4,95,No,43,91.3,40,79.2,666,810,144,1,Low,Approval Delay
+LA-GJ-910,Gujarat,Bhavnagar,Highway,203.1,255,128,7,2,2,69,77.0,92.2,60.1,62,92.3,72.4,80.7,109,No,26,94.0,27,77.2,989,1057,68,1,Low,Approval Delay
+LA-UP-911,Uttar Pradesh,Gorakhpur,Power Transmission,141.0,220,117,2,2,4,66,89.6,95.9,74.0,49,97.1,74.6,81.8,179,Yes,21,100.0,39,86.9,948,972,24,0,Low,Approval Delay
+LA-MH-912,Maharashtra,Pune,Industrial Corridor,51.6,145,63,4,2,3,65,73.1,85.1,55.1,79,85.5,82.5,83.6,129,Yes,11,99.3,22,80.9,668,757,89,1,Low,Compensation Delay
+LA-KL-913,Kerala,Kochi,Power Transmission,198.6,435,347,5,1,3,80,79.0,99.2,85.8,43,69.1,68.5,92.0,128,No,10,85.4,21,71.2,447,502,55,1,Low,Approval Delay
+LA-KA-914,Karnataka,Hubballi,Highway,79.6,235,135,4,4,6,120,85.0,94.1,75.3,16,97.3,82.4,72.0,176,Yes,24,98.8,57,86.2,404,502,98,1,Low,Approval Delay
+LA-TN-915,Tamil Nadu,Tiruchirappalli,Metro,35.0,59,58,2,2,2,84,90.3,100.0,73.0,54,92.8,77.8,86.7,104,No,21,100.0,13,85.9,540,593,53,1,Low,Approval Delay
+LA-GJ-916,Gujarat,Gandhinagar,Highway,89.1,86,77,5,3,1,59,84.8,87.4,66.4,38,92.1,84.4,96.7,54,No,27,97.3,20,84.1,387,511,124,1,Low,Approval Delay
+LA-MP-917,Madhya Pradesh,Bhopal,Railway,75.4,110,37,7,3,4,37,81.8,92.0,82.5,44,84.0,69.1,78.1,205,Yes,27,79.6,64,76.6,627,658,31,1,Low,Approval Delay
+LA-UP-918,Uttar Pradesh,Prayagraj,Irrigation,102.1,147,109,3,3,2,40,93.5,88.4,56.3,49,88.9,68.6,94.2,60,No,12,93.0,58,77.8,395,485,90,1,Low,Compensation Delay
+LA-TG-919,Telangana,Nizamabad,Highway,52.1,80,35,7,5,4,118,78.0,95.6,68.8,62,89.1,75.5,85.1,146,No,36,81.3,41,80.1,712,712,0,0,Low,Approval Delay
+LA-KL-920,Kerala,Thiruvananthapuram,Highway,157.1,474,384,5,5,2,0,88.3,94.9,68.9,56,82.8,72.7,90.7,155,No,25,78.3,39,75.4,960,1083,123,1,Low,Compensation Delay
+LA-MP-921,Madhya Pradesh,Ujjain,Industrial Corridor,87.4,119,83,7,1,4,99,76.3,88.5,56.8,56,83.8,65.0,72.6,219,Yes,22,97.8,60,72.6,793,908,115,1,Low,Approval Delay
+LA-TN-922,Tamil Nadu,Salem,Industrial Corridor,131.5,278,158,4,4,2,83,91.0,96.5,82.7,55,99.0,74.5,84.4,150,Yes,20,92.9,27,90.6,1012,1042,30,1,Low,Approval Delay
+LA-KL-923,Kerala,Kochi,Industrial Corridor,95.9,100,95,0,3,1,93,96.6,91.2,80.6,32,88.4,82.8,93.7,32,No,16,97.7,2,83.8,604,650,46,1,Low,Approval Delay
+LA-MP-924,Madhya Pradesh,Jabalpur,Highway,375.8,520,308,11,6,4,122,63.1,95.3,69.5,46,71.5,60.6,84.2,118,No,30,82.1,63,65.6,937,1008,71,1,Low,Approval Delay
+LA-KA-925,Karnataka,Mangaluru,Irrigation,40.5,101,38,6,6,3,117,83.0,89.8,76.6,33,69.7,74.1,80.4,148,No,36,84.3,42,75.4,663,760,97,1,Low,Approval Delay
+LA-RJ-926,Rajasthan,Jodhpur,Airport,42.1,101,91,6,2,1,50,97.4,96.9,97.3,18,79.9,76.3,99.0,79,No,29,88.4,22,86.8,561,670,109,1,Low,Approval Delay
+LA-TN-927,Tamil Nadu,Salem,Irrigation,203.8,310,257,9,3,0,53,78.0,92.2,81.9,2,89.1,78.8,96.4,31,No,26,87.1,31,85.2,595,632,37,1,Low,Approval Delay
+LA-KA-928,Karnataka,Mangaluru,Highway,180.8,337,236,3,2,1,63,99.6,94.9,88.8,69,65.7,62.4,84.8,102,Yes,24,99.4,29,80.7,560,645,85,1,Low,Compensation Delay
+LA-OD-929,Odisha,Bhubaneswar,Industrial Corridor,293.9,488,330,3,1,2,91,91.2,98.5,77.5,56,95.2,72.6,93.7,74,No,18,98.9,15,87.8,982,1042,60,1,Low,Approval Delay
+LA-UP-930,Uttar Pradesh,Lucknow,Highway,190.8,364,218,6,3,5,109,83.1,90.2,60.5,69,78.6,51.1,76.4,137,No,24,87.9,30,70.2,601,673,72,1,Low,Approval Delay
+LA-MP-931,Madhya Pradesh,Indore,Airport,144.7,263,164,15,3,0,43,73.9,92.0,85.3,18,100.0,73.8,86.5,142,Yes,32,76.0,1,73.6,578,591,13,0,Low,Approval Delay
+LA-UP-932,Uttar Pradesh,Kanpur,Railway,43.9,50,35,10,6,2,74,68.1,91.3,76.2,64,72.6,69.6,79.2,95,No,32,81.8,39,69.7,738,829,91,1,Low,Approval Delay
+LA-OD-933,Odisha,Rourkela,Airport,126.8,354,208,9,3,3,38,80.6,97.0,72.9,44,95.2,76.0,75.1,114,No,22,88.1,37,84.3,864,939,75,1,Low,Compensation Delay
+LA-OD-934,Odisha,Bhubaneswar,Irrigation,104.9,277,161,8,3,1,22,82.3,100.0,77.5,32,62.0,76.7,80.2,87,No,28,82.0,11,76.1,475,549,74,1,Low,Compensation Delay
+LA-UP-935,Uttar Pradesh,Varanasi,Highway,93.9,98,35,4,6,2,52,81.7,93.5,83.0,40,75.8,72.8,87.4,143,Yes,30,78.7,33,76.6,889,951,62,1,Low,Approval Delay
+LA-MH-936,Maharashtra,Nanded,Irrigation,70.8,107,38,3,4,8,162,80.2,96.7,82.3,35,82.0,84.7,58.4,163,Yes,20,100.0,60,86.9,806,827,21,0,Low,Approval Delay
+LA-MP-937,Madhya Pradesh,Bhopal,Expressway,61.2,226,182,5,3,2,78,86.1,94.3,63.9,70,84.8,75.1,83.5,105,No,29,90.6,36,78.9,913,918,5,0,Low,Approval Delay
+LA-OD-938,Odisha,Rourkela,Railway,163.7,322,158,5,2,2,126,88.0,100.0,94.0,18,85.2,79.5,77.7,77,No,24,88.3,29,89.9,1015,1061,46,1,Low,Approval Delay
+LA-UP-939,Uttar Pradesh,Gorakhpur,Railway,103.7,277,202,6,3,3,35,71.6,95.1,73.1,54,66.6,77.6,84.8,104,No,17,93.7,31,73.1,1005,1045,40,1,Low,Compensation Delay
+LA-OD-940,Odisha,Sambalpur,Industrial Corridor,63.0,87,38,4,6,4,102,84.6,93.2,63.6,67,79.2,68.4,80.0,177,Yes,24,81.8,35,75.0,450,515,65,1,Low,Approval Delay
+LA-WB-941,West Bengal,Durgapur,Expressway,124.2,293,205,4,2,1,43,100.0,100.0,79.7,31,81.5,93.3,93.7,164,Yes,15,94.5,26,95.2,562,620,58,1,Low,Approval Delay
+LA-RJ-942,Rajasthan,Jaipur,Metro,75.1,71,39,7,6,2,68,77.2,78.7,44.5,80,61.7,63.2,91.7,109,No,30,88.5,45,61.6,923,993,70,1,Low,Compensation Delay
+LA-OD-943,Odisha,Sambalpur,Expressway,157.8,426,316,6,0,2,42,97.3,94.8,85.1,2,91.8,76.9,92.7,100,No,20,94.9,7,88.0,363,363,0,0,Low,Approval Delay
+LA-TG-944,Telangana,Warangal,Irrigation,180.3,384,297,5,3,0,60,88.2,89.4,70.2,47,99.5,76.1,78.5,44,No,15,94.5,30,79.1,1005,1089,84,1,Low,Approval Delay
+LA-TG-945,Telangana,Nizamabad,Irrigation,384.5,689,421,3,6,2,40,75.4,85.1,78.8,41,66.6,79.7,75.8,52,No,28,85.9,58,81.9,557,597,40,1,Low,Approval Delay
+LA-TG-946,Telangana,Hyderabad,Highway,35.0,52,35,7,2,1,43,79.0,100.0,85.9,56,95.2,90.9,99.0,118,Yes,31,85.8,43,85.7,1043,1054,11,0,Low,Compensation Delay
+LA-KA-947,Karnataka,Bengaluru,Highway,445.7,1100,689,7,2,1,25,82.6,99.1,78.4,31,66.6,63.7,97.7,130,Yes,23,86.9,25,68.1,558,615,57,1,Low,Compensation Delay
+LA-UP-948,Uttar Pradesh,Agra,Irrigation,94.5,133,134,2,4,4,110,77.5,85.6,59.7,73,62.0,66.7,71.7,177,Yes,21,93.9,4,71.1,954,1085,131,1,Medium,Approval Delay
+LA-MP-949,Madhya Pradesh,Gwalior,Metro,97.6,213,136,2,2,2,41,100.0,86.0,71.4,58,77.9,73.8,85.9,116,No,21,96.8,21,82.4,1000,1019,19,0,Low,Compensation Delay
+LA-GJ-950,Gujarat,Ahmedabad,Railway,650.0,1100,779,2,3,1,22,100.0,90.3,59.7,68,93.8,86.5,87.3,62,No,18,94.9,21,89.1,735,777,42,1,Low,Compensation Delay
+LA-MP-951,Madhya Pradesh,Gwalior,Railway,74.7,244,151,4,5,2,61,84.4,93.7,69.3,92,68.7,71.6,80.6,154,Yes,23,90.6,37,78.0,693,774,81,1,Low,Compensation Delay
+LA-MP-952,Madhya Pradesh,Jabalpur,Metro,35.0,120,55,11,1,1,47,64.2,93.6,86.8,21,86.2,77.0,82.4,89,No,20,79.6,27,76.7,621,700,79,1,Low,Approval Delay
+LA-MH-953,Maharashtra,Aurangabad,Highway,67.3,174,109,6,1,6,103,65.7,100.0,70.4,51,88.9,67.0,71.1,149,No,14,93.9,50,74.1,617,756,139,1,Low,Approval Delay
+LA-TG-954,Telangana,Karimnagar,Industrial Corridor,109.2,74,53,3,2,2,64,88.6,95.2,66.0,78,87.4,72.0,75.2,110,No,26,92.4,27,84.5,804,844,40,1,Low,Compensation Delay
+LA-GJ-955,Gujarat,Bhavnagar,Metro,344.7,569,337,2,4,2,37,77.1,99.0,86.8,6,82.4,87.0,96.3,148,Yes,19,99.7,23,86.5,820,869,49,1,Low,Approval Delay
+LA-TN-956,Tamil Nadu,Chennai,Railway,50.2,82,72,3,2,2,23,86.9,96.7,83.5,41,86.0,78.7,78.4,94,No,23,89.5,17,87.5,728,732,4,0,Low,Compensation Delay
+LA-TG-957,Telangana,Nizamabad,Railway,112.5,169,119,5,3,2,68,87.1,92.0,65.1,90,75.2,63.9,87.0,89,No,20,91.3,15,79.5,1039,1140,101,1,Low,Compensation Delay
+LA-KA-958,Karnataka,Mysuru,Metro,35.0,83,54,4,2,4,51,86.7,98.6,81.4,64,83.2,77.2,74.3,127,No,20,94.4,50,87.2,674,781,107,1,Low,Compensation Delay
+LA-MP-959,Madhya Pradesh,Sagar,Metro,87.9,167,124,4,3,5,83,78.7,93.9,70.0,54,89.9,77.7,93.3,170,Yes,27,92.2,33,84.3,998,1043,45,1,Low,Approval Delay
+LA-KA-960,Karnataka,Hubballi,Irrigation,78.1,242,176,9,6,3,85,89.1,84.8,72.0,52,59.3,71.8,80.8,121,No,32,84.7,44,73.5,924,982,58,1,Low,Approval Delay
+LA-RJ-961,Rajasthan,Kota,Railway,256.0,584,443,8,3,4,77,73.0,97.7,74.7,8,88.4,77.6,78.1,169,Yes,20,86.0,43,78.8,645,650,5,0,Low,Approval Delay
+LA-MH-962,Maharashtra,Aurangabad,Metro,107.6,292,228,5,2,2,42,97.7,98.8,92.5,4,100.0,80.8,95.2,86,No,15,78.3,20,91.6,540,622,82,1,Low,Approval Delay
+LA-BR-963,Bihar,Patna,Railway,107.3,298,158,2,1,2,63,90.7,94.0,84.9,31,85.5,77.0,75.9,137,Yes,14,100.0,36,87.7,855,957,102,1,Low,Approval Delay
+LA-GJ-964,Gujarat,Bhavnagar,Expressway,44.3,50,35,4,6,4,81,89.6,88.0,79.7,44,74.9,88.6,63.8,154,No,23,84.8,53,82.4,381,454,73,1,Low,Approval Delay
+LA-OD-965,Odisha,Bhubaneswar,Railway,330.8,872,524,4,2,5,68,91.7,91.0,58.5,61,83.2,59.9,75.1,113,No,24,91.1,25,78.1,405,495,90,1,Low,Approval Delay
+LA-GJ-966,Gujarat,Gandhinagar,Railway,179.6,194,161,1,4,1,6,100.0,90.1,75.6,45,80.5,80.0,99.0,116,No,22,88.7,23,82.8,704,752,48,1,Low,Compensation Delay
+LA-KL-967,Kerala,Kochi,Power Transmission,163.1,236,181,6,3,5,63,62.0,97.7,93.8,24,85.1,87.7,82.9,173,Yes,19,92.3,25,87.1,839,875,36,1,Low,Approval Delay
+LA-OD-968,Odisha,Sambalpur,Highway,35.0,132,86,10,3,3,74,87.8,95.7,69.3,49,90.7,70.8,73.3,118,No,19,92.3,49,79.0,640,730,90,1,Low,Approval Delay
+LA-TN-969,Tamil Nadu,Madurai,Highway,35.0,50,35,4,3,2,56,75.4,90.8,64.9,42,86.7,87.9,94.3,137,Yes,25,84.2,34,76.8,412,451,39,1,Low,Approval Delay
+LA-TN-970,Tamil Nadu,Chennai,Power Transmission,63.8,98,51,10,3,3,46,77.9,97.5,72.2,51,81.7,73.5,84.5,85,No,24,81.0,19,84.0,395,486,91,1,Low,Approval Delay
+LA-GJ-971,Gujarat,Vadodara,Airport,165.1,354,207,7,1,4,93,79.6,100.0,91.6,28,81.7,72.3,79.9,101,No,19,92.8,49,82.1,974,1057,83,1,Low,Approval Delay
+LA-MH-972,Maharashtra,Nashik,Airport,154.4,503,286,8,4,1,43,91.0,93.3,62.8,66,73.0,71.9,80.1,86,Yes,32,83.1,18,79.4,528,628,100,1,Low,Compensation Delay
+LA-MP-973,Madhya Pradesh,Gwalior,Power Transmission,37.8,116,109,7,4,1,53,86.2,80.4,67.6,29,91.3,85.8,99.0,113,No,34,86.9,40,87.7,1025,1076,51,1,Low,Approval Delay
+LA-KA-974,Karnataka,Hubballi,Industrial Corridor,147.9,193,63,5,6,1,36,86.6,92.4,65.6,33,75.6,58.1,99.0,64,No,36,94.9,11,73.5,960,968,8,0,Low,Compensation Delay
+LA-BR-975,Bihar,Gaya,Highway,109.6,246,237,5,3,3,58,67.6,90.4,77.4,56,68.1,73.3,72.3,119,No,23,85.9,43,74.1,763,851,88,1,Low,Approval Delay
+LA-MH-976,Maharashtra,Nanded,Metro,35.0,95,93,9,2,3,80,63.8,100.0,74.5,52,90.1,57.4,92.7,151,Yes,24,82.2,29,70.6,373,495,122,1,Low,Approval Delay
+LA-TG-977,Telangana,Hyderabad,Expressway,62.3,190,119,2,2,3,86,88.7,93.4,82.8,32,76.3,71.4,80.3,102,No,24,86.3,37,76.6,485,534,49,1,Low,Approval Delay
+LA-RJ-978,Rajasthan,Bikaner,Railway,65.1,220,150,7,5,2,61,80.9,97.6,73.2,57,68.2,73.2,73.5,112,No,28,79.3,54,75.6,427,454,27,0,Low,Approval Delay
+LA-MP-979,Madhya Pradesh,Indore,Irrigation,167.8,377,276,6,3,1,68,91.6,94.5,84.5,44,83.2,73.9,98.0,58,No,22,85.8,34,86.3,683,723,40,1,Low,Approval Delay
+LA-BR-980,Bihar,Gaya,Airport,47.5,166,92,3,5,1,73,77.5,91.3,76.4,27,75.9,79.0,97.0,160,Yes,23,86.3,23,79.1,647,661,14,0,Low,Approval Delay
+LA-MP-981,Madhya Pradesh,Indore,Expressway,71.0,100,57,4,2,0,54,94.1,97.5,88.7,18,87.9,85.9,99.0,69,No,22,93.1,40,90.6,425,484,59,1,Low,Approval Delay
+LA-UP-982,Uttar Pradesh,Kanpur,Expressway,37.7,50,45,8,3,1,7,88.6,87.5,75.4,46,77.8,68.8,93.0,155,No,27,89.1,57,81.8,746,833,87,1,Low,Compensation Delay
+LA-KL-983,Kerala,Kochi,Industrial Corridor,234.6,358,289,5,1,0,48,93.6,91.6,61.2,55,88.8,77.8,90.7,66,No,18,82.0,1,84.7,851,934,83,1,Low,Compensation Delay
+LA-KL-984,Kerala,Thrissur,Irrigation,237.7,366,247,11,6,2,59,83.2,78.9,70.6,57,79.2,62.5,76.0,143,Yes,30,90.6,29,73.4,385,473,88,1,Low,Approval Delay
+LA-RJ-985,Rajasthan,Bikaner,Railway,160.7,335,186,4,2,5,97,78.9,94.9,64.8,79,77.2,59.7,77.9,126,No,15,87.6,36,75.7,1007,1095,88,1,Low,Approval Delay
+LA-TN-986,Tamil Nadu,Salem,Highway,121.6,243,177,5,6,4,34,67.0,90.0,63.1,45,78.8,70.0,77.5,181,Yes,30,82.7,39,67.7,637,671,34,1,Low,Compensation Delay
+LA-TN-987,Tamil Nadu,Coimbatore,Metro,61.3,103,35,5,2,3,67,89.0,83.1,50.1,71,74.5,69.6,83.6,140,Yes,28,99.3,14,76.2,826,886,60,1,Low,Compensation Delay
+LA-MP-988,Madhya Pradesh,Indore,Expressway,49.8,106,36,10,3,1,48,76.3,99.8,96.0,2,91.1,76.5,99.0,91,No,24,89.6,10,83.9,366,449,83,1,Low,Approval Delay
+LA-BR-989,Bihar,Muzaffarpur,Expressway,59.3,120,78,6,6,0,60,86.1,96.2,94.3,25,95.4,78.5,86.2,153,Yes,28,86.2,20,94.6,948,996,48,1,Low,Approval Delay
+LA-OD-990,Odisha,Cuttack,Metro,240.6,460,388,6,4,7,99,65.9,85.8,73.3,34,100.0,76.7,75.7,159,No,28,84.1,49,80.3,402,446,44,1,Low,Approval Delay
+LA-RJ-991,Rajasthan,Kota,Industrial Corridor,85.2,50,55,8,2,2,41,90.6,100.0,97.0,27,89.8,80.3,82.9,103,No,22,86.7,43,83.4,572,598,26,0,Low,Approval Delay
+LA-OD-992,Odisha,Sambalpur,Industrial Corridor,113.6,117,65,5,4,2,72,91.1,90.2,85.5,32,88.8,68.8,78.4,134,Yes,22,95.1,39,85.2,716,806,90,1,Low,Approval Delay
+LA-RJ-993,Rajasthan,Bikaner,Railway,35.0,80,53,5,4,1,29,87.6,94.7,88.6,40,80.1,89.4,98.2,44,Yes,19,94.0,53,82.8,439,495,56,1,Low,Compensation Delay
+LA-MH-994,Maharashtra,Nagpur,Expressway,249.9,587,354,6,3,5,39,71.5,80.5,56.2,71,72.1,59.6,84.0,116,No,19,86.0,28,67.2,525,564,39,1,Low,Compensation Delay
+LA-MP-995,Madhya Pradesh,Sagar,Highway,345.0,546,357,4,2,3,94,80.9,94.7,60.2,48,78.0,74.0,86.5,95,No,15,100.0,21,81.7,661,682,21,0,Low,Approval Delay
+LA-BR-996,Bihar,Bhagalpur,Irrigation,112.7,109,113,9,3,2,38,77.9,89.8,77.2,30,83.1,88.7,88.3,99,No,22,73.6,29,79.0,985,1052,67,1,Low,Approval Delay
+LA-UP-997,Uttar Pradesh,Agra,Airport,62.5,115,65,6,5,2,64,84.9,86.7,70.7,50,80.7,81.6,85.1,113,No,24,90.0,64,79.0,468,555,87,1,Low,Approval Delay
+LA-KL-998,Kerala,Thiruvananthapuram,Airport,83.0,121,80,6,5,5,85,85.4,97.4,86.0,38,68.5,71.9,75.3,155,No,26,88.5,32,81.5,373,464,91,1,Low,Approval Delay
+LA-GJ-999,Gujarat,Gandhinagar,Power Transmission,104.0,203,178,11,3,1,60,77.2,99.0,80.0,42,69.9,73.2,94.4,82,No,32,89.9,16,75.5,550,645,95,1,Low,Approval Delay

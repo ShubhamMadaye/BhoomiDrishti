@@ -1,0 +1,9 @@
+{
+  "venvPath": "c:/Projects/bhmooidristi",
+  "venv": "venv",
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Windows",
+  "extraPaths": [
+    "."
+  ]
+}
